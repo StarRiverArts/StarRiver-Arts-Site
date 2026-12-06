@@ -1,0 +1,3 @@
+# Time attack period archives are content-addressed (folder name = sha256 of the exact bytes).
+# Line-ending conversion would change the bytes and make the builder refuse to rewrite them.
+play/RacingClub/TimeAttack/data/history/** -text
