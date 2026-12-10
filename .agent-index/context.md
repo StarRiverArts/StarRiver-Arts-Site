@@ -36,4 +36,4 @@ Read only the module needed for the current task. Do not crawl the full reposito
 - Rebuild: `python tools/build_site_index.py && python tools/build_agent_index.py`
 - Check: `python tools/build_site_index.py && python tools/build_agent_index.py --check && git diff --exit-code`
 
-Source digest: `4184ad33c29613ebc8d76d9ff7b5916b9ef6a344b50da871fa74609b5cf80553`
+Source digest: `57cf4a890646351fe27a905aa4f5f78efab9713d4068771243618fb7bce04e5b`
