@@ -28,6 +28,28 @@
   "recent_runs": [
     {
       "record_date": "2026-12-10",
+      "track_world_code": "nordschleife",
+      "route_code": "North",
+      "route_label_zh": "紐柏林北環 / Nord",
+      "route_label_en": "Nordschleife / Nord",
+      "player_display_name": "CannedCarbon",
+      "player_id": "plr_cannedcarbon",
+      "vehicle_model_name": "R35-GTR",
+      "vehicle_model_code": "veh_r35_gtr",
+      "vehicle_variant_name": "R35-GTR",
+      "vehicle_variant_code": "veh_r35_gtr",
+      "lap_time_text": "07:28.547",
+      "platform": "pc",
+      "verified": false,
+      "proof_text": "",
+      "badge_code": "CR",
+      "badge_label_zh": "車輛紀錄",
+      "badge_label_en": "Car Record",
+      "badge_tone": "cr",
+      "proof_ref": "proof_9092ae0744e95837"
+    },
+    {
+      "record_date": "2026-12-10",
       "track_world_code": "rally_snowland",
       "route_code": "SC",
       "route_label_zh": "Rally Snowland / Short Course",
@@ -171,28 +193,6 @@
       "vehicle_variant_name": "RG68",
       "vehicle_variant_code": "veh_rg68",
       "lap_time_text": "3:41.123",
-      "platform": "pc",
-      "verified": false,
-      "proof_text": "",
-      "badge_code": "PR",
-      "badge_label_zh": "個人紀錄",
-      "badge_label_en": "Personal Record",
-      "badge_tone": "pr",
-      "proof_ref": "proof_5b719437df9fe541"
-    },
-    {
-      "record_date": "2026-12-05",
-      "track_world_code": "pt_ych_starriver_arts",
-      "route_code": "HCOB",
-      "route_label_zh": "玉長公路 / Half Course Outbound - to Yuli",
-      "route_label_en": "Yuli-Changbin / Half Course Outbound - to Yuli",
-      "player_display_name": "namousicaa",
-      "player_id": "plr_nanousicaa",
-      "vehicle_model_name": "Canter",
-      "vehicle_model_code": "veh_camper",
-      "vehicle_variant_name": "Camper",
-      "vehicle_variant_code": "veh_camper",
-      "lap_time_text": "6:54.500",
       "platform": "pc",
       "verified": false,
       "proof_text": "",
@@ -964,6 +964,14 @@
         "category_key": "日本Japan|CVS"
       },
       {
+        "code": "nordschleife",
+        "name": "紐柏林北環",
+        "count": 18,
+        "country": "德國Germany",
+        "system": "CVS",
+        "category_key": "德國Germany|CVS"
+      },
+      {
         "code": "shomaru_foxbg",
         "name": "正丸",
         "count": 18,
@@ -978,14 +986,6 @@
         "country": "日本Japan",
         "system": "Sacc",
         "category_key": "日本Japan|Sacc"
-      },
-      {
-        "code": "nordschleife",
-        "name": "紐柏林北環",
-        "count": 17,
-        "country": "德國Germany",
-        "system": "CVS",
-        "category_key": "德國Germany|CVS"
       },
       {
         "code": "tianfu_international_hayes",
@@ -2150,14 +2150,14 @@
     {
       "label_zh": "紀錄筆數",
       "label_en": "All Runs",
-      "value": "2801",
+      "value": "2802",
       "note_zh": "本頁統計範圍內的計時紀錄",
       "note_en": "Timed runs included in this view"
     },
     {
       "label_zh": "有效紀錄",
       "label_en": "Valid Runs",
-      "value": "2801",
+      "value": "2802",
       "note_zh": "未被拒絕、可進排行榜的紀錄",
       "note_en": "Non-rejected runs eligible for the leaderboards"
     },
@@ -2171,7 +2171,7 @@
     {
       "label_zh": "未驗證",
       "label_en": "Unverified",
-      "value": "2754",
+      "value": "2755",
       "note_zh": "尚未驗證的有效紀錄",
       "note_en": "Valid runs that are not verified yet"
     },

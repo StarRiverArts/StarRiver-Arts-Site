@@ -53,7 +53,7 @@
       "featured_vehicles": [],
       "manual_achievement_codes": [],
       "achievement_stats": {
-        "distinct_vehicle_models": 241,
+        "distinct_vehicle_models": 242,
         "distinct_tracks": 116,
         "max_route_attempts": 66,
         "tr_count": 132,
@@ -74,7 +74,7 @@
         {
           "label_zh": "有效紀錄",
           "label_en": "Valid Runs",
-          "value": "754"
+          "value": "755"
         },
         {
           "label_zh": "已驗證",
@@ -136,7 +136,7 @@
       "tag_rows": [
         {
           "label": "高速",
-          "value": 348
+          "value": 349
         },
         {
           "label": "髮夾彎",
@@ -144,7 +144,7 @@
         },
         {
           "label": "技術",
-          "value": 249
+          "value": 250
         },
         {
           "label": "上下山",
@@ -4809,21 +4809,21 @@
           "proof_ref": "proof_1619f50955c038f3"
         },
         {
-          "record_id": "rec_001105",
+          "record_id": "rec_003021",
           "rank": 166,
           "route_label_zh": "紐柏林北環 / Nord",
           "route_label_en": "Nordschleife / Nord",
           "player_display_name": "CannedCarbon",
           "player_id": "plr_cannedcarbon",
-          "vehicle_model_name": "NC1 (NSX)",
-          "vehicle_model_code": "veh_nc1_nsx",
-          "vehicle_variant_name": "NC1 (NSX)",
-          "vehicle_variant_code": "veh_nc1_nsx",
-          "lap_time_ms": 454080,
-          "lap_time_text": "07:34.080",
-          "delta_to_best_text": "+20.399",
+          "vehicle_model_name": "R35-GTR",
+          "vehicle_model_code": "veh_r35_gtr",
+          "vehicle_variant_name": "R35-GTR",
+          "vehicle_variant_code": "veh_r35_gtr",
+          "lap_time_ms": 448547,
+          "lap_time_text": "07:28.547",
+          "delta_to_best_text": "+14.866",
           "platform": "pc",
-          "record_date": "2026-07-28",
+          "record_date": "2026-12-10",
           "track_env": "山道",
           "track_tags": [
             "地形起伏",
@@ -4831,13 +4831,14 @@
             "耐力賽",
             "高速"
           ],
-          "peer_label": "NC1 (NSX)",
+          "peer_label": "R35-GTR",
           "verified": false,
           "proof_text": "",
           "badge_code": "CR",
           "badge_label_zh": "車輛紀錄",
           "badge_label_en": "Car Record",
-          "badge_tone": "cr"
+          "badge_tone": "cr",
+          "proof_ref": "proof_9092ae0744e95837"
         },
         {
           "record_id": "rec_002978",
@@ -9493,6 +9494,34 @@
           ]
         },
         {
+          "route_key": "nordschleife:North",
+          "route_label": "紐柏林北環 / Nord",
+          "run_count": 3,
+          "runs": [
+            {
+              "date": "2026-07-28",
+              "lap_time_ms": 454080,
+              "lap_time_text": "07:34.080",
+              "vehicle": "NC1 (NSX)",
+              "is_pb": true
+            },
+            {
+              "date": "2026-07-28",
+              "lap_time_ms": 461347,
+              "lap_time_text": "07:41.347",
+              "vehicle": "R35",
+              "is_pb": false
+            },
+            {
+              "date": "2026-12-10",
+              "lap_time_ms": 448547,
+              "lap_time_text": "07:28.547",
+              "vehicle": "R35-GTR",
+              "is_pb": true
+            }
+          ]
+        },
+        {
           "route_key": "carpi:OB",
           "route_label": "Carpi / Outbound",
           "run_count": 3,
@@ -10063,27 +10092,6 @@
               "lap_time_text": "03:18.467",
               "vehicle": "FD3S (RX7)",
               "is_pb": true
-            }
-          ]
-        },
-        {
-          "route_key": "nordschleife:North",
-          "route_label": "紐柏林北環 / Nord",
-          "run_count": 2,
-          "runs": [
-            {
-              "date": "2026-07-28",
-              "lap_time_ms": 454080,
-              "lap_time_text": "07:34.080",
-              "vehicle": "NC1 (NSX)",
-              "is_pb": true
-            },
-            {
-              "date": "2026-07-28",
-              "lap_time_ms": 461347,
-              "lap_time_text": "07:41.347",
-              "vehicle": "R35",
-              "is_pb": false
             }
           ]
         },
@@ -50777,137 +50785,6 @@
       "history": []
     },
     {
-      "player_id": "plr_0088",
-      "title": "柑橘杏霜豆腐パフェ",
-      "team_name": "",
-      "primary_team_id": "",
-      "home_tracks": [],
-      "featured_vehicles": [],
-      "manual_achievement_codes": [],
-      "achievement_stats": {
-        "distinct_vehicle_models": 1,
-        "distinct_tracks": 1,
-        "max_route_attempts": 1,
-        "tr_count": 0,
-        "cr_count": 1
-      },
-      "subtitle_zh": "未分隊車手",
-      "subtitle_en": "Independent Driver",
-      "profile_banner": {
-        "image": "",
-        "position": "center center",
-        "title_zh": "柑橘杏霜豆腐パフェ",
-        "title_en": "柑橘杏霜豆腐パフェ",
-        "subtitle_zh": "VR Racing Club Driver",
-        "subtitle_en": "VR Racing Club Driver",
-        "tone": 0
-      },
-      "stats": [
-        {
-          "label_zh": "有效紀錄",
-          "label_en": "Valid Runs",
-          "value": "1"
-        },
-        {
-          "label_zh": "已驗證",
-          "label_en": "Verified Runs",
-          "value": "0"
-        },
-        {
-          "label_zh": "賽道最佳",
-          "label_en": "Track Records",
-          "value": "0"
-        },
-        {
-          "label_zh": "車種最佳",
-          "label_en": "Car Records",
-          "value": "1"
-        }
-      ],
-      "badge_counts": {
-        "TR": 0,
-        "CR": 1,
-        "PR": 0
-      },
-      "tag_chips": [
-        {
-          "label": "未分隊",
-          "tone": "team"
-        },
-        {
-          "label": "主力車種 R35-GTR",
-          "tone": "vehicle"
-        },
-        {
-          "label": "偏好環境 山道",
-          "tone": "env"
-        },
-        {
-          "label": "路線標籤 地形起伏",
-          "tone": "skill"
-        }
-      ],
-      "usage_rows": [
-        {
-          "label": "R35-GTR",
-          "value": 1
-        }
-      ],
-      "tag_rows": [
-        {
-          "label": "地形起伏",
-          "value": 1
-        },
-        {
-          "label": "技術",
-          "value": 1
-        },
-        {
-          "label": "耐力賽",
-          "value": 1
-        },
-        {
-          "label": "高速",
-          "value": 1
-        }
-      ],
-      "record_rows": [
-        {
-          "record_id": "rec_2603",
-          "rank": 1,
-          "route_label_zh": "紐柏林北環 / Nord",
-          "route_label_en": "Nordschleife / Nord",
-          "player_display_name": "柑橘杏霜豆腐パフェ",
-          "player_id": "plr_0088",
-          "vehicle_model_name": "R35-GTR",
-          "vehicle_model_code": "veh_r35_gtr",
-          "vehicle_variant_name": "R35-GTR",
-          "vehicle_variant_code": "veh_r35_gtr",
-          "lap_time_ms": 598917,
-          "lap_time_text": "9:58.917",
-          "delta_to_best_text": "+165.236",
-          "platform": "unknown",
-          "record_date": "2026-11-03",
-          "track_env": "山道",
-          "track_tags": [
-            "地形起伏",
-            "技術",
-            "耐力賽",
-            "高速"
-          ],
-          "peer_label": "R35-GTR",
-          "verified": false,
-          "proof_text": "",
-          "badge_code": "CR",
-          "badge_label_zh": "車輛紀錄",
-          "badge_label_en": "Car Record",
-          "badge_tone": "cr",
-          "proof_ref": "proof_2042816977b749ac"
-        }
-      ],
-      "history": []
-    },
-    {
       "player_id": "plr_migiri99",
       "title": "砌_migiri99",
       "team_name": "",
@@ -74687,6 +74564,137 @@
           "badge_label_zh": "個人紀錄",
           "badge_label_en": "Personal Record",
           "badge_tone": "pr"
+        }
+      ],
+      "history": []
+    },
+    {
+      "player_id": "plr_0088",
+      "title": "柑橘杏霜豆腐パフェ",
+      "team_name": "",
+      "primary_team_id": "",
+      "home_tracks": [],
+      "featured_vehicles": [],
+      "manual_achievement_codes": [],
+      "achievement_stats": {
+        "distinct_vehicle_models": 1,
+        "distinct_tracks": 1,
+        "max_route_attempts": 1,
+        "tr_count": 0,
+        "cr_count": 0
+      },
+      "subtitle_zh": "未分隊車手",
+      "subtitle_en": "Independent Driver",
+      "profile_banner": {
+        "image": "",
+        "position": "center center",
+        "title_zh": "柑橘杏霜豆腐パフェ",
+        "title_en": "柑橘杏霜豆腐パフェ",
+        "subtitle_zh": "VR Racing Club Driver",
+        "subtitle_en": "VR Racing Club Driver",
+        "tone": 0
+      },
+      "stats": [
+        {
+          "label_zh": "有效紀錄",
+          "label_en": "Valid Runs",
+          "value": "1"
+        },
+        {
+          "label_zh": "已驗證",
+          "label_en": "Verified Runs",
+          "value": "0"
+        },
+        {
+          "label_zh": "賽道最佳",
+          "label_en": "Track Records",
+          "value": "0"
+        },
+        {
+          "label_zh": "車種最佳",
+          "label_en": "Car Records",
+          "value": "0"
+        }
+      ],
+      "badge_counts": {
+        "TR": 0,
+        "CR": 0,
+        "PR": 1
+      },
+      "tag_chips": [
+        {
+          "label": "未分隊",
+          "tone": "team"
+        },
+        {
+          "label": "主力車種 R35-GTR",
+          "tone": "vehicle"
+        },
+        {
+          "label": "偏好環境 山道",
+          "tone": "env"
+        },
+        {
+          "label": "路線標籤 地形起伏",
+          "tone": "skill"
+        }
+      ],
+      "usage_rows": [
+        {
+          "label": "R35-GTR",
+          "value": 1
+        }
+      ],
+      "tag_rows": [
+        {
+          "label": "地形起伏",
+          "value": 1
+        },
+        {
+          "label": "技術",
+          "value": 1
+        },
+        {
+          "label": "耐力賽",
+          "value": 1
+        },
+        {
+          "label": "高速",
+          "value": 1
+        }
+      ],
+      "record_rows": [
+        {
+          "record_id": "rec_2603",
+          "rank": 1,
+          "route_label_zh": "紐柏林北環 / Nord",
+          "route_label_en": "Nordschleife / Nord",
+          "player_display_name": "柑橘杏霜豆腐パフェ",
+          "player_id": "plr_0088",
+          "vehicle_model_name": "R35-GTR",
+          "vehicle_model_code": "veh_r35_gtr",
+          "vehicle_variant_name": "R35-GTR",
+          "vehicle_variant_code": "veh_r35_gtr",
+          "lap_time_ms": 598917,
+          "lap_time_text": "9:58.917",
+          "delta_to_best_text": "+165.236",
+          "platform": "unknown",
+          "record_date": "2026-11-03",
+          "track_env": "山道",
+          "track_tags": [
+            "地形起伏",
+            "技術",
+            "耐力賽",
+            "高速"
+          ],
+          "peer_label": "R35-GTR",
+          "verified": false,
+          "proof_text": "",
+          "badge_code": "PR",
+          "badge_label_zh": "個人紀錄",
+          "badge_label_en": "Personal Record",
+          "badge_tone": "pr",
+          "proof_ref": "proof_2042816977b749ac"
         }
       ],
       "history": []

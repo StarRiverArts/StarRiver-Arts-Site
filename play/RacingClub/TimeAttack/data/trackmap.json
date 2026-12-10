@@ -31,7 +31,7 @@
     {
       "label_zh": "路線軌跡",
       "label_en": "Route Traces",
-      "value": "37",
+      "value": "67",
       "note_zh": "已畫整條線的賽道",
       "note_en": "Tracks with a full drawn route"
     },
@@ -182,9 +182,12 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 24.858635,
+                  "trace_lng": 121.795063,
+                  "trace_file": "geo/projectt9turnstaiwantougesacc_starrivera.geojson"
                 }
               ],
               "lat": 24.886,
@@ -472,9 +475,12 @@
                   "difficulty": "困難",
                   "route_count": 2,
                   "record_count": 22,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 34.84557,
+                  "trace_lng": 136.536188,
+                  "trace_file": "geo/suzuka2026.geojson"
                 }
               ],
               "lat": 34.8431,
@@ -795,9 +801,12 @@
                   "difficulty": "",
                   "route_count": 1,
                   "record_count": 1,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 33.033051,
+                  "trace_lng": 130.974076,
+                  "trace_file": "geo/autopolis_jintei.geojson"
                 }
               ],
               "lat": 33.03894,
@@ -1453,9 +1462,12 @@
                   "difficulty": "中等",
                   "route_count": 0,
                   "record_count": 0,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 36.530056,
+                  "trace_lng": 140.230702,
+                  "trace_file": "geo/motegitr.geojson"
                 }
               ],
               "lat": 36.53136,
@@ -1468,12 +1480,12 @@
           "overlay_source": "auto",
           "overlay_bounds": [
             [
-              36.7395639,
+              36.528482,
               139.5023509
             ],
             [
               36.9383873,
-              139.8281014
+              140.238554
             ]
           ]
         },
@@ -2228,9 +2240,12 @@
                   "difficulty": "",
                   "route_count": 1,
                   "record_count": 1,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 36.150362,
+                  "trace_lng": 139.921948,
+                  "trace_file": "geo/tc2000_n2.geojson"
                 },
                 {
                   "track_world_code": "tsukubacircuit",
@@ -2242,15 +2257,31 @@
                   "difficulty": "",
                   "route_count": 1,
                   "record_count": 22,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 36.150362,
+                  "trace_lng": 139.921948,
+                  "trace_file": "geo/tsukubacircuit.geojson"
                 }
               ],
               "lat": 36.1516,
               "lng": 139.9217,
               "point_source": "place"
             }
+          ],
+          "has_overlay": true,
+          "overlay_file": "geo/regions/japan__ibaraki.geojson",
+          "overlay_source": "auto",
+          "overlay_bounds": [
+            [
+              36.148404,
+              139.919292
+            ],
+            [
+              36.1814944,
+              140.1757046
+            ]
           ]
         },
         {
@@ -2737,9 +2768,12 @@
                   "difficulty": "",
                   "route_count": 1,
                   "record_count": 1,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 47.220827,
+                  "trace_lng": 14.768845,
+                  "trace_file": "geo/spelberg_circuit_ff_challenge.geojson"
                 },
                 {
                   "track_world_code": "spielburgredbullring_afeminineg",
@@ -2751,9 +2785,12 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 47.220827,
+                  "trace_lng": 14.768845,
+                  "trace_file": "geo/spielburgredbullring_afeminineg.geojson"
                 }
               ],
               "lat": 47.2197,
@@ -2846,10 +2883,13 @@
                   "track_env": "山道",
                   "difficulty": "極困難",
                   "route_count": 2,
-                  "record_count": 17,
-                  "has_trace": false,
+                  "record_count": 18,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 50.333208,
+                  "trace_lng": 6.93871,
+                  "trace_file": "geo/nordschleife.geojson"
                 }
               ],
               "lat": 50.3356,
@@ -2942,9 +2982,12 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 50.430423,
+                  "trace_lng": 5.965874,
+                  "trace_file": "geo/spafrancorchampsf1_pkqk.geojson"
                 },
                 {
                   "track_world_code": "spafrancorchampssportscar2006_jintei",
@@ -2956,9 +2999,12 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 50.430423,
+                  "trace_lng": 5.965874,
+                  "trace_file": "geo/spafrancorchampssportscar2006_jintei.geojson"
                 }
               ],
               "lat": 50.43693,
@@ -3137,9 +3183,12 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 29.191399,
+                  "trace_lng": -81.06648,
+                  "trace_file": "geo/daytonainternationalspeedway_nascvr.geojson"
                 }
               ],
               "lat": 29.18401,
@@ -3162,15 +3211,31 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 25.453168,
+                  "trace_lng": -80.406393,
+                  "trace_file": "geo/homesteadmiamispeedway_nascvr.geojson"
                 }
               ],
               "lat": 25.45175,
               "lng": -80.40943,
               "point_source": "place"
             }
+          ],
+          "has_overlay": true,
+          "overlay_file": "geo/regions/usa__florida.geojson",
+          "overlay_source": "auto",
+          "overlay_bounds": [
+            [
+              25.448964,
+              -81.074901
+            ],
+            [
+              29.191517,
+              -80.40425
+            ]
           ]
         },
         {
@@ -3229,9 +3294,12 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 36.57991,
+                  "trace_lng": -121.753897,
+                  "trace_file": "geo/lagunasecaracetrack_fuffyferre.geojson"
                 }
               ],
               "lat": 36.58441,
@@ -3375,9 +3443,12 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 36.142655,
+                  "trace_lng": -81.073367,
+                  "trace_file": "geo/northwilkesborospeedway_nascvr.geojson"
                 }
               ],
               "lat": 36.1428,
@@ -3400,9 +3471,12 @@
                   "difficulty": "簡單",
                   "route_count": 1,
                   "record_count": 1,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 35.348539,
+                  "trace_lng": -80.683102,
+                  "trace_file": "geo/charlotte_nascvr.geojson"
                 },
                 {
                   "track_world_code": "roval2021_nascvr",
@@ -3414,9 +3488,12 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 35.348539,
+                  "trace_lng": -80.683102,
+                  "trace_file": "geo/roval2021_nascvr.geojson"
                 },
                 {
                   "track_world_code": "roval2024_nascvr",
@@ -3428,9 +3505,12 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 35.348539,
+                  "trace_lng": -80.683102,
+                  "trace_file": "geo/roval2024_nascvr.geojson"
                 }
               ],
               "lat": 35.3521,
@@ -3487,6 +3567,19 @@
               "lng": -83.918124,
               "point_source": "place"
             }
+          ],
+          "has_overlay": true,
+          "overlay_file": "geo/regions/usa__north-carolina.geojson",
+          "overlay_source": "auto",
+          "overlay_bounds": [
+            [
+              35.347487,
+              -81.073407
+            ],
+            [
+              36.144188,
+              -80.679879
+            ]
           ]
         },
         {
@@ -3510,9 +3603,12 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 39.78875,
+                  "trace_lng": -86.231726,
+                  "trace_file": "geo/indianapolismotorspeedway_nascvr.geojson"
                 }
               ],
               "lat": 39.79625,
@@ -3542,9 +3638,12 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 34.148657,
+                  "trace_lng": -83.810987,
+                  "trace_file": "geo/roadatlanta_jintei.geojson"
                 }
               ],
               "lat": 34.14594,
@@ -3631,9 +3730,12 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 30.136276,
+                  "trace_lng": -97.635792,
+                  "trace_file": "geo/circuitoftheamericascota_nascvr.geojson"
                 },
                 {
                   "track_world_code": "circuitoftheamericasshortlayout_nascvr",
@@ -3645,9 +3747,12 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 30.136276,
+                  "trace_lng": -97.635792,
+                  "trace_file": "geo/circuitoftheamericasshortlayout_nascvr.geojson"
                 }
               ],
               "lat": 30.13843,
@@ -3677,9 +3782,12 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 39.191336,
+                  "trace_lng": -75.528874,
+                  "trace_file": "geo/dovermotorspeedway_nascvr.geojson"
                 }
               ],
               "lat": 39.18965,
@@ -3734,9 +3842,12 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 36.047356,
+                  "trace_lng": -86.404591,
+                  "trace_file": "geo/nashvillesuperspeedway_nascvr.geojson"
                 },
                 {
                   "track_world_code": "nashvillesuperspeedwaynextgen_nascvr",
@@ -3748,9 +3859,12 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 36.047356,
+                  "trace_lng": -86.404591,
+                  "trace_file": "geo/nashvillesuperspeedwaynextgen_nascvr.geojson"
                 }
               ],
               "lat": 36.04563,
@@ -3780,9 +3894,12 @@
                   "difficulty": "",
                   "route_count": 1,
                   "record_count": 1,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 42.332511,
+                  "trace_lng": -76.925867,
+                  "trace_file": "geo/watkins_glen.geojson"
                 }
               ],
               "lat": 42.3369,
@@ -3975,9 +4092,12 @@
                   "difficulty": "",
                   "route_count": 1,
                   "record_count": 1,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 52.829211,
+                  "trace_lng": -1.37626,
+                  "trace_file": "geo/doningtonpark_jintei.geojson"
                 }
               ],
               "lat": 52.82961,
@@ -4100,9 +4220,12 @@
                   "difficulty": "困難",
                   "route_count": 1,
                   "record_count": 46,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 52.075855,
+                  "trace_lng": -1.021318,
+                  "trace_file": "geo/silverstone_aiden1408.geojson"
                 },
                 {
                   "track_world_code": "silverstone_afeminineguy",
@@ -4114,15 +4237,31 @@
                   "difficulty": "",
                   "route_count": 1,
                   "record_count": 3,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 52.075855,
+                  "trace_lng": -1.021318,
+                  "trace_file": "geo/silverstone_afeminineguy.geojson"
                 }
               ],
               "lat": 52.0786,
               "lng": -1.0169,
               "point_source": "place"
             }
+          ],
+          "has_overlay": true,
+          "overlay_file": "geo/regions/uk__england.geojson",
+          "overlay_source": "auto",
+          "overlay_bounds": [
+            [
+              52.063517,
+              -1.384909
+            ],
+            [
+              52.832914,
+              -1.009289
+            ]
           ]
         },
         {
@@ -4146,9 +4285,12 @@
                   "difficulty": "",
                   "route_count": 1,
                   "record_count": 1,
-                  "has_trace": false,
+                  "has_trace": true,
                   "has_poster": false,
-                  "poster_ext": null
+                  "poster_ext": null,
+                  "trace_lat": 56.12978,
+                  "trace_lng": -3.503586,
+                  "trace_file": "geo/knockhill_racing_circuit_rallycross.geojson"
                 }
               ],
               "lat": 56.1283,
