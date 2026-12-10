@@ -17,33 +17,404 @@
     {
       "label_zh": "已定位賽道",
       "label_en": "Located Tracks",
-      "value": "227",
+      "value": "245",
       "note_zh": "已掛在地圖樹上的賽道世界",
       "note_en": "Track worlds placed in the map tree"
     },
     {
       "label_zh": "地點",
       "label_en": "Places",
-      "value": "88",
+      "value": "94",
       "note_zh": "有座標可上圖的地名",
       "note_en": "Localities with map coordinates"
     },
     {
       "label_zh": "路線軌跡",
       "label_en": "Route Traces",
-      "value": "33",
+      "value": "37",
       "note_zh": "已畫整條線的賽道",
       "note_en": "Tracks with a full drawn route"
     },
     {
       "label_zh": "未定位",
       "label_en": "Unlocated",
-      "value": "16",
+      "value": "0",
       "note_zh": "虛構或尚未標地理位置的世界",
       "note_en": "Fictional or not-yet-tagged worlds"
     }
   ],
   "countries": [
+    {
+      "name": "台灣",
+      "name_zh": "台灣",
+      "name_en": "台灣",
+      "regions": [
+        {
+          "name": "南投縣",
+          "name_zh": "南投縣",
+          "name_en": "南投縣",
+          "localities": [
+            {
+              "name": "日月潭",
+              "name_zh": "日月潭",
+              "name_en": "日月潭",
+              "has_point": true,
+              "tracks": [
+                {
+                  "track_world_code": "sunmoonlake_crimsonfox",
+                  "track_display_name": "日月潭外周道 Sun Moon Lake",
+                  "world_name": "日月潭外周道 Sun Moon Lake",
+                  "world_url": "https://vrchat.com/home/world/wrld_6e465490-9b15-4d2b-b4fe-1ea06e09e55a",
+                  "system_name": "",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 0,
+                  "record_count": 0,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                }
+              ],
+              "lat": 23.852328,
+              "lng": 120.928607,
+              "point_source": "place"
+            },
+            {
+              "name": "武嶺",
+              "name_zh": "武嶺",
+              "name_en": "武嶺",
+              "has_point": true,
+              "tracks": [
+                {
+                  "track_world_code": "pt_wuling_starriver_arts",
+                  "track_display_name": "武嶺(銀嶺)",
+                  "world_name": "Wuling(SilverSummit)",
+                  "world_url": "",
+                  "system_name": "Unknown",
+                  "track_env": "山道",
+                  "difficulty": "困難",
+                  "route_count": 1,
+                  "record_count": 2,
+                  "has_trace": true,
+                  "has_poster": false,
+                  "poster_ext": null,
+                  "trace_lat": 24.1219585,
+                  "trace_lng": 121.2727393,
+                  "trace_file": "geo/pt_wuling_starriver_arts.geojson"
+                }
+              ],
+              "lat": 24.137317,
+              "lng": 121.275606,
+              "point_source": "place"
+            }
+          ]
+        },
+        {
+          "name": "嘉義市",
+          "name_zh": "嘉義市",
+          "name_en": "嘉義市",
+          "localities": [
+            {
+              "name": "蘭潭",
+              "name_zh": "蘭潭",
+              "name_en": "蘭潭",
+              "has_point": true,
+              "tracks": [
+                {
+                  "track_world_code": "lantan",
+                  "track_display_name": "蘭潭",
+                  "world_name": "Lantan",
+                  "world_url": "",
+                  "system_name": "CVS",
+                  "track_env": "山道",
+                  "difficulty": "",
+                  "route_count": 0,
+                  "record_count": 0,
+                  "has_trace": true,
+                  "has_poster": false,
+                  "poster_ext": null,
+                  "trace_lat": 23.468073,
+                  "trace_lng": 120.481592,
+                  "trace_file": "geo/lantan.geojson"
+                }
+              ],
+              "lat": 23.46544,
+              "lng": 120.4802,
+              "point_source": "place"
+            }
+          ]
+        },
+        {
+          "name": "宜蘭縣",
+          "name_zh": "宜蘭縣",
+          "name_en": "宜蘭縣",
+          "localities": [
+            {
+              "name": "九彎十八拐（北宜公路）",
+              "name_zh": "九彎十八拐（北宜公路）",
+              "name_en": "九彎十八拐（北宜公路）",
+              "has_point": true,
+              "tracks": [
+                {
+                  "track_world_code": "pt_9t_starriver_arts",
+                  "track_display_name": "九彎十八拐CVS",
+                  "world_name": "PT:9T",
+                  "world_url": "https://vrchat.com/home/world/wrld_c4d985d3-11de-4a89-9e8b-60b0342a1676",
+                  "system_name": "CVS",
+                  "track_env": "山道",
+                  "difficulty": "困難",
+                  "route_count": 1,
+                  "record_count": 11,
+                  "has_trace": true,
+                  "has_poster": false,
+                  "poster_ext": null,
+                  "trace_lat": 24.858635,
+                  "trace_lng": 121.795063,
+                  "trace_file": "geo/pt_9t_starriver_arts.geojson"
+                },
+                {
+                  "track_world_code": "projectt9turnstaiwantougesacc_starrivera",
+                  "track_display_name": "九彎十八拐Sacc",
+                  "world_name": "Project T 9 Turns Taiwan Touge Sacc 九彎十八拐",
+                  "world_url": "https://vrchat.com/home/world/wrld_a6f9cdae-d393-4572-b019-015e4ec6eb35",
+                  "system_name": "Sacc",
+                  "track_env": "山道",
+                  "difficulty": "",
+                  "route_count": 0,
+                  "record_count": 0,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                }
+              ],
+              "lat": 24.886,
+              "lng": 121.714,
+              "point_source": "place"
+            },
+            {
+              "name": "棲蘭",
+              "name_zh": "棲蘭",
+              "name_en": "棲蘭",
+              "has_point": true,
+              "tracks": [
+                {
+                  "track_world_code": "qilan777",
+                  "track_display_name": "ProjectT:QiLan 777",
+                  "world_name": "ProjectT:QiLan 777",
+                  "world_url": "",
+                  "system_name": "ChikuwaVehicleSystem",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 2,
+                  "record_count": 10,
+                  "has_trace": true,
+                  "has_poster": false,
+                  "poster_ext": null,
+                  "trace_lat": 24.610425,
+                  "trace_lng": 121.488006,
+                  "trace_file": "geo/qilan777.geojson"
+                }
+              ],
+              "lat": 24.6018801,
+              "lng": 121.5158245,
+              "point_source": "place"
+            }
+          ],
+          "has_overlay": true,
+          "overlay_file": "geo/regions/re2e4525e58__rb0f9009167.geojson",
+          "overlay_source": "auto",
+          "overlay_bounds": [
+            [
+              24.604791,
+              121.482173
+            ],
+            [
+              24.86769,
+              121.799032
+            ]
+          ]
+        },
+        {
+          "name": "彰化縣",
+          "name_zh": "彰化縣",
+          "name_en": "彰化縣",
+          "localities": [
+            {
+              "name": "鹿港・ARTC 車輛研究測試中心",
+              "name_zh": "鹿港・",
+              "name_en": "ARTC 車輛研究測試中心",
+              "has_point": true,
+              "tracks": [
+                {
+                  "track_world_code": "artc",
+                  "track_display_name": "ARTC 車輛測試場",
+                  "world_name": "ARTC Vehicle Test Facility",
+                  "world_url": "",
+                  "system_name": "CVS",
+                  "track_env": "測試場",
+                  "difficulty": "",
+                  "route_count": 0,
+                  "record_count": 0,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                }
+              ],
+              "lat": 24.060361,
+              "lng": 120.385444,
+              "point_source": "place"
+            }
+          ]
+        },
+        {
+          "name": "花蓮縣・臺東縣",
+          "name_zh": "花蓮縣・臺東縣",
+          "name_en": "花蓮縣・臺東縣",
+          "localities": [
+            {
+              "name": "玉長公路（玉里－長濱）",
+              "name_zh": "玉長公路（玉里－長濱）",
+              "name_en": "玉長公路（玉里－長濱）",
+              "has_point": true,
+              "tracks": [
+                {
+                  "track_world_code": "pt_ych_starriver_arts",
+                  "track_display_name": "玉長公路",
+                  "world_name": "Yuli-Changbin",
+                  "world_url": "https://vrchat.com/home/world/wrld_3b184bcb-26cb-4d7a-bbfa-091fbfbb093a",
+                  "system_name": "CVS",
+                  "track_env": "山道",
+                  "difficulty": "中等",
+                  "route_count": 4,
+                  "record_count": 121,
+                  "has_trace": true,
+                  "has_poster": false,
+                  "poster_ext": null,
+                  "trace_lat": 23.264033,
+                  "trace_lng": 121.386162,
+                  "trace_file": "geo/pt_ych_starriver_arts.geojson"
+                }
+              ],
+              "lat": 23.264033,
+              "lng": 121.386162,
+              "point_source": "trace"
+            }
+          ],
+          "has_overlay": true,
+          "overlay_file": "geo/regions/re2e4525e58__r1930bdf27e.geojson",
+          "overlay_source": "manual",
+          "overlay_bounds": [
+            [
+              24.15559,
+              121.309989
+            ],
+            [
+              24.86769,
+              121.799032
+            ]
+          ]
+        },
+        {
+          "name": "苗栗縣",
+          "name_zh": "苗栗縣",
+          "name_en": "苗栗縣",
+          "localities": [
+            {
+              "name": "舊山線（勝興－龍騰）",
+              "name_zh": "舊山線（勝興－龍騰）",
+              "name_en": "舊山線（勝興－龍騰）",
+              "has_point": true,
+              "tracks": [
+                {
+                  "track_world_code": "old_mountain_line",
+                  "track_display_name": "舊山線",
+                  "world_name": "Old Mountain Line",
+                  "world_url": "",
+                  "system_name": "CVS",
+                  "track_env": "山區",
+                  "difficulty": "",
+                  "route_count": 0,
+                  "record_count": 0,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                }
+              ],
+              "lat": 24.38823,
+              "lng": 120.7821,
+              "point_source": "place"
+            }
+          ]
+        },
+        {
+          "name": "虛構",
+          "name_zh": "虛構",
+          "name_en": "虛構",
+          "localities": [
+            {
+              "name": "虛構",
+              "name_zh": "虛構",
+              "name_en": "虛構",
+              "has_point": true,
+              "tracks": [
+                {
+                  "track_world_code": "starsight_starriver_arts",
+                  "track_display_name": "觀星山",
+                  "world_name": "StarSight",
+                  "world_url": "https://vrchat.com/home/world/wrld_c0f03f3e-ca4c-48cb-8aea-14ed13c1ee03",
+                  "system_name": "CVS",
+                  "track_env": "山道",
+                  "difficulty": "簡單",
+                  "route_count": 1,
+                  "record_count": 102,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                }
+              ],
+              "lat": 23.55,
+              "lng": 119.3,
+              "point_source": "place"
+            }
+          ]
+        },
+        {
+          "name": "高雄市",
+          "name_zh": "高雄市",
+          "name_en": "高雄市",
+          "localities": [
+            {
+              "name": "茂林多納",
+              "name_zh": "茂林多納",
+              "name_en": "茂林多納",
+              "has_point": true,
+              "tracks": [
+                {
+                  "track_world_code": "maolin_duona",
+                  "track_display_name": "Project T 茂林多納",
+                  "world_name": "Project T 茂林多納",
+                  "world_url": "",
+                  "system_name": "ChikuwaVehicleSystem",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 2,
+                  "record_count": 14,
+                  "has_trace": true,
+                  "has_poster": false,
+                  "poster_ext": null,
+                  "trace_lat": 22.91098,
+                  "trace_lng": 120.690853,
+                  "trace_file": "geo/maolin_duona.geojson"
+                }
+              ],
+              "lat": 22.9106,
+              "lng": 120.7163,
+              "point_source": "place"
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "日本Japan",
       "name_zh": "日本",
@@ -154,6 +525,31 @@
               ],
               "lat": 34.778,
               "lng": 135.264,
+              "point_source": "place"
+            },
+            {
+              "name": "再度山Mt. Futatabi",
+              "name_zh": "再度山",
+              "name_en": "Mt. Futatabi",
+              "has_point": true,
+              "tracks": [
+                {
+                  "track_world_code": "futatabi_sleepy_trippy",
+                  "track_display_name": "Mt. Futatabi",
+                  "world_name": "Mt. Futatabi",
+                  "world_url": "",
+                  "system_name": "",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 1,
+                  "record_count": 134,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                }
+              ],
+              "lat": 34.7186354,
+              "lng": 135.1780198,
               "point_source": "place"
             },
             {
@@ -1488,7 +1884,7 @@
                   "track_env": "山道",
                   "difficulty": "中等",
                   "route_count": 2,
-                  "record_count": 97,
+                  "record_count": 98,
                   "has_trace": true,
                   "has_poster": false,
                   "poster_ext": null,
@@ -1575,6 +1971,20 @@
               "name_en": "Usui",
               "has_point": true,
               "tracks": [
+                {
+                  "track_world_code": "usui_pass_virtual_keto",
+                  "track_display_name": "Usui Pass Virtual",
+                  "world_name": "Usui Pass Virtual",
+                  "world_url": "",
+                  "system_name": "ChikuwaVehicleSystem",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 1,
+                  "record_count": 2,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                },
                 {
                   "track_world_code": "usui_rave_stage",
                   "track_display_name": "Usui˸ Rave Stage",
@@ -1965,7 +2375,7 @@
               "has_point": false,
               "tracks": [
                 {
-                  "track_world_code": "unknown_lamina_03",
+                  "track_world_code": "osagi_sankan_lamina_03",
                   "track_display_name": "大鷺山間サーキット",
                   "world_name": "大鷺山間サーキット",
                   "world_url": "https://vrchat.com/home/world/wrld_1c9dfe19-354f-48c5-b36b-47468a598885",
@@ -1981,13 +2391,35 @@
               ]
             },
             {
+              "name": "昭和City Showa City",
+              "name_zh": "昭和",
+              "name_en": "City Showa City",
+              "has_point": false,
+              "tracks": [
+                {
+                  "track_world_code": "japan_showa_city_drive",
+                  "track_display_name": "Japan Showa City Drive",
+                  "world_name": "Japan Showa City Drive",
+                  "world_url": "",
+                  "system_name": "ChikuwaVehicleSystem",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 1,
+                  "record_count": 2,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                }
+              ]
+            },
+            {
               "name": "淵森Fuchimori",
               "name_zh": "淵森",
               "name_en": "Fuchimori",
               "has_point": false,
               "tracks": [
                 {
-                  "track_world_code": "unknown",
+                  "track_world_code": "fuchimori_calme",
                   "track_display_name": "淵森国際サーキット",
                   "world_name": "FUCHIMORI INTERNATIONAL CIRCUIT",
                   "world_url": "https://vrchat.com/home/world/wrld_849a73f5-c4f9-4e99-b4dd-1355b21c2918",
@@ -1995,7 +2427,7 @@
                   "track_env": "賽道",
                   "difficulty": "中等",
                   "route_count": 1,
-                  "record_count": 13,
+                  "record_count": 14,
                   "has_trace": false,
                   "has_poster": false,
                   "poster_ext": null
@@ -2069,11 +2501,47 @@
               ]
             },
             {
+              "name": "速ヶ浦Sumigaura",
+              "name_zh": "速ヶ浦",
+              "name_en": "Sumigaura",
+              "has_point": false,
+              "tracks": [
+                {
+                  "track_world_code": "sumigaura_goro_wolf",
+                  "track_display_name": "速ヶ浦レーシングリゾート",
+                  "world_name": "速ヶ浦レーシングリゾート -Sumigaura Racing Resort-",
+                  "world_url": "https://vrchat.com/home/world/wrld_15bf32a3-8cb0-45b1-83f6-376cea3688be",
+                  "system_name": "ChikuwaVehicleSystem",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 1,
+                  "record_count": 1,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                }
+              ]
+            },
+            {
               "name": "雙鏡湖Futatsukane",
               "name_zh": "雙鏡湖",
               "name_en": "Futatsukane",
               "has_point": false,
               "tracks": [
+                {
+                  "track_world_code": "futatsukane_night_calme",
+                  "track_display_name": "双ツ鏡湖外周道~Night~ -ChikuwaVehicleSystem2-",
+                  "world_name": "双ツ鏡湖外周道~Night~ -ChikuwaVehicleSystem2-",
+                  "world_url": "https://vrchat.com/home/world/wrld_0ac1d9ba-acd1-4800-b3f4-97962badbc26",
+                  "system_name": "CVS",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 0,
+                  "record_count": 0,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                },
                 {
                   "track_world_code": "futatsukane",
                   "track_display_name": "雙鏡湖外環道",
@@ -2089,6 +2557,116 @@
                   "poster_ext": null
                 }
               ]
+            },
+            {
+              "name": "鳩宮Hatomiya",
+              "name_zh": "鳩宮",
+              "name_en": "Hatomiya",
+              "has_point": false,
+              "tracks": [
+                {
+                  "track_world_code": "hatomiya_circuit",
+                  "track_display_name": "鳩宮サーキット",
+                  "world_name": "鳩宮サーキット (CVS2)",
+                  "world_url": "https://vrchat.com/home/world/wrld_677decd8-b5c2-47e7-a690-3b0da28f49dc",
+                  "system_name": "CVS2",
+                  "track_env": "賽道",
+                  "difficulty": "",
+                  "route_count": 1,
+                  "record_count": 3,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "中國China",
+      "name_zh": "中國",
+      "name_en": "China",
+      "regions": [
+        {
+          "name": "四川Sichuan",
+          "name_zh": "四川",
+          "name_en": "Sichuan",
+          "localities": [
+            {
+              "name": "簡陽Jianyang",
+              "name_zh": "簡陽",
+              "name_en": "Jianyang",
+              "has_point": true,
+              "tracks": [
+                {
+                  "track_world_code": "tianfu_international_hayes",
+                  "track_display_name": "天府國際賽道",
+                  "world_name": "天府國際賽道",
+                  "world_url": "",
+                  "system_name": "ChikuwaVehicleSystem",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 1,
+                  "record_count": 17,
+                  "has_trace": true,
+                  "has_poster": false,
+                  "poster_ext": null,
+                  "trace_lat": 30.496824,
+                  "trace_lng": 104.431892,
+                  "trace_file": "geo/tianfu_international_hayes.geojson"
+                }
+              ],
+              "lat": 30.4927841,
+              "lng": 104.4338264,
+              "point_source": "place"
+            }
+          ]
+        },
+        {
+          "name": "新疆Xinjiang",
+          "name_zh": "新疆",
+          "name_en": "Xinjiang",
+          "localities": [
+            {
+              "name": "巴音布魯克Bayanbulak",
+              "name_zh": "巴音布魯克",
+              "name_en": "Bayanbulak",
+              "has_point": true,
+              "tracks": [
+                {
+                  "track_world_code": "bayanbulak_hayes",
+                  "track_display_name": "巴音布鲁克赛道-Bayanbulak",
+                  "world_name": "巴音布鲁克赛道-Bayanbulak",
+                  "world_url": "",
+                  "system_name": "ChikuwaVehicleSystem",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 1,
+                  "record_count": 32,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                },
+                {
+                  "track_world_code": "bayanbulak_asphalt_hayes",
+                  "track_display_name": "巴音布鲁克赛道-柏油-Bayanbulak-Asphalt",
+                  "world_name": "巴音布鲁克赛道-柏油-Bayanbulak-Asphalt",
+                  "world_url": "",
+                  "system_name": "ChikuwaVehicleSystem",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 1,
+                  "record_count": 9,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                }
+              ],
+              "lat": 42.8976595,
+              "lng": 84.1012479,
+              "point_source": "place"
             }
           ]
         }
@@ -2127,298 +2705,6 @@
               ],
               "lat": -6.21861,
               "lng": 106.80255,
-              "point_source": "place"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "台灣",
-      "name_zh": "台灣",
-      "name_en": "台灣",
-      "regions": [
-        {
-          "name": "南投縣",
-          "name_zh": "南投縣",
-          "name_en": "南投縣",
-          "localities": [
-            {
-              "name": "日月潭",
-              "name_zh": "日月潭",
-              "name_en": "日月潭",
-              "has_point": true,
-              "tracks": [
-                {
-                  "track_world_code": "sunmoonlake_crimsonfox",
-                  "track_display_name": "日月潭外周道 Sun Moon Lake",
-                  "world_name": "日月潭外周道 Sun Moon Lake",
-                  "world_url": "https://vrchat.com/home/world/wrld_6e465490-9b15-4d2b-b4fe-1ea06e09e55a",
-                  "system_name": "",
-                  "track_env": "",
-                  "difficulty": "",
-                  "route_count": 0,
-                  "record_count": 0,
-                  "has_trace": false,
-                  "has_poster": false,
-                  "poster_ext": null
-                }
-              ],
-              "lat": 23.852328,
-              "lng": 120.928607,
-              "point_source": "place"
-            },
-            {
-              "name": "武嶺",
-              "name_zh": "武嶺",
-              "name_en": "武嶺",
-              "has_point": true,
-              "tracks": [
-                {
-                  "track_world_code": "pt_wuling_starriver_arts",
-                  "track_display_name": "武嶺(銀嶺)",
-                  "world_name": "Wuling(SilverSummit)",
-                  "world_url": "",
-                  "system_name": "Unknown",
-                  "track_env": "山道",
-                  "difficulty": "困難",
-                  "route_count": 1,
-                  "record_count": 2,
-                  "has_trace": true,
-                  "has_poster": false,
-                  "poster_ext": null,
-                  "trace_lat": 24.1219585,
-                  "trace_lng": 121.2727393,
-                  "trace_file": "geo/pt_wuling_starriver_arts.geojson"
-                }
-              ],
-              "lat": 24.137317,
-              "lng": 121.275606,
-              "point_source": "place"
-            }
-          ]
-        },
-        {
-          "name": "嘉義市",
-          "name_zh": "嘉義市",
-          "name_en": "嘉義市",
-          "localities": [
-            {
-              "name": "蘭潭",
-              "name_zh": "蘭潭",
-              "name_en": "蘭潭",
-              "has_point": true,
-              "tracks": [
-                {
-                  "track_world_code": "lantan",
-                  "track_display_name": "蘭潭",
-                  "world_name": "Lantan",
-                  "world_url": "",
-                  "system_name": "CVS",
-                  "track_env": "山道",
-                  "difficulty": "",
-                  "route_count": 0,
-                  "record_count": 0,
-                  "has_trace": false,
-                  "has_poster": false,
-                  "poster_ext": null
-                }
-              ],
-              "lat": 23.46544,
-              "lng": 120.4802,
-              "point_source": "place"
-            }
-          ]
-        },
-        {
-          "name": "宜蘭縣",
-          "name_zh": "宜蘭縣",
-          "name_en": "宜蘭縣",
-          "localities": [
-            {
-              "name": "九彎十八拐（北宜公路）",
-              "name_zh": "九彎十八拐（北宜公路）",
-              "name_en": "九彎十八拐（北宜公路）",
-              "has_point": true,
-              "tracks": [
-                {
-                  "track_world_code": "pt_9t_starriver_arts",
-                  "track_display_name": "九彎十八拐CVS",
-                  "world_name": "PT:9T",
-                  "world_url": "https://vrchat.com/home/world/wrld_c4d985d3-11de-4a89-9e8b-60b0342a1676",
-                  "system_name": "CVS",
-                  "track_env": "山道",
-                  "difficulty": "困難",
-                  "route_count": 1,
-                  "record_count": 11,
-                  "has_trace": true,
-                  "has_poster": false,
-                  "poster_ext": null,
-                  "trace_lat": 24.858635,
-                  "trace_lng": 121.795063,
-                  "trace_file": "geo/pt_9t_starriver_arts.geojson"
-                },
-                {
-                  "track_world_code": "projectt9turnstaiwantougesacc_starrivera",
-                  "track_display_name": "九彎十八拐Sacc",
-                  "world_name": "Project T 9 Turns Taiwan Touge Sacc 九彎十八拐",
-                  "world_url": "https://vrchat.com/home/world/wrld_a6f9cdae-d393-4572-b019-015e4ec6eb35",
-                  "system_name": "Sacc",
-                  "track_env": "山道",
-                  "difficulty": "",
-                  "route_count": 0,
-                  "record_count": 0,
-                  "has_trace": false,
-                  "has_poster": false,
-                  "poster_ext": null
-                }
-              ],
-              "lat": 24.886,
-              "lng": 121.714,
-              "point_source": "place"
-            }
-          ]
-        },
-        {
-          "name": "彰化縣",
-          "name_zh": "彰化縣",
-          "name_en": "彰化縣",
-          "localities": [
-            {
-              "name": "鹿港・ARTC 車輛研究測試中心",
-              "name_zh": "鹿港・",
-              "name_en": "ARTC 車輛研究測試中心",
-              "has_point": true,
-              "tracks": [
-                {
-                  "track_world_code": "artc",
-                  "track_display_name": "ARTC 車輛測試場",
-                  "world_name": "ARTC Vehicle Test Facility",
-                  "world_url": "",
-                  "system_name": "CVS",
-                  "track_env": "測試場",
-                  "difficulty": "",
-                  "route_count": 0,
-                  "record_count": 0,
-                  "has_trace": false,
-                  "has_poster": false,
-                  "poster_ext": null
-                }
-              ],
-              "lat": 24.060361,
-              "lng": 120.385444,
-              "point_source": "place"
-            }
-          ]
-        },
-        {
-          "name": "花蓮縣・臺東縣",
-          "name_zh": "花蓮縣・臺東縣",
-          "name_en": "花蓮縣・臺東縣",
-          "localities": [
-            {
-              "name": "玉長公路（玉里－長濱）",
-              "name_zh": "玉長公路（玉里－長濱）",
-              "name_en": "玉長公路（玉里－長濱）",
-              "has_point": true,
-              "tracks": [
-                {
-                  "track_world_code": "pt_ych_starriver_arts",
-                  "track_display_name": "玉長公路",
-                  "world_name": "Yuli-Changbin",
-                  "world_url": "https://vrchat.com/home/world/wrld_3b184bcb-26cb-4d7a-bbfa-091fbfbb093a",
-                  "system_name": "CVS",
-                  "track_env": "山道",
-                  "difficulty": "中等",
-                  "route_count": 4,
-                  "record_count": 121,
-                  "has_trace": true,
-                  "has_poster": false,
-                  "poster_ext": null,
-                  "trace_lat": 23.264033,
-                  "trace_lng": 121.386162,
-                  "trace_file": "geo/pt_ych_starriver_arts.geojson"
-                }
-              ],
-              "lat": 23.264033,
-              "lng": 121.386162,
-              "point_source": "trace"
-            }
-          ],
-          "has_overlay": true,
-          "overlay_file": "geo/regions/re2e4525e58__r1930bdf27e.geojson",
-          "overlay_source": "manual",
-          "overlay_bounds": [
-            [
-              24.15559,
-              121.309989
-            ],
-            [
-              24.86769,
-              121.799032
-            ]
-          ]
-        },
-        {
-          "name": "苗栗縣",
-          "name_zh": "苗栗縣",
-          "name_en": "苗栗縣",
-          "localities": [
-            {
-              "name": "舊山線（勝興－龍騰）",
-              "name_zh": "舊山線（勝興－龍騰）",
-              "name_en": "舊山線（勝興－龍騰）",
-              "has_point": true,
-              "tracks": [
-                {
-                  "track_world_code": "old_mountain_line",
-                  "track_display_name": "舊山線",
-                  "world_name": "Old Mountain Line",
-                  "world_url": "",
-                  "system_name": "CVS",
-                  "track_env": "山區",
-                  "difficulty": "",
-                  "route_count": 0,
-                  "record_count": 0,
-                  "has_trace": false,
-                  "has_poster": false,
-                  "poster_ext": null
-                }
-              ],
-              "lat": 24.38823,
-              "lng": 120.7821,
-              "point_source": "place"
-            }
-          ]
-        },
-        {
-          "name": "虛構",
-          "name_zh": "虛構",
-          "name_en": "虛構",
-          "localities": [
-            {
-              "name": "虛構",
-              "name_zh": "虛構",
-              "name_en": "虛構",
-              "has_point": true,
-              "tracks": [
-                {
-                  "track_world_code": "starsight_starriver_arts",
-                  "track_display_name": "觀星山",
-                  "world_name": "StarSight",
-                  "world_url": "https://vrchat.com/home/world/wrld_c0f03f3e-ca4c-48cb-8aea-14ed13c1ee03",
-                  "system_name": "CVS",
-                  "track_env": "山道",
-                  "difficulty": "簡單",
-                  "route_count": 1,
-                  "record_count": 102,
-                  "has_trace": false,
-                  "has_poster": false,
-                  "poster_ext": null
-                }
-              ],
-              "lat": 23.55,
-              "lng": 119.3,
               "point_source": "place"
             }
           ]
@@ -2560,7 +2846,7 @@
                   "track_env": "山道",
                   "difficulty": "極困難",
                   "route_count": 2,
-                  "record_count": 16,
+                  "record_count": 17,
                   "has_trace": false,
                   "has_poster": false,
                   "poster_ext": null
@@ -2748,6 +3034,45 @@
               ],
               "lat": 43.97757,
               "lng": 7.3916,
+              "point_source": "place"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "澳洲Australia",
+      "name_zh": "澳洲",
+      "name_en": "Australia",
+      "regions": [
+        {
+          "name": "新南威爾斯New South Wales",
+          "name_zh": "新南威爾斯",
+          "name_en": "New South Wales",
+          "localities": [
+            {
+              "name": "巴瑟斯特Bathurst",
+              "name_zh": "巴瑟斯特",
+              "name_en": "Bathurst",
+              "has_point": true,
+              "tracks": [
+                {
+                  "track_world_code": "bathurst_v8_supercars_cvs2",
+                  "track_display_name": "Bathurst V8 Supercars CVS2",
+                  "world_name": "Bathurst V8 Supercars CVS2",
+                  "world_url": "",
+                  "system_name": "Unknown",
+                  "track_env": "賽道",
+                  "difficulty": "",
+                  "route_count": 2,
+                  "record_count": 24,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                }
+              ],
+              "lat": -33.4455699,
+              "lng": 149.5573412,
               "point_source": "place"
             }
           ]
@@ -4145,6 +4470,20 @@
                   "poster_ext": null
                 },
                 {
+                  "track_world_code": "m_twin_circuit_hoshimi_sora",
+                  "track_display_name": "M TWIN CIRCUIT",
+                  "world_name": "M TWIN CIRCUIT",
+                  "world_url": "",
+                  "system_name": "ChikuwaVehicleSystem",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 1,
+                  "record_count": 1,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                },
+                {
                   "track_world_code": "mountainrun_afeminineg",
                   "track_display_name": "Mountain Run",
                   "world_name": "Mountain Run",
@@ -4251,7 +4590,7 @@
                   "track_env": "拉力",
                   "difficulty": "",
                   "route_count": 2,
-                  "record_count": 6,
+                  "record_count": 9,
                   "has_trace": false,
                   "has_poster": false,
                   "poster_ext": null
@@ -4509,6 +4848,34 @@
                   "poster_ext": null
                 },
                 {
+                  "track_world_code": "world660",
+                  "track_display_name": "world660",
+                  "world_name": "world660",
+                  "world_url": "",
+                  "system_name": "Unknown",
+                  "track_env": "賽道",
+                  "difficulty": "",
+                  "route_count": 1,
+                  "record_count": 1,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                },
+                {
+                  "track_world_code": "world660_canada_dadei80s",
+                  "track_display_name": "world660 in Canada",
+                  "world_name": "world660 in Canada",
+                  "world_url": "",
+                  "system_name": "ChikuwaVehicleSystem",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 1,
+                  "record_count": 7,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                },
+                {
                   "track_world_code": "line_foreststage",
                   "track_display_name": "三之白LINE ForestStage",
                   "world_name": "三之白LINE ForestStage",
@@ -4532,6 +4899,20 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                },
+                {
+                  "track_world_code": "urban_highway_no3_nharuka",
+                  "track_display_name": "都市高速３号湾岸環状線",
+                  "world_name": "都市高速３号湾岸環状線 - Urban Highway No․ 3 Bayshore Circular Route -",
+                  "world_url": "",
+                  "system_name": "ChikuwaVehicleSystem",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 1,
+                  "record_count": 1,
                   "has_trace": false,
                   "has_poster": false,
                   "poster_ext": null
@@ -4615,6 +4996,20 @@
                   "poster_ext": null
                 },
                 {
+                  "track_world_code": "complex_string_jintei",
+                  "track_display_name": "Complex String",
+                  "world_name": "Complex String",
+                  "world_url": "https://vrchat.com/home/world/wrld_904aec1c-efa4-4e70-a807-e38b7e07b8c0",
+                  "system_name": "Sacc",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 1,
+                  "record_count": 1,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                },
+                {
                   "track_world_code": "deep_forest_raceway_cvs2",
                   "track_display_name": "Deep Forest Raceway CVS2",
                   "world_name": "Deep Forest Raceway CVS2",
@@ -4652,6 +5047,20 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                },
+                {
+                  "track_world_code": "italian_hilltop_town_jintei",
+                  "track_display_name": "Italian Hilltop Town",
+                  "world_name": "Italian Hilltop Town",
+                  "world_url": "",
+                  "system_name": "ChikuwaVehicleSystem",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 1,
+                  "record_count": 10,
                   "has_trace": false,
                   "has_poster": false,
                   "poster_ext": null
@@ -4727,6 +5136,20 @@
                   "poster_ext": null
                 },
                 {
+                  "track_world_code": "seaside_route_765_theraiden96",
+                  "track_display_name": "Seaside Route 765",
+                  "world_name": "Seaside Route 765",
+                  "world_url": "",
+                  "system_name": "ChikuwaVehicleSystem",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 1,
+                  "record_count": 1,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                },
+                {
                   "track_world_code": "thefastandthefurioustokyodrift_sui_jintei",
                   "track_display_name": "The Fast And The Furious Tokyo Drift˸ Suicide Mountain",
                   "world_name": "The Fast And The Furious Tokyo Drift˸ Suicide Mountain",
@@ -4769,21 +5192,7 @@
                   "poster_ext": null
                 },
                 {
-                  "track_world_code": "night_calme",
-                  "track_display_name": "双ツ鏡湖外周道~Night~ -ChikuwaVehicleSystem2-",
-                  "world_name": "双ツ鏡湖外周道~Night~ -ChikuwaVehicleSystem2-",
-                  "world_url": "https://vrchat.com/home/world/wrld_0ac1d9ba-acd1-4800-b3f4-97962badbc26",
-                  "system_name": "CVS",
-                  "track_env": "",
-                  "difficulty": "",
-                  "route_count": 0,
-                  "record_count": 0,
-                  "has_trace": false,
-                  "has_poster": false,
-                  "poster_ext": null
-                },
-                {
-                  "track_world_code": "unknown_calme",
+                  "track_world_code": "w_e3ca7f8a_calme",
                   "track_display_name": "座辰モーターパーク",
                   "world_name": "座辰モーターパーク",
                   "world_url": "https://vrchat.com/home/world/wrld_e3ca7f8a-3203-4bc2-8874-bd59e0a0546d",
@@ -4853,7 +5262,7 @@
                   "poster_ext": null
                 },
                 {
-                  "track_world_code": "returns_calme",
+                  "track_world_code": "hanamagari_returns_calme",
                   "track_display_name": "鼻曲り峠RETURNS-ChikuwaVehicleSystem2-",
                   "world_name": "鼻曲り峠RETURNS-ChikuwaVehicleSystem2-",
                   "world_url": "https://vrchat.com/home/world/wrld_82cbef97-2510-4c8a-81a7-bb26b419f8bb",
@@ -4915,275 +5324,62 @@
       ]
     }
   ],
-  "unlocated": [
-    {
-      "track_world_code": "bathurst_v8_supercars_cvs2",
-      "track_display_name": "Bathurst V8 Supercars CVS2",
-      "world_name": "Bathurst V8 Supercars CVS2",
-      "world_url": "",
-      "system_name": "Unknown",
-      "track_env": "賽道",
-      "difficulty": "",
-      "route_count": 2,
-      "record_count": 24,
-      "has_trace": false,
-      "has_poster": false,
-      "poster_ext": null
-    },
-    {
-      "track_world_code": "italian_hilltop_town_jintei",
-      "track_display_name": "Italian Hilltop Town",
-      "world_name": "Italian Hilltop Town",
-      "world_url": "",
-      "system_name": "ChikuwaVehicleSystem",
-      "track_env": "",
-      "difficulty": "",
-      "route_count": 1,
-      "record_count": 10,
-      "has_trace": false,
-      "has_poster": false,
-      "poster_ext": null
-    },
-    {
-      "track_world_code": "japan_showa_city_drive",
-      "track_display_name": "Japan Showa City Drive",
-      "world_name": "Japan Showa City Drive",
-      "world_url": "",
-      "system_name": "ChikuwaVehicleSystem",
-      "track_env": "",
-      "difficulty": "",
-      "route_count": 1,
-      "record_count": 2,
-      "has_trace": false,
-      "has_poster": false,
-      "poster_ext": null
-    },
-    {
-      "track_world_code": "m_twin_circuit_hoshimi_sora",
-      "track_display_name": "M TWIN CIRCUIT",
-      "world_name": "M TWIN CIRCUIT",
-      "world_url": "",
-      "system_name": "ChikuwaVehicleSystem",
-      "track_env": "",
-      "difficulty": "",
-      "route_count": 1,
-      "record_count": 1,
-      "has_trace": false,
-      "has_poster": false,
-      "poster_ext": null
-    },
-    {
-      "track_world_code": "futatabi_sleepy_trippy",
-      "track_display_name": "Mt. Futatabi",
-      "world_name": "Mt. Futatabi",
-      "world_url": "",
-      "system_name": "",
-      "track_env": "",
-      "difficulty": "",
-      "route_count": 1,
-      "record_count": 133,
-      "has_trace": false,
-      "has_poster": false,
-      "poster_ext": null
-    },
-    {
-      "track_world_code": "maolin_duona",
-      "track_display_name": "Project T 茂林多納",
-      "world_name": "Project T 茂林多納",
-      "world_url": "",
-      "system_name": "ChikuwaVehicleSystem",
-      "track_env": "",
-      "difficulty": "",
-      "route_count": 2,
-      "record_count": 14,
-      "has_trace": false,
-      "has_poster": false,
-      "poster_ext": null
-    },
-    {
-      "track_world_code": "qilan777",
-      "track_display_name": "ProjectT:QiLan 777",
-      "world_name": "ProjectT:QiLan 777",
-      "world_url": "",
-      "system_name": "ChikuwaVehicleSystem",
-      "track_env": "",
-      "difficulty": "",
-      "route_count": 2,
-      "record_count": 10,
-      "has_trace": false,
-      "has_poster": false,
-      "poster_ext": null
-    },
-    {
-      "track_world_code": "seaside_route_765_theraiden96",
-      "track_display_name": "Seaside Route 765",
-      "world_name": "Seaside Route 765",
-      "world_url": "",
-      "system_name": "ChikuwaVehicleSystem",
-      "track_env": "",
-      "difficulty": "",
-      "route_count": 1,
-      "record_count": 1,
-      "has_trace": false,
-      "has_poster": false,
-      "poster_ext": null
-    },
-    {
-      "track_world_code": "usui_pass_virtual_keto",
-      "track_display_name": "Usui Pass Virtual",
-      "world_name": "Usui Pass Virtual",
-      "world_url": "",
-      "system_name": "ChikuwaVehicleSystem",
-      "track_env": "",
-      "difficulty": "",
-      "route_count": 1,
-      "record_count": 2,
-      "has_trace": false,
-      "has_poster": false,
-      "poster_ext": null
-    },
-    {
-      "track_world_code": "world660",
-      "track_display_name": "world660",
-      "world_name": "world660",
-      "world_url": "",
-      "system_name": "Unknown",
-      "track_env": "賽道",
-      "difficulty": "",
-      "route_count": 1,
-      "record_count": 1,
-      "has_trace": false,
-      "has_poster": false,
-      "poster_ext": null
-    },
-    {
-      "track_world_code": "world660_canada_dadei80s",
-      "track_display_name": "world660 in Canada",
-      "world_name": "world660 in Canada",
-      "world_url": "",
-      "system_name": "ChikuwaVehicleSystem",
-      "track_env": "",
-      "difficulty": "",
-      "route_count": 1,
-      "record_count": 7,
-      "has_trace": false,
-      "has_poster": false,
-      "poster_ext": null
-    },
-    {
-      "track_world_code": "tianfu_international_hayes",
-      "track_display_name": "天府國際賽道",
-      "world_name": "天府國際賽道",
-      "world_url": "",
-      "system_name": "ChikuwaVehicleSystem",
-      "track_env": "",
-      "difficulty": "",
-      "route_count": 1,
-      "record_count": 17,
-      "has_trace": false,
-      "has_poster": false,
-      "poster_ext": null
-    },
-    {
-      "track_world_code": "bayanbulak_hayes",
-      "track_display_name": "巴音布鲁克赛道-Bayanbulak",
-      "world_name": "巴音布鲁克赛道-Bayanbulak",
-      "world_url": "",
-      "system_name": "ChikuwaVehicleSystem",
-      "track_env": "",
-      "difficulty": "",
-      "route_count": 1,
-      "record_count": 32,
-      "has_trace": false,
-      "has_poster": false,
-      "poster_ext": null
-    },
-    {
-      "track_world_code": "bayanbulak_asphalt_hayes",
-      "track_display_name": "巴音布鲁克赛道-柏油-Bayanbulak-Asphalt",
-      "world_name": "巴音布鲁克赛道-柏油-Bayanbulak-Asphalt",
-      "world_url": "",
-      "system_name": "ChikuwaVehicleSystem",
-      "track_env": "",
-      "difficulty": "",
-      "route_count": 1,
-      "record_count": 9,
-      "has_trace": false,
-      "has_poster": false,
-      "poster_ext": null
-    },
-    {
-      "track_world_code": "urban_highway_no3_nharuka",
-      "track_display_name": "都市高速３号湾岸環状線",
-      "world_name": "都市高速３号湾岸環状線 - Urban Highway No․ 3 Bayshore Circular Route -",
-      "world_url": "",
-      "system_name": "ChikuwaVehicleSystem",
-      "track_env": "",
-      "difficulty": "",
-      "route_count": 1,
-      "record_count": 1,
-      "has_trace": false,
-      "has_poster": false,
-      "poster_ext": null
-    },
-    {
-      "track_world_code": "hatomiya_circuit",
-      "track_display_name": "鳩宮サーキット",
-      "world_name": "鳩宮サーキット (CVS2)",
-      "world_url": "https://vrchat.com/home/world/wrld_677decd8-b5c2-47e7-a690-3b0da28f49dc",
-      "system_name": "CVS2",
-      "track_env": "賽道",
-      "difficulty": "",
-      "route_count": 1,
-      "record_count": 3,
-      "has_trace": false,
-      "has_poster": false,
-      "poster_ext": null
-    }
-  ],
-  "warnings": [
-    "hatomiya_circuit 的國家/地名只填了一半,先列入未定位"
-  ],
+  "unlocated": [],
+  "warnings": [],
   "category_style": {
     "colors": {
-      "印尼Indonesia|Sacc": "hsl(0, 28%, 64%)",
-      "台灣|CVS": "hsl(26, 78%, 62%)",
-      "台灣|Sacc": "hsl(26, 28%, 64%)",
-      "台灣|Unknown": "hsl(26, 45%, 62%)",
-      "奧地利Austria|CVS": "hsl(51, 78%, 62%)",
-      "奧地利Austria|Unknown": "hsl(51, 45%, 62%)",
-      "德國Germany|CVS": "hsl(77, 78%, 62%)",
-      "德國Germany|Sacc": "hsl(77, 28%, 64%)",
-      "摩納哥Monaco|CVS": "hsl(103, 78%, 62%)",
-      "摩納哥Monaco|Sacc": "hsl(103, 28%, 64%)",
-      "日本Japan|CVS": "hsl(129, 78%, 62%)",
-      "日本Japan|CVS2": "hsl(129, 45%, 62%)",
-      "日本Japan|Sacc": "hsl(129, 28%, 64%)",
-      "日本Japan|Unknown": "hsl(129, 45%, 62%)",
-      "未知Unknown|CVS": "hsl(154, 78%, 62%)",
-      "未知Unknown|Sacc": "hsl(154, 28%, 64%)",
-      "未知Unknown|Unknown": "hsl(154, 45%, 62%)",
+      "中國China|ChikuwaVehicleSystem": "hsl(0, 45%, 62%)",
+      "印尼Indonesia|Sacc": "hsl(22, 28%, 64%)",
+      "台灣|CVS": "hsl(45, 78%, 62%)",
+      "台灣|ChikuwaVehicleSystem": "hsl(45, 45%, 62%)",
+      "台灣|Sacc": "hsl(45, 28%, 64%)",
+      "台灣|Unknown": "hsl(45, 45%, 62%)",
+      "奧地利Austria|CVS": "hsl(68, 78%, 62%)",
+      "奧地利Austria|Unknown": "hsl(68, 45%, 62%)",
+      "德國Germany|CVS": "hsl(90, 78%, 62%)",
+      "德國Germany|Sacc": "hsl(90, 28%, 64%)",
+      "摩納哥Monaco|CVS": "hsl(112, 78%, 62%)",
+      "摩納哥Monaco|Sacc": "hsl(112, 28%, 64%)",
+      "日本Japan|CVS": "hsl(135, 78%, 62%)",
+      "日本Japan|CVS2": "hsl(135, 45%, 62%)",
+      "日本Japan|ChikuwaVehicleSystem": "hsl(135, 45%, 62%)",
+      "日本Japan|Sacc": "hsl(135, 28%, 64%)",
+      "日本Japan|Unknown": "hsl(135, 45%, 62%)",
+      "未知Unknown|CVS": "hsl(158, 78%, 62%)",
+      "未知Unknown|ChikuwaVehicleSystem": "hsl(158, 45%, 62%)",
+      "未知Unknown|Sacc": "hsl(158, 28%, 64%)",
+      "未知Unknown|Unknown": "hsl(158, 45%, 62%)",
       "比利時Belgium|Sacc": "hsl(180, 28%, 64%)",
-      "法國France|Chikuwa Vehicle System": "hsl(206, 45%, 62%)",
-      "法國France|Sacc": "hsl(206, 28%, 64%)",
-      "美國USA|CVS": "hsl(231, 78%, 62%)",
-      "美國USA|Sacc": "hsl(231, 28%, 64%)",
-      "美國USA|Unknown": "hsl(231, 45%, 62%)",
-      "義大利Italy|Sacc": "hsl(257, 28%, 64%)",
-      "義大利Italy|Unknown": "hsl(257, 45%, 62%)",
-      "芬蘭Finland|Unknown": "hsl(283, 45%, 62%)",
-      "英國UK|CVS": "hsl(309, 78%, 62%)",
-      "英國UK|Sacc": "hsl(309, 28%, 64%)",
-      "英國UK|Unknown": "hsl(309, 45%, 62%)",
-      "虛構Fictional|CVS": "hsl(334, 78%, 62%)",
-      "虛構Fictional|Sacc": "hsl(334, 28%, 64%)",
-      "虛構Fictional|Unknown": "hsl(334, 45%, 62%)"
+      "法國France|Chikuwa Vehicle System": "hsl(202, 45%, 62%)",
+      "法國France|Sacc": "hsl(202, 28%, 64%)",
+      "澳洲Australia|Unknown": "hsl(225, 45%, 62%)",
+      "美國USA|CVS": "hsl(248, 78%, 62%)",
+      "美國USA|Sacc": "hsl(248, 28%, 64%)",
+      "美國USA|Unknown": "hsl(248, 45%, 62%)",
+      "義大利Italy|Sacc": "hsl(270, 28%, 64%)",
+      "義大利Italy|Unknown": "hsl(270, 45%, 62%)",
+      "芬蘭Finland|Unknown": "hsl(292, 45%, 62%)",
+      "英國UK|CVS": "hsl(315, 78%, 62%)",
+      "英國UK|Sacc": "hsl(315, 28%, 64%)",
+      "英國UK|Unknown": "hsl(315, 45%, 62%)",
+      "虛構Fictional|CVS": "hsl(338, 78%, 62%)",
+      "虛構Fictional|ChikuwaVehicleSystem": "hsl(338, 45%, 62%)",
+      "虛構Fictional|Sacc": "hsl(338, 28%, 64%)",
+      "虛構Fictional|Unknown": "hsl(338, 45%, 62%)"
     },
     "neutral": "hsl(150, 6%, 52%)",
     "legend": [
       {
+        "key": "中國China|ChikuwaVehicleSystem",
+        "color": "hsl(0, 45%, 62%)",
+        "country": "中國China",
+        "system": "ChikuwaVehicleSystem",
+        "label_zh": "中國·ChikuwaVehicleSystem",
+        "label_en": "China·ChikuwaVehicleSystem"
+      },
+      {
         "key": "印尼Indonesia|Sacc",
-        "color": "hsl(0, 28%, 64%)",
+        "color": "hsl(22, 28%, 64%)",
         "country": "印尼Indonesia",
         "system": "Sacc",
         "label_zh": "印尼·Sacc",
@@ -5191,15 +5387,23 @@
       },
       {
         "key": "台灣|CVS",
-        "color": "hsl(26, 78%, 62%)",
+        "color": "hsl(45, 78%, 62%)",
         "country": "台灣",
         "system": "CVS",
         "label_zh": "台灣·CVS",
         "label_en": "台灣·CVS"
       },
       {
+        "key": "台灣|ChikuwaVehicleSystem",
+        "color": "hsl(45, 45%, 62%)",
+        "country": "台灣",
+        "system": "ChikuwaVehicleSystem",
+        "label_zh": "台灣·ChikuwaVehicleSystem",
+        "label_en": "台灣·ChikuwaVehicleSystem"
+      },
+      {
         "key": "台灣|Sacc",
-        "color": "hsl(26, 28%, 64%)",
+        "color": "hsl(45, 28%, 64%)",
         "country": "台灣",
         "system": "Sacc",
         "label_zh": "台灣·Sacc",
@@ -5207,7 +5411,7 @@
       },
       {
         "key": "台灣|Unknown",
-        "color": "hsl(26, 45%, 62%)",
+        "color": "hsl(45, 45%, 62%)",
         "country": "台灣",
         "system": "Unknown",
         "label_zh": "台灣·Unknown",
@@ -5215,7 +5419,7 @@
       },
       {
         "key": "奧地利Austria|CVS",
-        "color": "hsl(51, 78%, 62%)",
+        "color": "hsl(68, 78%, 62%)",
         "country": "奧地利Austria",
         "system": "CVS",
         "label_zh": "奧地利·CVS",
@@ -5223,7 +5427,7 @@
       },
       {
         "key": "奧地利Austria|Unknown",
-        "color": "hsl(51, 45%, 62%)",
+        "color": "hsl(68, 45%, 62%)",
         "country": "奧地利Austria",
         "system": "Unknown",
         "label_zh": "奧地利·Unknown",
@@ -5231,7 +5435,7 @@
       },
       {
         "key": "德國Germany|CVS",
-        "color": "hsl(77, 78%, 62%)",
+        "color": "hsl(90, 78%, 62%)",
         "country": "德國Germany",
         "system": "CVS",
         "label_zh": "德國·CVS",
@@ -5239,7 +5443,7 @@
       },
       {
         "key": "德國Germany|Sacc",
-        "color": "hsl(77, 28%, 64%)",
+        "color": "hsl(90, 28%, 64%)",
         "country": "德國Germany",
         "system": "Sacc",
         "label_zh": "德國·Sacc",
@@ -5247,7 +5451,7 @@
       },
       {
         "key": "摩納哥Monaco|CVS",
-        "color": "hsl(103, 78%, 62%)",
+        "color": "hsl(112, 78%, 62%)",
         "country": "摩納哥Monaco",
         "system": "CVS",
         "label_zh": "摩納哥·CVS",
@@ -5255,7 +5459,7 @@
       },
       {
         "key": "摩納哥Monaco|Sacc",
-        "color": "hsl(103, 28%, 64%)",
+        "color": "hsl(112, 28%, 64%)",
         "country": "摩納哥Monaco",
         "system": "Sacc",
         "label_zh": "摩納哥·Sacc",
@@ -5263,7 +5467,7 @@
       },
       {
         "key": "日本Japan|CVS",
-        "color": "hsl(129, 78%, 62%)",
+        "color": "hsl(135, 78%, 62%)",
         "country": "日本Japan",
         "system": "CVS",
         "label_zh": "日本·CVS",
@@ -5271,15 +5475,23 @@
       },
       {
         "key": "日本Japan|CVS2",
-        "color": "hsl(129, 45%, 62%)",
+        "color": "hsl(135, 45%, 62%)",
         "country": "日本Japan",
         "system": "CVS2",
         "label_zh": "日本·CVS2",
         "label_en": "Japan·CVS2"
       },
       {
+        "key": "日本Japan|ChikuwaVehicleSystem",
+        "color": "hsl(135, 45%, 62%)",
+        "country": "日本Japan",
+        "system": "ChikuwaVehicleSystem",
+        "label_zh": "日本·ChikuwaVehicleSystem",
+        "label_en": "Japan·ChikuwaVehicleSystem"
+      },
+      {
         "key": "日本Japan|Sacc",
-        "color": "hsl(129, 28%, 64%)",
+        "color": "hsl(135, 28%, 64%)",
         "country": "日本Japan",
         "system": "Sacc",
         "label_zh": "日本·Sacc",
@@ -5287,7 +5499,7 @@
       },
       {
         "key": "日本Japan|Unknown",
-        "color": "hsl(129, 45%, 62%)",
+        "color": "hsl(135, 45%, 62%)",
         "country": "日本Japan",
         "system": "Unknown",
         "label_zh": "日本·Unknown",
@@ -5295,15 +5507,23 @@
       },
       {
         "key": "未知Unknown|CVS",
-        "color": "hsl(154, 78%, 62%)",
+        "color": "hsl(158, 78%, 62%)",
         "country": "未知Unknown",
         "system": "CVS",
         "label_zh": "未知·CVS",
         "label_en": "Unknown·CVS"
       },
       {
+        "key": "未知Unknown|ChikuwaVehicleSystem",
+        "color": "hsl(158, 45%, 62%)",
+        "country": "未知Unknown",
+        "system": "ChikuwaVehicleSystem",
+        "label_zh": "未知·ChikuwaVehicleSystem",
+        "label_en": "Unknown·ChikuwaVehicleSystem"
+      },
+      {
         "key": "未知Unknown|Sacc",
-        "color": "hsl(154, 28%, 64%)",
+        "color": "hsl(158, 28%, 64%)",
         "country": "未知Unknown",
         "system": "Sacc",
         "label_zh": "未知·Sacc",
@@ -5311,7 +5531,7 @@
       },
       {
         "key": "未知Unknown|Unknown",
-        "color": "hsl(154, 45%, 62%)",
+        "color": "hsl(158, 45%, 62%)",
         "country": "未知Unknown",
         "system": "Unknown",
         "label_zh": "未知·Unknown",
@@ -5327,7 +5547,7 @@
       },
       {
         "key": "法國France|Chikuwa Vehicle System",
-        "color": "hsl(206, 45%, 62%)",
+        "color": "hsl(202, 45%, 62%)",
         "country": "法國France",
         "system": "Chikuwa Vehicle System",
         "label_zh": "法國·Chikuwa Vehicle System",
@@ -5335,15 +5555,23 @@
       },
       {
         "key": "法國France|Sacc",
-        "color": "hsl(206, 28%, 64%)",
+        "color": "hsl(202, 28%, 64%)",
         "country": "法國France",
         "system": "Sacc",
         "label_zh": "法國·Sacc",
         "label_en": "France·Sacc"
       },
       {
+        "key": "澳洲Australia|Unknown",
+        "color": "hsl(225, 45%, 62%)",
+        "country": "澳洲Australia",
+        "system": "Unknown",
+        "label_zh": "澳洲·Unknown",
+        "label_en": "Australia·Unknown"
+      },
+      {
         "key": "美國USA|CVS",
-        "color": "hsl(231, 78%, 62%)",
+        "color": "hsl(248, 78%, 62%)",
         "country": "美國USA",
         "system": "CVS",
         "label_zh": "美國·CVS",
@@ -5351,7 +5579,7 @@
       },
       {
         "key": "美國USA|Sacc",
-        "color": "hsl(231, 28%, 64%)",
+        "color": "hsl(248, 28%, 64%)",
         "country": "美國USA",
         "system": "Sacc",
         "label_zh": "美國·Sacc",
@@ -5359,7 +5587,7 @@
       },
       {
         "key": "美國USA|Unknown",
-        "color": "hsl(231, 45%, 62%)",
+        "color": "hsl(248, 45%, 62%)",
         "country": "美國USA",
         "system": "Unknown",
         "label_zh": "美國·Unknown",
@@ -5367,7 +5595,7 @@
       },
       {
         "key": "義大利Italy|Sacc",
-        "color": "hsl(257, 28%, 64%)",
+        "color": "hsl(270, 28%, 64%)",
         "country": "義大利Italy",
         "system": "Sacc",
         "label_zh": "義大利·Sacc",
@@ -5375,7 +5603,7 @@
       },
       {
         "key": "義大利Italy|Unknown",
-        "color": "hsl(257, 45%, 62%)",
+        "color": "hsl(270, 45%, 62%)",
         "country": "義大利Italy",
         "system": "Unknown",
         "label_zh": "義大利·Unknown",
@@ -5383,7 +5611,7 @@
       },
       {
         "key": "芬蘭Finland|Unknown",
-        "color": "hsl(283, 45%, 62%)",
+        "color": "hsl(292, 45%, 62%)",
         "country": "芬蘭Finland",
         "system": "Unknown",
         "label_zh": "芬蘭·Unknown",
@@ -5391,7 +5619,7 @@
       },
       {
         "key": "英國UK|CVS",
-        "color": "hsl(309, 78%, 62%)",
+        "color": "hsl(315, 78%, 62%)",
         "country": "英國UK",
         "system": "CVS",
         "label_zh": "英國·CVS",
@@ -5399,7 +5627,7 @@
       },
       {
         "key": "英國UK|Sacc",
-        "color": "hsl(309, 28%, 64%)",
+        "color": "hsl(315, 28%, 64%)",
         "country": "英國UK",
         "system": "Sacc",
         "label_zh": "英國·Sacc",
@@ -5407,7 +5635,7 @@
       },
       {
         "key": "英國UK|Unknown",
-        "color": "hsl(309, 45%, 62%)",
+        "color": "hsl(315, 45%, 62%)",
         "country": "英國UK",
         "system": "Unknown",
         "label_zh": "英國·Unknown",
@@ -5415,15 +5643,23 @@
       },
       {
         "key": "虛構Fictional|CVS",
-        "color": "hsl(334, 78%, 62%)",
+        "color": "hsl(338, 78%, 62%)",
         "country": "虛構Fictional",
         "system": "CVS",
         "label_zh": "虛構·CVS",
         "label_en": "Fictional·CVS"
       },
       {
+        "key": "虛構Fictional|ChikuwaVehicleSystem",
+        "color": "hsl(338, 45%, 62%)",
+        "country": "虛構Fictional",
+        "system": "ChikuwaVehicleSystem",
+        "label_zh": "虛構·ChikuwaVehicleSystem",
+        "label_en": "Fictional·ChikuwaVehicleSystem"
+      },
+      {
         "key": "虛構Fictional|Sacc",
-        "color": "hsl(334, 28%, 64%)",
+        "color": "hsl(338, 28%, 64%)",
         "country": "虛構Fictional",
         "system": "Sacc",
         "label_zh": "虛構·Sacc",
@@ -5431,7 +5667,7 @@
       },
       {
         "key": "虛構Fictional|Unknown",
-        "color": "hsl(334, 45%, 62%)",
+        "color": "hsl(338, 45%, 62%)",
         "country": "虛構Fictional",
         "system": "Unknown",
         "label_zh": "虛構·Unknown",
