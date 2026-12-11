@@ -29861,7 +29861,7 @@
         {
           "label_zh": "有效紀錄",
           "label_en": "Valid Runs",
-          "value": "27"
+          "value": "29"
         },
         {
           "label_zh": "已驗證",
@@ -29916,13 +29916,13 @@
         },
         {
           "label": "NA2CuMW",
-          "value": 3
+          "value": 5
         }
       ],
       "tag_rows": [
         {
           "label": "CannedCarbon",
-          "value": 17
+          "value": 19
         },
         {
           "label": "菲娜_Fina",
@@ -30050,30 +30050,31 @@
           "proof_ref": "proof_aff77dc9f7155520"
         },
         {
-          "record_id": "rec_000745",
+          "record_id": "rec_003023",
           "rank": 5,
           "route_label_zh": "UraRokko / Downhill",
           "route_label_en": "UraRokko / Downhill",
-          "player_display_name": "Lolidia",
-          "player_id": "plr_lolidia",
+          "player_display_name": "CannedCarbon",
+          "player_id": "plr_cannedcarbon",
           "vehicle_model_name": "NA2",
           "vehicle_model_code": "veh_na2",
-          "vehicle_variant_name": "NA2 ALPINE",
-          "vehicle_variant_code": "veh_na2_alpine",
-          "lap_time_ms": 159160,
-          "lap_time_text": "02:39.160",
-          "delta_to_best_text": "+8.443",
-          "platform": "pcvr",
-          "record_date": "2026-06-14",
+          "vehicle_variant_name": "NA2CuMW",
+          "vehicle_variant_code": "veh_na2cumw",
+          "lap_time_ms": 159013,
+          "lap_time_text": "02:39.013",
+          "delta_to_best_text": "+8.296",
+          "platform": "pc",
+          "record_date": "2026-12-11",
           "track_env": "山道",
           "track_tags": [],
-          "peer_label": "Lolidia",
+          "peer_label": "CannedCarbon",
           "verified": false,
           "proof_text": "",
           "badge_code": "CR",
           "badge_label_zh": "車輛紀錄",
           "badge_label_en": "Car Record",
-          "badge_tone": "cr"
+          "badge_tone": "cr",
+          "proof_ref": "proof_25875bf25bcb5043"
         },
         {
           "record_id": "rec_000494",
@@ -30224,6 +30225,34 @@
           ]
         },
         {
+          "track_world_code": "urarokkou",
+          "track_display_name": "UraRokko",
+          "world_name": "UraRokko",
+          "world_url": "https://vrchat.com/home/world/wrld_2a3df68a-86a8-4949-86a3-f4cac379ac0a",
+          "track_author": "G線上のハッチ",
+          "record_count": 5,
+          "route_count": 1,
+          "variant_codes": [
+            "veh_na2_alpine",
+            "veh_na2_lighttuned",
+            "veh_na2cumw"
+          ],
+          "variants": [
+            {
+              "variant_code": "veh_na2_alpine",
+              "variant_name": "NA2 ALPINE"
+            },
+            {
+              "variant_code": "veh_na2_lighttuned",
+              "variant_name": "NA2 LightTuned"
+            },
+            {
+              "variant_code": "veh_na2cumw",
+              "variant_name": "NA2CuMW"
+            }
+          ]
+        },
+        {
           "track_world_code": "omote_rokkou_ron",
           "track_display_name": "omote_rokko",
           "world_name": "omote_rokko",
@@ -30248,29 +30277,6 @@
             {
               "variant_code": "veh_na2cumw",
               "variant_name": "NA2CuMW"
-            }
-          ]
-        },
-        {
-          "track_world_code": "urarokkou",
-          "track_display_name": "UraRokko",
-          "world_name": "UraRokko",
-          "world_url": "https://vrchat.com/home/world/wrld_2a3df68a-86a8-4949-86a3-f4cac379ac0a",
-          "track_author": "G線上のハッチ",
-          "record_count": 3,
-          "route_count": 1,
-          "variant_codes": [
-            "veh_na2_alpine",
-            "veh_na2_lighttuned"
-          ],
-          "variants": [
-            {
-              "variant_code": "veh_na2_alpine",
-              "variant_name": "NA2 ALPINE"
-            },
-            {
-              "variant_code": "veh_na2_lighttuned",
-              "variant_name": "NA2 LightTuned"
             }
           ]
         },
@@ -30596,9 +30602,27 @@
         {
           "variant_code": "veh_na2cumw",
           "variant_name": "NA2CuMW",
-          "record_count": 3,
+          "record_count": 5,
           "vehicle_tags": [],
           "world_rows": [
+            {
+              "track_world_code": "urarokkou",
+              "track_display_name": "UraRokko",
+              "world_name": "UraRokko",
+              "world_url": "https://vrchat.com/home/world/wrld_2a3df68a-86a8-4949-86a3-f4cac379ac0a",
+              "track_author": "G線上のハッチ",
+              "record_count": 2,
+              "route_count": 1,
+              "variant_codes": [
+                "veh_na2cumw"
+              ],
+              "variants": [
+                {
+                  "variant_code": "veh_na2cumw",
+                  "variant_name": "NA2CuMW"
+                }
+              ]
+            },
             {
               "track_world_code": "harunag",
               "track_display_name": "臻名山",
@@ -30667,7 +30691,7 @@
       "env_rows": [
         {
           "label": "山道",
-          "value": 18
+          "value": 20
         },
         {
           "label": "其他",
@@ -31053,7 +31077,7 @@
         {
           "variant_code": "veh_na2cumw",
           "variant_name": "NA2CuMW",
-          "record_count": 3,
+          "record_count": 5,
           "vehicle_tags": [],
           "drivetrain": "MR",
           "record_rows": [
@@ -31087,8 +31111,35 @@
               "proof_ref": "proof_aff77dc9f7155520"
             },
             {
-              "record_id": "rec_001283",
+              "record_id": "rec_003023",
               "rank": 2,
+              "route_label_zh": "UraRokko / Downhill",
+              "route_label_en": "UraRokko / Downhill",
+              "player_display_name": "CannedCarbon",
+              "player_id": "plr_cannedcarbon",
+              "vehicle_model_name": "NA2",
+              "vehicle_model_code": "veh_na2",
+              "vehicle_variant_name": "NA2CuMW",
+              "vehicle_variant_code": "veh_na2cumw",
+              "lap_time_ms": 159013,
+              "lap_time_text": "02:39.013",
+              "delta_to_best_text": "+8.296",
+              "platform": "pc",
+              "record_date": "2026-12-11",
+              "track_env": "山道",
+              "track_tags": [],
+              "peer_label": "CannedCarbon",
+              "verified": false,
+              "proof_text": "",
+              "badge_code": "CR",
+              "badge_label_zh": "車輛紀錄",
+              "badge_label_en": "Car Record",
+              "badge_tone": "cr",
+              "proof_ref": "proof_25875bf25bcb5043"
+            },
+            {
+              "record_id": "rec_001283",
+              "rank": 3,
               "route_label_zh": "臻名山 / Downhill",
               "route_label_en": "HarunaG / Downhill",
               "player_display_name": "CannedCarbon",
