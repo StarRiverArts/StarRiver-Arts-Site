@@ -112,7 +112,7 @@ They may share data, components, language handling, and infrastructure, but they
 
 ## Studio
 
-Studio is a curated professional gallery, portfolio, and capability view.
+Studio is StarRiver's public professional profile and curated portfolio, with the professional positioning `互動體驗設計師 / Interactive Experience Designer`. It is a personal professional presentation, distinct from ProjectT's player-facing brand and Museum's artistic and curatorial identity.
 
 Canonical project data may belong in a shared project area, while Studio selects and presents that data rather than maintaining duplicate project records.
 
@@ -142,7 +142,7 @@ Studio copy should avoid over-broad claims such as site-wide `digital twin`. Pre
 
 The current shared `projects/*.html` pages primarily use Studio portfolio presentation. They must not automatically be treated as complete ProjectT World Pages merely because ProjectT links to them.
 
-Open question: the exact Studio page structure and how much creator biography versus capability framing it should carry is not finalized yet.
+Studio presents Profile, Selected Works, Capabilities, Creative Practice, and Contact in that order. Experience, education, technologies, and updated case studies may be added as their public scope and evidence are confirmed. Do not publish private employment or identity details without explicit approval.
 
 ## ProjectT
 
@@ -294,6 +294,32 @@ Article metadata should support:
 
 StarRiver Museum is the working public name for an evolving digital curation and creation platform. Its website is the umbrella entry for exhibitions, works, writing, and virtual-space experiences; it is not identical to a single VRChat venue or to the 2026 preseason previews.
 
+### Museum creative practice and technology
+
+The creator's Museum-facing positioning is `數位藝術家與創意技術工作者 / Digital Artist & Creative Technologist`. Museum is an artistic and curatorial project, not an AI-centered brand. Its public About page separates creative practice from the shared website production disclosure.
+
+- StarRiver leads creative concepts, curatorial selection, artistic direction, and final design decisions.
+- 3D modeling, real-time rendering, procedural generation, algorithmic art, and shaders are accepted creative media. AI-written code, shader implementation, procedural modeling assistance, and AI-assisted visual parameter adjustments (lighting, materials, color, rendering) are permitted.
+- AI-assisted development may support exhibition interactions, interface implementation, venue operations, and other infrastructure. Planned or possible features are not evidence that they are already operating.
+- Do not use AI-generated images or illustrations (including diffusion-generated imagery) in StarRiver's own artistic practice. This is distinct from algorithmic rendering and AI-assisted coding or parameter adjustment.
+- Describe actual production methods and significant AI-powered features at individual-work level. Attribute works by other artists separately; do not extend the creator's policy to third-party exhibits. Website-generated text and implementation are disclosed in the site credit.
+
+Public About copy (zh-Hant):
+
+- StarRiver Museum 由 StarRiver 主導創作與策展，以數位藝術與創意技術探索虛擬空間及互動體驗。
+- 我們以 3D 建模、即時渲染、程序化生成及演算法作為創作媒介。
+- AI 可用於程式開發、Shader 編寫、建模輔助、光照與材質等視覺參數調整、設計研究，以及展覽功能與館務系統的開發。這些技術也將用於未來館舍與展覽的運作。
+- 我們不使用 AI 生成影像或插畫進行自身的藝術創作。作品的創作構想、藝術方向與最終設計決策皆由 StarRiver 主導。
+- 各作品的實際製作方式、特殊技術與 AI 功能將依個別作品說明；其他創作者的參展作品另行標示其作者及製作方式。
+
+Public About copy (en):
+
+- StarRiver Museum is directed and curated by StarRiver, exploring virtual spaces and interactive experiences through digital art and creative technology.
+- We work with 3D modeling, real-time rendering, procedural generation, and algorithms as creative media.
+- AI may be used for software development, shader programming, modeling assistance, visual parameter adjustments such as lighting and material settings, design research, and the development of exhibition features and operational systems. These techniques are also intended to support future venues and exhibitions.
+- We do not use AI-generated imagery or illustrations in our own artistic practice. Creative concepts, artistic direction, and final design decisions are led by StarRiver.
+- Each work's production methods, specific technologies, and AI-powered features will be described individually. Works by other artists will carry their own authorship and production information.
+
 ### Museum information roles
 
 - **Exhibitions / Experiences:** organizes real, available exhibitions and works by what visitors can view, not by a mandatory technology or building. A standalone exhibition may use its own single page, microsite, external domain, VR world, or mixed media. Its Museum listing provides attribution and entry links without requiring the exhibition to adopt the Museum page shell.
@@ -370,10 +396,17 @@ Public pages should disclose the role of AI assistance in site production while 
 
 Preferred footer wording:
 
-- zh-Hant: `網站由 StarRiver Arts 主導規劃與製作，並使用 OpenAI GPT 與 Anthropic Claude 協助資訊架構與網頁開發。`
-- en: `Planned and produced by StarRiver Arts, with OpenAI GPT and Anthropic Claude used to assist information architecture and web development.`
+- zh-Hant: `網站由 StarRiver Arts 規劃與主導。程式架構、介面及大部分功能由 AI Agent 開發，部分文字由 AI 生成或輔助撰寫。此說明僅適用於網站本身。`
+- en: `This website is planned and directed by StarRiver Arts. Its software architecture, interface, and most functionality are developed by AI agents; some text is AI-generated or AI-assisted. This disclosure applies to the website itself.`
 
 Use this as a production-assistance disclosure at the page footer or equivalent low-interruption location. Do not label it as a license, do not present it as a project creator or artwork credit, and do not repeat it as a design-stage annotation.
+
+Creator identity and production disclosure are separate. Keep the Studio identity focused on the creator and the work; place the creator's AI-use statement in Creative Practice after Capabilities, not in the hero or professional title. The website disclosure describes implementation, not authorship of the works shown. Do not extrapolate website AI usage to individual artworks, worlds, or exhibitions. The active website languages remain Traditional Chinese and English.
+
+Studio creator statement:
+
+- zh-Hant: `我的創作由我本人主導，並使用 AI 協助研究、設計探索、程式開發與技術實作。作品的創作方向與最終設計決策皆由我本人決定。`
+- en: `I use AI to assist with research, design exploration, coding, and technical implementation. I direct my creative work and make its final design decisions.`
 
 ## Generated Indexes
 
