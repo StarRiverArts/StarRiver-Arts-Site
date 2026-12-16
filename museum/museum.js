@@ -49,10 +49,10 @@
     credit.setAttribute("data-site-collaboration", "");
     const zh = document.createElement("span");
     zh.className = "zh";
-    zh.textContent = "網站由 StarRiver Arts 主導規劃與製作，並使用 OpenAI GPT 與 Anthropic Claude 協助資訊架構與網頁開發。";
+    zh.textContent = "網站由 StarRiver Arts 規劃與主導。程式架構、介面及大部分功能由 AI Agent 開發，部分文字由 AI 生成或輔助撰寫。此說明僅適用於網站本身。";
     const en = document.createElement("span");
     en.className = "en";
-    en.textContent = "Planned and produced by StarRiver Arts, with OpenAI GPT and Anthropic Claude used to assist information architecture and web development.";
+    en.textContent = "This website is planned and directed by StarRiver Arts. Its software architecture, interface, and most functionality are developed by AI agents; some text is AI-generated or AI-assisted. This disclosure applies to the website itself.";
     credit.append(zh, en);
     footer.appendChild(credit);
   });

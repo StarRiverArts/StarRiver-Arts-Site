@@ -370,10 +370,17 @@ Public pages should disclose the role of AI assistance in site production while 
 
 Preferred footer wording:
 
-- zh-Hant: `網站由 StarRiver Arts 主導規劃與製作，並使用 OpenAI GPT 與 Anthropic Claude 協助資訊架構與網頁開發。`
-- en: `Planned and produced by StarRiver Arts, with OpenAI GPT and Anthropic Claude used to assist information architecture and web development.`
+- zh-Hant: `網站由 StarRiver Arts 規劃與主導。程式架構、介面及大部分功能由 AI Agent 開發，部分文字由 AI 生成或輔助撰寫。此說明僅適用於網站本身。`
+- en: `This website is planned and directed by StarRiver Arts. Its software architecture, interface, and most functionality are developed by AI agents; some text is AI-generated or AI-assisted. This disclosure applies to the website itself.`
 
 Use this as a production-assistance disclosure at the page footer or equivalent low-interruption location. Do not label it as a license, do not present it as a project creator or artwork credit, and do not repeat it as a design-stage annotation.
+
+Creator identity and production disclosure are separate. Keep the Studio identity focused on the creator and the work; place the creator's AI-use statement after the existing identity description, not in the hero or professional title. The website disclosure describes implementation, not authorship of the works shown. Do not extrapolate website AI usage to individual artworks, worlds, or exhibitions. The active website languages remain Traditional Chinese and English.
+
+Studio creator statement:
+
+- zh-Hant: `我的創作由我本人主導，並使用 AI 協助研究、設計探索、程式開發與技術實作。作品的創作方向與最終設計決策皆由我本人決定。`
+- en: `I use AI to assist with research, design exploration, coding, and technical implementation. I direct my creative work and make its final design decisions.`
 
 ## Generated Indexes
 
