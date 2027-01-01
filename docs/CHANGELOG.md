@@ -81,3 +81,10 @@
   - `docs/CHANGELOG.md`
 - Closed the onboarding gap flagged by `scripts/check_ssot.py --all-onboarded` (repo was registered as onboarded but had no docs skeleton).
 - No site content, pages, or generated indexes were modified.
+
+## 2027-01-01 — Three-brand visual replacement
+- Polished root CSS; replaced Studio with six evidence-led case pages.
+- Replaced Project T entry, world catalogue and seven world details, separate Qilan showcase, article index, timing portal, club and community guidelines. Existing Time Attack dataset and Social Hub unchanged.
+- Museum visitor entrance, exhibition index, visit guide, about and contact revised; no unapproved exhibits. Old template URLs lead to appropriate directories.
+- Statistics use Racing Hub summary/manifest at runtime with a verified December 31 fallback; article catalogue retains CMS markers. Previous spatial-system studies are archived byte-for-byte in docs/archive/museum-spatial-system (outside Pages staging); old URLs redirect to the museum entrance.
+- Museum plaster background: Poly Haven White Plaster 02 (CC0), https://polyhaven.com/a/white_plaster_02; Noto CJK TC subset license at museum/assets/font-license.txt. Existing creator-provided work images retained in their approved context.

@@ -74,7 +74,7 @@ TAG_HINTS = {
 
 PAGE_OVERRIDES = {
     "index.html": {
-        "description": "StarRiver Arts 以 VR 應用設計、景觀地景建模與數位策展規劃，連結 Studio、ProjectT 與 Museum 季前展。",
+        "description": "StarRiver Arts 以 VR 應用設計、景觀地景建模與數位策展規劃，連結 Studio、Project T 與 Museum。",
         "tags": ["星河", "StarRiver Arts", "Studio", "ProjectT", "Museum"],
     },
     "studio.html": {
@@ -487,7 +487,7 @@ def build_llms_txt(pages: list[dict[str, object]], generated_at: str) -> str:
         f"- [Studio]({BASE_URL}studio.html): curated work in VR application design, landscape modeling, and digital curation.",
         f"- [ProjectT]({BASE_URL}play/): Taiwan landscape VR experiences, Racing Club, and Time Attack.",
         f"- [Time Attack]({BASE_URL}play/RacingClub/TimeAttack/): VR Racing Club records station with tracks, players, vehicles, events, and catalog pages.",
-        f"- [Museum]({BASE_URL}museum/): preseason web exhibitions and digital curation preview.",
+        f"- [Museum]({BASE_URL}museum/): visitor information for a developing digital museum; exhibitions are announced separately.",
         "",
         "## Data endpoints",
         "",

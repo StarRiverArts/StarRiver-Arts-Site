@@ -1,318 +1,184 @@
 <!doctype html>
-<html lang="zh-TW" class="lang-zh">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Project T — 武嶺 — StarRiver Arts</title>
-<link rel="icon" href="../assets/logos/starriver-primary.png">
-<link rel="stylesheet" href="../colors_and_type.css">
-<style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{font-size:16px;scroll-behavior:smooth}
-body{background:var(--sr-paper);color:var(--sr-ink);font-family:var(--font-body);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-html.lang-zh .en{display:none}
-html.lang-en .zh{display:none}
-nav{position:sticky;top:0;z-index:100;height:60px;background:var(--sr-paper);border-bottom:1px solid var(--gray-200);display:flex;align-items:center;padding:0 48px;gap:0}
-.nav-back{display:flex;align-items:center;gap:7px;font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gray-500);margin-right:auto;transition:color 200ms}
-.nav-back:hover{color:var(--sr-ink)}
-.nav-back svg{width:10px;height:10px}
-.nav-brand{font-family:var(--font-deck);font-weight:700;font-size:12px;letter-spacing:.04em;color:var(--gray-400)}
-.lang-btn{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gray-400);background:none;border:1px solid var(--gray-200);border-radius:2px;padding:5px 10px;cursor:pointer;margin-left:14px;transition:color 200ms,border-color 200ms}
-.lang-btn:hover{color:var(--sr-ink);border-color:var(--gray-400)}
-.wip-banner{background:var(--sr-amber);color:var(--sr-void);font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;text-align:center;padding:10px}
-.hero-image{width:100%;aspect-ratio:21/9;background:var(--sr-bone);overflow:hidden;position:relative;border-bottom:1px solid var(--gray-200)}
-.hero-image img{width:100%;height:100%;object-fit:cover}
-.wrap{max-width:1100px;margin:0 auto;padding:0 48px}
-.content-grid{display:grid;grid-template-columns:1fr 260px;gap:64px;padding:56px 0 48px;align-items:start}
-.meta-col{position:sticky;top:80px}
-.project-kicker{font-family:var(--font-mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--sr-amber);margin-bottom:10px}
-.project-title{font-family:var(--font-display);font-weight:900;font-size:clamp(32px,4vw,56px);line-height:.95;letter-spacing:-.03em;color:var(--sr-ink);margin-bottom:20px;text-wrap:balance}
-.concept{font-family:var(--font-body);font-size:17px;line-height:1.7;color:var(--gray-700);max-width:620px;margin-bottom:64px}
-.concept p+p{margin-top:14px}
-.sec-label{font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gray-400);margin-bottom:20px;padding-bottom:12px;border-bottom:1px solid var(--gray-200)}
-.gallery-section{margin-bottom:64px}
-.gallery-wrap{position:relative}
-.gallery-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;padding-bottom:4px;cursor:grab}
-.gallery-track:active{cursor:grabbing}
-.gallery-track::-webkit-scrollbar{height:3px}
-.gallery-track::-webkit-scrollbar-track{background:var(--gray-200)}
-.gallery-track::-webkit-scrollbar-thumb{background:var(--gray-400);border-radius:2px}
-.gallery-item{flex-shrink:0;scroll-snap-align:start;width:clamp(280px,55%,500px);display:flex;flex-direction:column;gap:8px}
-.gallery-thumb{aspect-ratio:16/9;background:var(--sr-bone);border-radius:2px;overflow:hidden;border:1px solid var(--gray-200);position:relative}
-.gallery-thumb img{width:100%;height:100%;object-fit:cover}
-.gallery-caption{font-family:var(--font-mono);font-size:10px;letter-spacing:.06em;color:var(--gray-500);line-height:1.5;padding:0 2px}
-.gallery-arrows{display:flex;gap:6px;margin-top:12px}
-.g-arrow{font-family:var(--font-mono);font-size:11px;color:var(--gray-500);background:none;border:1px solid var(--gray-200);border-radius:2px;padding:6px 12px;cursor:pointer;transition:color 150ms,border-color 150ms}
-.g-arrow:hover{color:var(--sr-ink);border-color:var(--gray-400)}
-.tech-section{margin-bottom:64px}
-.tech-list{display:flex;flex-direction:column;gap:0;border:1px solid var(--gray-200);border-radius:var(--r-sm);overflow:hidden}
-.tech-item{display:grid;grid-template-columns:160px 1fr;gap:16px;padding:16px 20px;border-top:1px solid var(--gray-200);background:var(--sr-chalk)}
-.tech-item:first-child{border-top:none}
-.tech-key{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--gray-500);padding-top:1px}
-.tech-val{font-family:var(--font-body);font-size:14px;color:var(--sr-ink);line-height:1.55}
-.meta-block{background:var(--sr-chalk);border:1px solid var(--gray-200);border-radius:var(--r-sm);overflow:hidden;margin-bottom:16px}
-.meta-row{display:flex;flex-direction:column;gap:3px;padding:14px 16px;border-top:1px solid var(--gray-200)}
-.meta-row:first-child{border-top:none}
-.meta-key{font-family:var(--font-mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--gray-400)}
-.meta-val{font-family:var(--font-body);font-size:13px;color:var(--sr-ink);line-height:1.4}
-.wip-note{background:var(--sr-chalk);border:1px solid var(--sr-amber);border-radius:var(--r-sm);padding:14px 16px;font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;color:var(--sr-amber);line-height:1.6}
-.project-nav{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--gray-200);border:1px solid var(--gray-200);border-radius:var(--r-sm);overflow:hidden;margin:64px 0 0}
-.pnav-item{background:var(--sr-chalk);padding:20px 22px;display:flex;flex-direction:column;gap:4px;cursor:pointer;transition:background 150ms;text-decoration:none;color:inherit}
-.pnav-item:hover{background:var(--sr-bone)}
-.pnav-dir{font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--gray-400)}
-.pnav-title{font-family:var(--font-deck);font-weight:600;font-size:16px;color:var(--sr-ink)}
-.pnav-item.next{text-align:right}
-footer{background:var(--sr-void);color:var(--sr-paper);padding:40px 0 36px;margin-top:80px}
-.footer-row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.footer-name{font-family:var(--font-deck);font-weight:700;font-size:13px;letter-spacing:.04em;color:rgba(243,238,227,.7)}
-.footer-copy{font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--gray-600)}
-@media(max-width:800px){
-  .wrap{padding:0 24px}
-  nav{padding:0 24px}
-  .content-grid{grid-template-columns:1fr;gap:40px}
-  .meta-col{position:static}
-  .tech-item{grid-template-columns:1fr;gap:4px}
-  .project-nav{grid-template-columns:1fr}
-  .hero-image{aspect-ratio:16/9}
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><title>武嶺 | Studio</title><link rel="canonical" href="https://starriverarts.github.io/StarRiver-Arts-Site/projects/wuling.html"><meta name="description" content="武嶺：StarRiver Arts 作品集。"><style>
+:root{--bg:#e9e6de;--paper:#f4f0e5;--ink:#202521;--muted:#6a6b61;--line:#aaa99b;--rust:#a2774c;--dark:#202b28}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans CJK TC","Microsoft JhengHei",sans-serif}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}a:focus-visible{outline:2px solid #a2774c;outline-offset:4px}img{display:block;width:100%;height:auto}figure{margin:0}.sheet{max-width:1680px;margin:auto;padding-inline:clamp(20px,4.5vw,74px)}.head{display:grid;grid-template-columns:1fr 1fr auto;align-items:center;gap:18px;padding:19px 0 16px;border-bottom:1px solid var(--line)}.id{display:flex;align-items:center;gap:9px;white-space:nowrap;font-weight:650;font-size:15px;line-height:1.3}.id img{width:29px;height:29px;object-fit:contain}.id span{font-weight:500;font-size:12px}.identity{font-size:13px;line-height:1.4;color:#53594f}.identity small{font-size:10px;display:block}.head nav{display:flex;gap:clamp(15px,2.4vw,36px);font-size:13px;white-space:nowrap}.cover{margin-top:23px;display:grid;grid-template-columns:94px 1fr;gap:0;min-width:0}.spine{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);border-left:1px solid var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:17px 11px;color:var(--ink);position:relative}.spine .zh{writing-mode:vertical-rl;font:500 clamp(25px,3vw,43px)/1.15 "Noto Serif CJK TC",serif;letter-spacing:.15em}.spine .yr{writing-mode:vertical-rl;font:500 12px/1.3 Arial,sans-serif;letter-spacing:.14em;text-orientation:mixed}.spine .tick{width:1px;flex:1;max-height:45%;margin:18px 0;background:var(--line)}.cover-img{min-width:0;position:relative;border:1px solid var(--ink);background:var(--dark);overflow:hidden}.cover-img img{width:100%;height:clamp(420px,48vw,660px);object-fit:cover;object-position:center 48%}.cover-cap{display:flex;justify-content:space-between;gap:15px;padding:8px 0 9px;margin-left:94px;border-bottom:1px solid var(--line);font-size:11px;color:#62655a}.cover-index{margin:0 0 58px 94px;display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:0;border-bottom:1px solid var(--ink)}.cover-index a{min-height:75px;display:grid;grid-template-columns:30px 1fr auto;align-items:center;padding:13px 16px 13px 0;gap:9px}.cover-index a+a{border-left:1px solid var(--line);padding-left:16px}.cover-index a:hover{background:#dedad0;text-decoration:none}.cover-index .n{font:600 13px Arial,sans-serif;color:#956b3d}.cover-index .item{font-weight:650;font-size:15px}.cover-index small{display:block;color:#686d61;font-size:11px;font-weight:400;line-height:1.4}.cover-index svg{width:22px;height:22px}.section{scroll-margin-top:20px}.work-spread{display:grid;grid-template-columns:94px 1fr;gap:0;border-top:1px solid var(--ink);margin-bottom:78px}.margin-note{padding:17px 13px 10px 0;display:flex;flex-direction:column;align-items:start;gap:12px}.margin-note b{font:600 34px/1 Arial,sans-serif;color:#8b673f}.margin-note span{writing-mode:vertical-rl;letter-spacing:.14em;font-size:12px}.work-content{min-width:0;border-left:1px solid var(--line);padding:17px 0 0 25px}.work-title{display:grid;grid-template-columns:1fr auto;align-items:end;gap:20px;margin:0 0 25px}.work-title h2{font:500 clamp(38px,5.2vw,73px)/1.05 "Noto Serif CJK TC",serif;margin:0;letter-spacing:-.015em}.work-title h2 small{font:600 14px/1.3 Arial,sans-serif;letter-spacing:.025em;display:block;margin-top:10px;color:#5e645a}.work-date{font:500 12px/1.55 Arial,sans-serif;color:#62675d;text-align:right}.feature-photo img{width:100%;aspect-ratio:16/8.65;object-fit:cover}.caption{display:flex;justify-content:space-between;align-items:start;gap:15px;font-size:11px;color:#62675d;margin-top:8px}.caption .seq{color:#986d3e;font:600 11px/1.5 Arial,sans-serif}.related-spread{display:grid;grid-template-columns:1.12fr .88fr;align-items:start;gap:19px;margin-top:29px}.related-spread figure img{width:100%;aspect-ratio:4/3;object-fit:cover}.related-spread .map-detail img{object-position:50% 55%}.copyline{display:grid;grid-template-columns:1fr 1.05fr;gap:32px;margin:28px 0 35px;align-items:start}.copyline h3{font:500 29px/1.35 "Noto Serif CJK TC",serif;margin:0}.copyline p{margin:0;font-size:15px;color:#4d584e;max-width:540px}.technical{display:grid;grid-template-columns:.62fr 1fr;gap:20px;border-top:1px solid var(--line);padding-top:20px;align-items:start}.technical h3{font:500 29px/1.3 "Noto Serif CJK TC",serif;margin:0 0 12px}.technical p{font-size:14px;color:#535a4e;margin:8px 0 15px}.technical figure img{aspect-ratio:16/9;object-fit:cover}.actual{display:flex;align-items:start;gap:11px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:#526257}.design{display:grid;grid-template-columns:1.4fr .7fr;gap:36px;align-items:start}.design img{aspect-ratio:16/10;object-fit:cover}.design-copy{padding-top:6px}.design-copy h2{font:500 37px/1.15 "Noto Serif CJK TC",serif;margin:0 0 5px}.design-copy p{font-size:15px;margin:17px 0;max-width:330px;color:#566050}.direct{font-size:13px;font-weight:700;border-bottom:1px solid var(--ink);padding-bottom:4px;display:inline-block;margin:5px 0}.archive{border-top:1px solid var(--ink);display:grid;grid-template-columns:94px 1fr;gap:0;margin:0 0 50px}.archive-list{border-left:1px solid var(--line);padding:20px 0 0 25px}.archive-list h2{font:500 33px/1.25 "Noto Serif CJK TC",serif;margin:0 0 18px}.archive-row{display:grid;grid-template-columns:68px 1fr 105px;gap:20px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}.archive-row:last-child{border-bottom:1px solid var(--line)}.archive-row strong{font:600 24px/1.2 Arial,sans-serif}.archive-row .names{font-size:14px;font-weight:650}.archive-row small{display:block;font-size:11px;color:#62685c;font-weight:400}.archive-row img{width:105px;aspect-ratio:16/9;object-fit:cover}.foot{border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;padding:21px 0 35px;font-size:11px;color:#5e6459}.foot strong{font-size:14px;color:var(--ink)}.skip{position:absolute;left:-9999px}.skip:focus{left:0;top:0;background:white;padding:10px;z-index:100}
+@media(max-width:750px){.head{grid-template-columns:1fr auto;gap:10px;padding:15px 0}.head .identity{grid-column:1/-1;grid-row:2;font-size:12px}.identity small{display:inline;margin-left:5px;font-size:9px}.head nav{gap:12px;font-size:11px}.id img{width:25px;height:25px}.id{font-size:14px}.id span{display:none}.cover{grid-template-columns:38px 1fr;margin-top:14px}.spine{padding:11px 6px}.spine .zh{font-size:23px;letter-spacing:.1em}.spine .yr{font-size:10px}.spine .tick{max-height:34%}.cover-img img{height:auto;aspect-ratio:1.18;object-position:center;object-fit:cover}.cover-cap{margin-left:38px;font-size:10px;display:block;line-height:1.6}.cover-index{margin-left:38px;grid-template-columns:1fr;margin-bottom:40px}.cover-index a{min-height:58px;padding:10px 0;grid-template-columns:25px 1fr 22px}.cover-index a+a{border-left:0;border-top:1px solid var(--line);padding-left:0}.cover-index .item{font-size:14px}.work-spread,.archive{grid-template-columns:38px 1fr;margin-bottom:47px}.margin-note{padding:13px 4px 0;gap:8px}.margin-note b{font-size:22px}.margin-note span{font-size:10px}.work-content,.archive-list{padding:13px 0 0 13px}.work-title{grid-template-columns:1fr;gap:9px;margin-bottom:16px}.work-title h2{font-size:38px}.work-title h2 small{font-size:12px}.work-date{text-align:left;font-size:10px}.feature-photo img{aspect-ratio:4/3}.caption{font-size:10px;gap:4px}.related-spread,.copyline,.technical,.design{grid-template-columns:1fr;gap:14px}.related-spread{margin-top:20px}.copyline{margin:20px 0}.copyline h3,.technical h3{font-size:25px}.copyline p,.technical p,.design-copy p{font-size:13px}.technical p{margin-bottom:5px}.actual{font-size:11px}.design-copy h2{font-size:31px}.archive-row{grid-template-columns:46px 1fr 60px;gap:9px;padding:10px 0}.archive-row strong{font-size:18px}.archive-row .names{font-size:12px}.archive-row small{font-size:10px}.archive-row img{width:60px}.archive-list h2{font-size:28px}.foot{display:block;line-height:1.7}.foot span{display:block;margin-top:6px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style><style>.cover-img{height:clamp(410px,45.3vw,634px);background:#23302d;isolation:isolate}.cover-img .bronze-material{position:absolute;inset:0;overflow:hidden;z-index:-1}.cover-img .bronze-material img{height:100%;width:100%;object-fit:cover;object-position:89% center;transform:scale(1.6);transform-origin:90% 55%;filter:brightness(.8)}.cover-img .work-print{position:absolute;left:3.5%;top:9%;width:73%;z-index:1}.cover-img .work-print img{height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center;border:1px solid #cbbda1;box-shadow:13px 16px 22px #101b1c80}.photo-index{display:flex;justify-content:space-between;gap:10px;color:#ede6d3;font-size:13px;font-weight:600;margin-top:12px;padding-bottom:8px;border-bottom:1px solid #c9b89588}.material-id{position:absolute;bottom:10%;right:3.4%;display:flex;flex-direction:column;align-items:flex-end;color:#f1e4cb;font-size:15px;text-shadow:0 1px 6px #231b17;font-weight:650;line-height:1.3}.material-line{height:1px;background:#e3c79c;width:44px;margin:11px 0}.material-sub{font-size:11px}.spine .zh{font-size:clamp(31px,4.6vw,64px);letter-spacing:.17em}.spine .yr{font-family:"Noto Sans CJK TC",Arial,sans-serif}.cover-index{margin-bottom:48px}.cover-index .n{font-family:"Noto Sans CJK TC",sans-serif}
+@media(max-width:750px){.cover-img{height:auto;aspect-ratio:.91}.cover-img .bronze-material{inset:0}.cover-img .bronze-material img{object-position:92% center;transform:scale(1.5);transform-origin:90% 55%}.cover-img .work-print{left:5%;top:10%;width:90%}.photo-index{font-size:11px;margin-top:8px}.material-id{bottom:9%;right:6%;font-size:13px}.material-sub{font-size:10px}.spine .zh{font-size:29px}.cover-index{margin-bottom:34px}}</style><style>
+:root{--bg:#efede6;--paper:#f5f3ec;--ink:#252924;--muted:#666b63;--line:#b5b6ab;--rust:#916a45}
+.sheet{max-width:1530px;padding-inline:clamp(25px,5vw,76px)}
+.head{grid-template-columns:1fr auto;padding:16px 0 14px;border-bottom-color:#b9b9af}
+.head nav{gap:clamp(22px,3vw,45px);font-size:13px}
+.edition{display:flex;align-items:end;justify-content:space-between;padding:25px 0 21px}
+.author{display:flex;gap:32px;align-items:end}
+.author h1{font:500 clamp(35px,4.1vw,58px)/1 "Noto Serif CJK TC",serif;letter-spacing:.055em;margin:0;display:flex;align-items:baseline;gap:12px}
+.author h1 span{font:500 17px/1 Arial,sans-serif;letter-spacing:.01em;white-space:nowrap}
+.author p{font-size:13px;line-height:1.6;letter-spacing:.025em;margin:0 0 2px;color:#575e54}
+.author p span{font:400 11px/1.4 Arial,sans-serif;letter-spacing:0}
+.edition-no{font:500 12px/1.55 "Noto Sans CJK TC",sans-serif;text-align:right;color:#555d53}
+.cover{margin-top:0;grid-template-columns:minmax(0,5.7fr) minmax(0,1fr);gap:12px;align-items:stretch}
+.cover .cover-img{height:auto;aspect-ratio:16/8.2;background:#27332c;border:0;overflow:hidden;isolation:auto}
+.cover .cover-img>img{height:100%;width:100%;object-fit:cover;object-position:50% 50%}
+.material-strip{position:relative;min-width:0;background:#37352b;overflow:hidden;display:flex;align-items:end}
+.material-strip .bronze-material{position:absolute;inset:0;z-index:0;overflow:hidden}
+.material-strip .bronze-material img{width:100%;height:100%;object-fit:cover;object-position:82% center;transform:scale(1.32);transform-origin:85% 82%;filter:brightness(.68) saturate(.78)}
+.material-strip figcaption{position:relative;padding:12px 14px;color:#f0e6d4;font-size:10px;line-height:1.55;width:100%;background:linear-gradient(transparent,#29261ed9)}
+.cover-caption{display:flex;align-items:end;justify-content:space-between;padding:18px 0 18px;border-bottom:1px solid var(--ink);gap:20px}
+.cover-caption h2{font:500 clamp(30px,3.7vw,48px)/1.05 "Noto Serif CJK TC",serif;letter-spacing:0;margin:0}
+.cover-caption p{font-size:13px;color:#5e665a;margin:7px 0 0}
+.caption-right{text-align:right;color:#5c6258;font:500 11px/1.6 "Noto Sans CJK TC",sans-serif}
+.caption-right span{color:#90704e}
+.cover-index{margin:0 0 62px;grid-template-columns:1.2fr 1fr 1fr;border-bottom-color:var(--line)}
+.cover-index a{min-height:63px;padding:10px 16px 10px 0}
+.cover-index a+a{padding-left:22px}
+.cover-index .n{font-size:11px;color:#80755f}
+.cover-index .item{font-size:14px;font-weight:600}
+.cover-index svg{width:17px;height:17px;color:#6e7368}
+.work-spread,.archive{grid-template-columns:69px minmax(0,1fr);margin-bottom:66px}
+.margin-note b{font-size:25px;color:#84735c}
+.margin-note span{font-size:11px;color:#666b60}
+.work-content,.archive-list{padding-left:24px}
+.work-title h2{font-size:clamp(32px,3.7vw,52px);line-height:1.12}
+.work-title{margin-bottom:18px}
+.feature-photo img{aspect-ratio:16/8.6}
+.copyline{grid-template-columns:.52fr 1fr;gap:24px}
+.copyline h3,.technical h3{font-size:26px}
+.related-spread{grid-template-columns:1.7fr 1fr;gap:18px;align-items:end}
+.related-spread figure img{aspect-ratio:16/10}
+.related-spread .map-detail img{object-fit:contain;aspect-ratio:1;background:transparent}
+.technical{margin-top:35px;grid-template-columns:.7fr 1fr}
+.design{grid-template-columns:1.2fr .8fr}
+.design-copy h2{font-size:34px}
+.archive-list h2{font-size:26px}
+.archive-row strong{font-size:20px;font-weight:500}
+.archive-row img{width:84px}
+.archive-row{grid-template-columns:64px 1fr 84px}
+@media(max-width:750px){
+.sheet{padding-inline:20px}.head{padding:13px 0}.head nav{gap:13px;font-size:11px}.edition{padding:19px 0 15px}
+.author{display:block}.author h1{font-size:38px;gap:9px}.author h1 span{font-size:13px}.author p{margin-top:7px;font-size:12px}.author p span{font-size:10px}
+.edition-no{font-size:10px}.cover{grid-template-columns:minmax(0,1fr);gap:4px}.material-strip{height:17px}.material-strip .bronze-material img{object-position:78% 65%;transform:none}
+.cover .cover-img{aspect-ratio:16/10}.cover .cover-img>img{object-position:85% 50%}
+.material-strip figcaption{display:none}.cover-caption{padding:13px 0;gap:10px;align-items:start}.cover-caption h2{font-size:32px}.cover-caption p{font-size:11px}.caption-right{font-size:9px}
+.cover-index{margin:0 0 38px;grid-template-columns:1fr}.cover-index a{min-height:45px;padding:8px 0;grid-template-columns:30px 1fr 22px}.cover-index a+a{padding-left:0}.cover-index small{display:inline;margin-left:7px;font-size:10px}
+.work-spread,.archive{grid-template-columns:32px minmax(0,1fr);margin-bottom:43px}
+.margin-note b{font-size:19px}.margin-note span{font-size:9px}.work-content,.archive-list{padding-left:12px}.work-title h2{font-size:31px}
+.feature-photo img{aspect-ratio:4/3}.copyline,.related-spread,.technical,.design{grid-template-columns:1fr;gap:13px}
+.related-spread figure img{aspect-ratio:4/3}.related-spread .map-detail img{aspect-ratio:1}
+.copyline h3,.technical h3{font-size:23px}.technical{margin-top:23px}.design-copy h2{font-size:29px}
+.archive-row{grid-template-columns:43px 1fr 60px}.archive-row img{width:60px}.archive-row strong{font-size:17px}
 }
-</style>
-<script type="text/javascript">
-(function(c,l,a,r,i,t,y){
-    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-})(window, document, "clarity", "script", "x5w0rbr4n3");
-</script>
-</head>
-<body>
-
-<nav>
-  <a class="nav-back" href="../studio.html">
-    <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 5H1M4 2L1 5l3 3"/></svg>
-    <span class="zh">工作室</span><span class="en">Studio</span>
-  </a>
-  <span class="nav-brand">星河 STARRIVER ARTS</span>
-  <button class="lang-btn" id="langBtn"><span class="zh">EN</span><span class="en">中</span></button>
-</nav>
-
-<div class="wip-banner">
-  <span class="zh">製作中 — 內容持續更新</span>
-  <span class="en">Work in progress — content being updated</span>
-</div>
-
-<div class="hero-image">
-  <!-- Unity 編輯器鳥瞰：山地賽道 blockout，右側有展示板與展覽牆 -->
-  <img src="wuling/v-01.png" alt="Project T — 武嶺 blockout">
-</div>
-
-<div class="wrap">
-<div class="content-grid">
-
-  <div class="main-col">
-
-    <div class="project-kicker">Project T · 2025 · VRChat · <span class="zh">進行中</span><span class="en">WIP</span></div>
-    <h1 class="project-title"><span class="zh">Project T — 武嶺</span><span class="en">Project T — Wuling</span></h1>
-
-    <div class="concept">
-      <p class="zh">（專案說明待補）</p>
-      <p class="en">(Project description to be added)</p>
-    </div>
-
-    <!-- 製作進度 -->
-    <div class="gallery-section">
-      <div class="sec-label"><span class="zh">製作進度</span><span class="en">Progress Record</span></div>
-      <div class="gallery-wrap">
-        <div class="gallery-track" id="vg">
-
-          <div class="gallery-item">
-            <div class="gallery-thumb">
-              <!-- VRChat 早期版本：山地 blockout + 路邊展示板，山體輪廓清晰 -->
-              <img src="wuling/v-01.png" alt="">
-            </div>
-            <div class="gallery-caption zh">初版 VRChat 世界 · 山地 blockout 與展示板</div>
-            <div class="gallery-caption en">First VRChat build · Mountain blockout and display boards</div>
-          </div>
-
-          <div class="gallery-item">
-            <div class="gallery-thumb">
-              <!-- 極早期平坦賽道，山體剪影，起跑線前摩托車列陣 -->
-              <img src="wuling/v-02.png" alt="">
-            </div>
-            <div class="gallery-caption zh">賽道早期版本 · 起跑線與摩托車</div>
-            <div class="gallery-caption en">Early race track · Start line with motorcycles</div>
-          </div>
-
-          <div class="gallery-item">
-            <div class="gallery-thumb">
-              <!-- VRChat 測試期間，玩家聚集，問號懸浮在場景中 -->
-              <img src="wuling/v-03.png" alt="">
-            </div>
-            <div class="gallery-caption zh">社群測試 · 玩家試玩記錄</div>
-            <div class="gallery-caption en">Community test · Player playtesting record</div>
-          </div>
-
-          <div class="gallery-item">
-            <div class="gallery-thumb">
-              <!-- 玩家在場景中玩耍，翻倒的汽車與摩托車 -->
-              <img src="wuling/v-04.png" alt="">
-            </div>
-            <div class="gallery-caption zh">測試期間 · 社群聚集活動</div>
-            <div class="gallery-caption en">During testing · Community gathering</div>
-          </div>
-
-        </div>
-        <div class="gallery-arrows">
-          <button class="g-arrow" onclick="scroll_gallery('vg',-1)">← <span class="zh">上一張</span><span class="en">Prev</span></button>
-          <button class="g-arrow" onclick="scroll_gallery('vg',1)"><span class="zh">下一張</span><span class="en">Next</span> →</button>
-        </div>
-      </div>
-    </div>
-
-    <!-- 技術過程 -->
-    <div class="gallery-section">
-      <div class="sec-label"><span class="zh">技術過程</span><span class="en">Technical Process</span></div>
-      <div class="gallery-wrap">
-        <div class="gallery-track" id="tg">
-
-          <div class="gallery-item">
-            <div class="gallery-thumb">
-              <!-- Blender：武嶺山道路面 mesh，沿山脊蜿蜒，地形骨架清晰 -->
-              <img src="wuling/p-01.png" alt="">
-            </div>
-            <div class="gallery-caption zh">Blender 路面建模 · 山道走線與地形骨架</div>
-            <div class="gallery-caption en">Blender road mesh · Road alignment and terrain skeleton</div>
-          </div>
-
-          <div class="gallery-item">
-            <div class="gallery-thumb">
-              <!-- Blender 鳥瞰：武嶺低多邊形地形，公路路徑可辨 -->
-              <img src="wuling/p-02.png" alt="">
-            </div>
-            <div class="gallery-caption zh">Blender 地形鳥瞰 · 低多邊形山體與公路路徑</div>
-            <div class="gallery-caption en">Blender terrain aerial · Low-poly mountain and road path</div>
-          </div>
-
-          <div class="gallery-item">
-            <div class="gallery-thumb">
-              <!-- Unity/Blender：模組化路段素材排列，路段元件庫 -->
-              <img src="wuling/p-03.png" alt="">
-            </div>
-            <div class="gallery-caption zh">模組化路段素材 · 路段元件庫排列</div>
-            <div class="gallery-caption en">Modular road assets · Road segment component library</div>
-          </div>
-
-        </div>
-        <div class="gallery-arrows">
-          <button class="g-arrow" onclick="scroll_gallery('tg',-1)">← <span class="zh">上一張</span><span class="en">Prev</span></button>
-          <button class="g-arrow" onclick="scroll_gallery('tg',1)"><span class="zh">下一張</span><span class="en">Next</span> →</button>
-        </div>
-      </div>
-    </div>
-
-    <!-- 技術細節 -->
-    <div class="tech-section">
-      <div class="sec-label"><span class="zh">技術細節</span><span class="en">Technical Details</span></div>
-      <div class="tech-list">
-        <div class="tech-item">
-          <div class="tech-key"><span class="zh">平台</span><span class="en">Platform</span></div>
-          <div class="tech-val">VRChat SDK3 · PC + Quest 雙平台</div>
-        </div>
-        <div class="tech-item">
-          <div class="tech-key"><span class="zh">地點</span><span class="en">Location</span></div>
-          <div class="tech-val zh">台 14 甲線武嶺段 · 海拔 3275m · 臺灣公路最高點</div>
-          <div class="tech-val en">Highway 14A Wuling · 3,275 m · Taiwan's highest road point</div>
-        </div>
-        <div class="tech-item">
-          <div class="tech-key"><span class="zh">地形資料</span><span class="en">Terrain Data</span></div>
-          <div class="tech-val zh">（待補）</div>
-          <div class="tech-val en">(To be added)</div>
-        </div>
-        <div class="tech-item">
-          <div class="tech-key"><span class="zh">狀態</span><span class="en">Status</span></div>
-          <div class="tech-val zh">地形與路面建模中，尚未發佈</div>
-          <div class="tech-val en">Terrain and road modelling in progress, not yet released</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="project-nav">
-      <a class="pnav-item" href="starsight-mt.html">
-        <div class="pnav-dir zh">← 上一件</div>
-        <div class="pnav-dir en">← Previous</div>
-        <div class="pnav-title">StarSight Mt. 觀星山</div>
-      </a>
-      <a class="pnav-item next" href="9turns.html">
-        <div class="pnav-dir zh">下一件 →</div>
-        <div class="pnav-dir en">Next →</div>
-        <div class="pnav-title">Project T — 九彎十八拐</div>
-      </a>
-    </div>
-
-  </div>
-
-  <div class="meta-col">
-    <div class="meta-block">
-      <div class="meta-row">
-        <div class="meta-key zh">年份</div><div class="meta-key en">Year</div>
-        <div class="meta-val">2026</div>
-      </div>
-      <div class="meta-row">
-        <div class="meta-key zh">媒介</div><div class="meta-key en">Medium</div>
-        <div class="meta-val">VRChat SDK3</div>
-      </div>
-      <div class="meta-row">
-        <div class="meta-key zh">系列</div><div class="meta-key en">Series</div>
-        <div class="meta-val">Project T</div>
-      </div>
-      <div class="meta-row">
-        <div class="meta-key zh">角色</div><div class="meta-key en">Role</div>
-        <div class="meta-val zh">環境設計 · 地景還原 · 單人</div>
-        <div class="meta-val en">Environment · Landscape twin · Solo</div>
-      </div>
-      <div class="meta-row">
-        <div class="meta-key zh">狀態</div><div class="meta-key en">Status</div>
-        <div class="meta-val" style="color:var(--sr-amber)"><span class="zh">製作中</span><span class="en">In Progress</span></div>
-      </div>
-    </div>
-    <div class="wip-note">
-      <span class="zh">尚未發佈。完成後將開放 VRChat 連結。</span>
-      <span class="en">Not yet released. VRChat link will be added on launch.</span>
-    </div>
-  </div>
-
-</div>
-</div>
-
-<footer>
-  <div class="wrap">
-    <div class="footer-row">
-      <span class="footer-name">星河 STARRIVER ARTS</span>
-      <span class="footer-copy">© 2026 · <span class="zh">觀測 · 思考 · 再構築</span><span class="en">Preservation · Accessibility · Development</span></span>
-      <span class="footer-copy"><span class="zh">網站由 StarRiver Arts 規劃與主導。程式架構、介面及大部分功能由 AI Agent 開發，部分文字由 AI 生成或輔助撰寫。此說明僅適用於網站本身。</span><span class="en">This website is planned and directed by StarRiver Arts. Its software architecture, interface, and most functionality are developed by AI agents; some text is AI-generated or AI-assisted. This disclosure applies to the website itself.</span></span>
-    </div>
-  </div>
-</footer>
-
-<script>
-(function(){
-  var html=document.documentElement;
-  var btn=document.getElementById('langBtn');
-  var saved=localStorage.getItem('sr-lang')||'zh';
-  function setLang(l){html.className='lang-'+l;html.lang=l==='zh'?'zh-TW':'en';localStorage.setItem('sr-lang',l)}
-  setLang(saved);
-  btn.addEventListener('click',function(){setLang(localStorage.getItem('sr-lang')==='zh'?'en':'zh')});
-})();
-function scroll_gallery(id,dir){var t=document.getElementById(id),i=t.querySelector('.gallery-item');if(!i)return;t.scrollBy({left:dir*(i.offsetWidth+12),behavior:'smooth'})}
-document.querySelectorAll('.gallery-track').forEach(function(t){
-  var d=false,sx,sl;
-  t.addEventListener('mousedown',function(e){d=true;sx=e.pageX-t.offsetLeft;sl=t.scrollLeft});
-  t.addEventListener('mouseleave',function(){d=false});
-  t.addEventListener('mouseup',function(){d=false});
-  t.addEventListener('mousemove',function(e){if(!d)return;e.preventDefault();t.scrollLeft=sl-(e.pageX-t.offsetLeft-sx)*1.2});
-});
-</script>
-</body>
-</html>
+</style><style>[hidden]{display:none!important}.detail-link{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:650;border-bottom:1px solid #8f8c78;padding:7px 0;white-space:nowrap}.detail-link:hover{color:#866443}.cover-caption{position:relative}.cover-caption .detail-link{margin-left:auto;align-self:center}.caption-right{order:3}.design-copy .detail-link{display:table;margin:14px 0}.text-row>span{color:#8c806c;text-align:right;font-size:20px}.archive-row .names a:hover{color:#8e6949}.studio-profile{display:grid;grid-template-columns:69px 1fr;border-top:1px solid var(--ink);margin-bottom:45px}.profile-body{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;padding:24px 0 10px 24px;border-left:1px solid var(--line)}.profile-body h2,.contact h3{font:500 25px/1.25 "Noto Serif CJK TC",serif;margin:0 0 14px}.profile-body p{font-size:14px;max-width:565px;margin:0 0 13px}.muted-copy,.contact p{color:#666b60}.contact a{font-size:14px;overflow-wrap:anywhere;border-bottom:1px solid #868871;padding-bottom:3px}.contact nav{display:flex;gap:15px;flex-wrap:wrap;margin-top:20px}
+.case-page{margin:0 auto 50px;max-width:1350px}.case-crumb{display:flex;align-items:center;justify-content:space-between;padding:24px 0 16px;font-size:12px;color:#656b60}.case-heading{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;border-top:1px solid var(--line);padding:21px 0 23px}.case-heading h1{font:500 clamp(36px,5.1vw,73px)/1.06 "Noto Serif CJK TC",serif;letter-spacing:-.02em;margin:0}.case-heading p{font:500 14px/1.5 Arial,sans-serif;margin:8px 0 0;color:#5d645b}.case-year{font:500 23px/1.2 Arial,sans-serif;text-align:right;white-space:nowrap}.case-year small{display:block;font:400 11px/1.5 "Noto Sans CJK TC",sans-serif;margin-top:5px;color:#6f756b}
+.case-lead{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);align-items:start;gap:clamp(18px,2.5vw,38px);margin-bottom:46px}.case-hero img{width:100%;aspect-ratio:16/9;object-fit:cover}.case-hero figcaption,.proof-grid figcaption{padding:7px 0 0;font-size:11px;color:#62695d;line-height:1.5}.case-intro{display:flex;flex-direction:column;gap:22px;margin:0;padding-top:2px}.case-intro .case-meta{border-top:1px solid var(--line);padding-top:15px}.case-summary h2,.case-proof h2{font:500 26px/1.25 "Noto Serif CJK TC",serif;margin:0 0 14px}.case-summary p{font-size:15px;line-height:1.75;max-width:665px;margin:0 0 16px}.case-meta{display:grid;grid-template-columns:64px 1fr;align-content:start;gap:10px 12px;margin:3px 0}.case-meta dt{color:#666e62;font-size:12px}.case-meta dd{font-size:13px;margin:0}.case-proof{border-top:1px solid var(--ink);padding-top:20px}.case-proof header{display:flex;gap:20px;align-items:baseline}.case-proof header span{font-size:11px;color:#916c4a}.proof-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:22px;align-items:start}.proof-grid figure:first-child{grid-column:1/-1}.proof-grid figure:first-child img{aspect-ratio:16/8.5;object-fit:cover}.proof-grid figure:not(:first-child) img{aspect-ratio:16/10;object-fit:contain;background:#e5e3da}.case-page[data-route="qilan777"] .proof-grid figure:nth-child(2) img{aspect-ratio:1;object-fit:contain}.case-page[data-route="beyond-gravity"] .proof-grid figure:nth-child(2) img{object-fit:contain}.case-next{display:flex;justify-content:space-between;align-items:center;border-block:1px solid var(--line);padding:20px 0;margin-top:55px;font-size:14px;gap:12px}.case-next a small{display:block;font-size:10px;color:#6b7065}.case-next a:last-child{text-align:right}
+@media(max-width:750px){.case-lead{grid-template-columns:1fr;gap:12px;margin-bottom:27px}.head nav{gap:9px}.head nav a{font-size:11px}.cover-caption{flex-wrap:wrap;gap:6px}.cover-caption .detail-link{margin-left:0;font-size:11px;order:4;width:fit-content}.caption-right{margin-left:auto}.studio-profile{grid-template-columns:32px 1fr}.profile-body{grid-template-columns:1fr;padding-left:12px;gap:18px}.profile-body h2,.contact h3{font-size:22px}.case-crumb{padding:18px 0 12px}.case-heading{padding:16px 0;gap:12px}.case-heading h1{font-size:35px;overflow-wrap:anywhere}.case-heading p{font-size:11px}.case-year{font-size:16px}.case-year small{font-size:9px;white-space:normal;max-width:85px}.case-hero img{aspect-ratio:4/3;object-fit:cover}.case-intro{gap:17px;margin:4px 0 0}.case-summary h2,.case-proof h2{font-size:25px}.case-summary p{font-size:14px}.case-meta{border-top:1px solid var(--line);padding-top:13px}.proof-grid{grid-template-columns:1fr;gap:18px}.proof-grid figure:first-child img{aspect-ratio:4/3}.case-next{font-size:12px;margin-top:35px}.case-next a:nth-child(2){font-size:10px}}
+</style><style>
+/* Studio v07: a portfolio dossier, not a product landing page. Applies only to detail routes. */
+.case-page{--book-line:#a1a095;--book-ink:#23302a;--book-muted:#535d51;max-width:1350px;margin-bottom:64px}
+.case-crumb{font:500 14px/1.5 "Noto Sans CJK TC","Microsoft JhengHei",sans-serif;padding:19px 0 13px;color:var(--book-muted)}
+.case-crumb a{padding:5px 0;font-weight:650}
+.case-crumb span{font-family:Arial,sans-serif;letter-spacing:.05em}
+.case-heading{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr);gap:6%;border-top:1px solid var(--book-ink);padding:28px 0 32px;align-items:end}
+.dossier-title,.dossier-summary{min-width:0}
+.dossier-category{font-size:14px;line-height:1.6;font-weight:650;color:#5b6a5d;display:block;margin-bottom:14px}
+.case-heading h1{font:600 clamp(38px,4.95vw,72px)/1.1 "Noto Serif CJK TC","Microsoft JhengHei",serif;letter-spacing:-.035em;margin:0;overflow-wrap:anywhere}
+.case-heading .dossier-title p{font:500 16px/1.4 Arial,sans-serif;letter-spacing:.015em;margin:12px 0 0;color:#485447}
+.case-heading .dossier-summary p{font-size:16px;line-height:1.8;margin:0;color:#343d33;max-width:440px}
+.case-heading .dossier-summary a{margin-top:12px}
+.case-lead{display:block;margin:0 0 60px}
+.case-hero{background:transparent}
+.plate-button{border:0;padding:0;background:transparent;display:block;cursor:zoom-in;width:100%;text-align:inherit}
+.plate-button:focus-visible{outline:3px solid #8b673f;outline-offset:4px}
+.case-hero .plate-button{overflow:hidden;background:#202b28;border:1px solid #263028}
+.case-hero img{display:block;width:100%;height:clamp(330px,49vw,680px);aspect-ratio:auto;object-fit:cover;object-position:center}
+.case-page[data-route="wuling"] .case-hero .plate-button{background:#d5d8d2}
+.case-page[data-route="wuling"] .case-hero img{object-fit:contain}
+.case-page[data-route="free-trajectory"] .case-hero img{object-position:center 38%}
+.case-hero figcaption,.proof-grid figcaption{font-size:13px;line-height:1.55;color:#485447;padding:11px 0 0}
+.dossier-record{display:grid;grid-template-columns:.55fr 1.2fr 1fr 1fr;border-top:1px solid var(--book-line);border-bottom:1px solid var(--book-line);margin-top:24px;gap:0}
+.dossier-record>div{padding:15px 18px 16px;border-right:1px solid var(--book-line);min-width:0}
+.dossier-record>div:first-child{padding-left:0}
+.dossier-record>div:last-child{border-right:0}
+.dossier-record span{display:block;font-size:13px;color:var(--book-muted);font-weight:500}
+.dossier-record strong{display:block;font-size:16px;font-weight:650;line-height:1.5;margin-top:5px}
+.case-proof{border-top:1px solid var(--book-ink);padding-top:24px}
+.case-proof header{display:grid;grid-template-columns:1fr auto;align-items:end;margin-bottom:25px;gap:12px}
+.case-proof header h2{font:600 clamp(28px,3vw,44px)/1.3 "Noto Serif CJK TC","Microsoft JhengHei",serif;margin:0}
+.case-proof header p{font-size:13px;color:var(--book-muted);margin:0 0 3px}
+.case-proof .evidence-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;row-gap:34px;align-items:start}
+.case-proof .evidence-grid figure,.case-page[data-route] .evidence-grid figure:first-child{grid-column:auto/span 6;min-width:0}
+.case-page[data-route] .evidence-grid figure img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;background:transparent}
+.case-proof .evidence-grid figure:nth-child(1){grid-column:1/-1}
+.case-page[data-route="qilan777"] .evidence-grid figure:nth-child(1){grid-column:1/span 8}
+.case-page[data-route="qilan777"] .evidence-grid figure:nth-child(2){grid-column:9/span 4}
+.case-page[data-route="qilan777"] .evidence-grid figure:nth-child(3){grid-column:3/span 8}
+.case-page[data-route="starsight-mt"] .evidence-grid figure:nth-child(1),.case-page[data-route="9turns"] .evidence-grid figure:nth-child(1){grid-column:1/span 7}
+.case-page[data-route="starsight-mt"] .evidence-grid figure:nth-child(2),.case-page[data-route="9turns"] .evidence-grid figure:nth-child(2){grid-column:8/span 5}
+.case-page[data-route="starsight-mt"] .evidence-grid figure:nth-child(3),.case-page[data-route="9turns"] .evidence-grid figure:nth-child(3){grid-column:3/span 8}
+.case-page[data-route="beyond-gravity"] .evidence-grid figure:nth-child(1){grid-column:1/span 8}
+.case-page[data-route="beyond-gravity"] .evidence-grid figure:nth-child(2){grid-column:9/span 4}
+.case-page[data-route="beyond-gravity"] .evidence-grid figure:nth-child(3){grid-column:3/span 8}
+.case-page[data-route="free-trajectory"] .evidence-grid figure:nth-child(3){grid-column:3/span 8}
+.case-page[data-route="wuling"] .case-lead{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:34px;align-items:start}
+.case-page[data-route="wuling"] .case-hero .plate-button{background:transparent;border:0}
+.case-page[data-route="wuling"] .case-hero img{height:auto;max-height:680px;object-fit:contain;object-position:left top}
+.case-page[data-route="wuling"] .dossier-record{grid-template-columns:1fr;margin:0;border-bottom:0}
+.case-page[data-route="wuling"] .dossier-record>div{border-right:0;border-bottom:1px solid var(--book-line);padding:16px 0}
+.foot .case-footer-note{display:none}
+body:has(.case-page:not([hidden])) .foot .case-footer-note{display:inline}
+body:has(.case-page:not([hidden])) .foot span:not(.case-footer-note){display:none}
+.case-page[data-route="wuling"] .evidence-grid figure:nth-child(1),.case-page[data-route="wuling"] .evidence-grid figure:nth-child(2){grid-column:auto/span 6}
+.case-proof .evidence-grid figcaption{border-top:1px solid var(--book-line);margin-top:9px;padding-top:8px}
+.case-next{margin-top:70px;padding:24px 0;gap:18px;align-items:end;font-size:17px}
+.case-next a small{font-size:12px;margin-bottom:7px;line-height:1.5}
+.case-next a:nth-child(2){font-size:14px;white-space:nowrap;align-self:center}
+.case-next a{min-width:0;overflow-wrap:anywhere}
+.case-lightbox{border:0;max-width:96vw;max-height:94vh;background:#202b28;color:#f4f0e5;padding:20px;width:min(1440px,94vw)}
+.case-lightbox::backdrop{background:rgba(20,25,22,.88)}
+.case-lightbox .lightbox-head{display:flex;justify-content:space-between;gap:15px;align-items:center;font-size:14px;margin-bottom:13px}
+.case-lightbox button{border:1px solid #969e8a;background:transparent;color:#fff;font-size:16px;padding:6px 12px;cursor:pointer}
+.case-lightbox img{display:block;width:100%;max-height:79vh;object-fit:contain}
+@media(max-width:750px){
+.case-page{margin-bottom:36px}
+.case-crumb{font-size:13px;padding:13px 0 8px}
+.case-heading{grid-template-columns:1fr;padding:19px 0 23px;gap:17px}
+.dossier-category{font-size:13px;margin-bottom:9px}
+.case-heading h1{font-size:clamp(35px,8.4vw,49px);line-height:1.13;letter-spacing:-.03em}
+.case-heading .dossier-title p{font-size:14px;margin-top:7px}
+.case-heading .dossier-summary p{font-size:15px;line-height:1.72}
+.case-heading .dossier-summary a{margin-top:9px}
+.case-hero img{height:auto;aspect-ratio:16/10;object-fit:cover}
+.case-page[data-route="wuling"] .case-hero img{aspect-ratio:5/4}
+.case-page[data-route="free-trajectory"] .case-hero img{aspect-ratio:4/3}
+.case-hero figcaption,.proof-grid figcaption{font-size:12px}
+.case-lead{margin-bottom:35px}
+.case-page[data-route="wuling"] .case-lead{display:block}
+.case-page[data-route="wuling"] .dossier-record{grid-template-columns:1fr 1fr;border-bottom:1px solid var(--book-line);margin-top:19px}
+.case-page[data-route="wuling"] .dossier-record>div{padding:11px 8px;border-bottom:1px solid var(--book-line)}
+.case-page[data-route="wuling"] .dossier-record>div:nth-child(2n+1){padding-left:0;border-right:1px solid var(--book-line)}
+.case-page[data-route="wuling"] .dossier-record>div:nth-last-child(-n+2){border-bottom:0}
+.dossier-record{grid-template-columns:1fr 1fr;margin-top:19px}
+.dossier-record>div{padding:11px 8px;border-bottom:1px solid var(--book-line)}
+.dossier-record>div:nth-child(2n+1){padding-left:0}
+.dossier-record>div:nth-child(2n){border-right:0}
+.dossier-record>div:nth-last-child(-n+2){border-bottom:0}
+.dossier-record span{font-size:12px}
+.dossier-record strong{font-size:14px;line-height:1.45}
+.case-proof{padding-top:18px}
+.case-proof header{display:block;margin-bottom:17px}
+.case-proof header h2{font-size:27px;margin-bottom:3px}
+.case-proof header p{font-size:12px}
+.case-page[data-route] .evidence-grid{grid-template-columns:1fr;gap:22px}
+.case-page[data-route] .evidence-grid figure:nth-child(n){grid-column:1/-1}
+.case-next{padding:18px 0;margin-top:40px;gap:10px;font-size:14px}
+.case-next a small{font-size:11px;margin-bottom:4px}
+.case-next a:nth-child(2){font-size:12px}
+.case-lightbox{padding:12px}
+}
+</style></head><body><a class="skip" href="../studio.html#main">前往內容</a><div class="sheet"><header class="head"><a class="id" href="../studio.html#main"><img src="../assets/cdcf4ca135ba382c40.webp" alt=""><b>Studio</b><span>作品集</span></a><nav aria-label="作品集導覽"><a href="../studio.html#qilan">作品</a><a href="../studio.html#method">技術</a><a href="../studio.html#starsight">設計</a><a href="../studio.html#archive">歷程</a><a href="../studio.html#profile">關於</a></nav></header>
+<section class="case-page" data-route="wuling" aria-label="武嶺">
+ <nav class="case-crumb"><a href="../studio.html">← Studio</a><span>06 / 06</span></nav>
+ <div class="case-heading"><div class="dossier-title"><span class="dossier-category">地形與道路・製作紀錄</span><h1>武嶺</h1><p>Wuling / Project T</p></div><div class="case-summary dossier-summary"><p>台 14 甲線武嶺段的數位地景創作。以下為原站已有的歷史製作畫面，不代表近期建置已完成或正式公開。</p></div></div><div class="case-lead"><figure class="case-hero"><button type="button" class="plate-button" aria-label="放大主視覺"><img src="../assets/d96bb0706822d42306.webp" alt="原站既有道路及山體建模影像 · 歷史製作紀錄"></button><figcaption>原站既有道路及山體建模影像 · 歷史製作紀錄</figcaption></figure>
+ <div class="dossier-record"><div><span>年份</span><strong>2026</strong></div><div><span>創作範圍</span><strong>環境設計、地景還原</strong></div><div><span>媒介</span><strong>VRChat SDK3</strong></div><div><span>作品狀態</span><strong>開發中</strong></div></div></div><div class="case-proof"><header><h2>建模與早期測試</h2><p>作品畫面與製作紀錄</p></header><div class="proof-grid evidence-grid"><figure data-plate="1"><button type="button" class="plate-button" aria-label="放大：Blender 道路走線與地形骨架"><img src="../assets/5334135f86830d5c2d.webp" alt="Blender 道路走線與地形骨架" loading="eager"></button><figcaption>Blender 道路走線與地形骨架</figcaption></figure><figure data-plate="2"><button type="button" class="plate-button" aria-label="放大：早期 VRChat 場景測試"><img src="../assets/0c601c2e4e4ebdc2e4.webp" alt="早期 VRChat 場景測試" loading="eager"></button><figcaption>早期 VRChat 場景測試</figcaption></figure></div></div>
+ <nav class="case-next"><a href="../projects/free-trajectory.html"><small>← 上一件</small>Free Trajectory</a><a href="../studio.html">所有作品</a><a href="../projects/qilan777.html"><small>下一件 →</small>棲蘭 777</a></nav>
+ </section><footer class="foot"><strong>星河 / Star River</strong><span>地形壁板為棲蘭周邊公開高程衍生研究，非精確路段或實體製造完成品。</span><span class="case-footer-note">作品構想、藝術方向與最終設計由 StarRiver 主導。</span></footer></div><dialog class="case-lightbox" aria-label="作品圖檢視"><div class="lightbox-head"><span></span><button type="button">關閉</button></div><img alt=""></dialog><script data-lightbox="yes">
+(() => {const d=document.querySelector('.case-lightbox'); if(!d)return; const i=d.querySelector('img'),t=d.querySelector('span');document.addEventListener('click',e=>{const b=e.target.closest('.plate-button');if(!b)return;const im=b.querySelector('img');i.src=im.src;i.alt=im.alt;t.textContent=im.alt;d.showModal()});d.querySelector('button').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()});window.addEventListener('hashchange',()=>{if(d.open)d.close()})})();
+</script></body></html>

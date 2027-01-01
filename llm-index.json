@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:59:17+08:00",
+  "generated_at": "2027-01-01T17:03:44+08:00",
   "site": {
     "name": "StarRiver Arts",
     "zh_name": "星河 StarRiver Arts",
@@ -113,7 +113,7 @@
       "id": "index",
       "url": "https://starriverarts.github.io/StarRiver-Arts-Site/",
       "title": "StarRiver Arts（星河）｜VR 數位體驗的地景創作者",
-      "description": "StarRiver Arts 以 VR 應用設計、景觀地景建模與數位策展規劃，連結 Studio、ProjectT 與 Museum 季前展。",
+      "description": "StarRiver Arts 以 VR 應用設計、景觀地景建模與數位策展規劃，連結 Studio、Project T 與 Museum。",
       "section": "home",
       "section_label": "StarRiver Arts",
       "languages": [
@@ -144,7 +144,7 @@
     {
       "id": "museum-about",
       "url": "https://starriverarts.github.io/StarRiver-Arts-Site/museum/about.html",
-      "title": "關於 | StarRiver Museum",
+      "title": "關於美術館 | 美術館",
       "description": "StarRiver Museum 關於頁，說明美術館如何把 VR、網頁與空間敘事視為展覽媒介。",
       "section": "museum",
       "section_label": "Museum",
@@ -159,16 +159,18 @@
         "gallery",
         "museum about",
         "VR exhibition",
-        "spatial narrative",
-        "VRChat"
+        "spatial narrative"
       ],
-      "headings": [],
+      "headings": [
+        "美術館",
+        "關於美術館"
+      ],
       "lastmod": "2027-01-01"
     },
     {
       "id": "museum-contact",
       "url": "https://starriverarts.github.io/StarRiver-Arts-Site/museum/contact.html",
-      "title": "Contact | StarRiver Museum",
+      "title": "聯絡 | 美術館",
       "description": "StarRiver Museum 聯絡頁，供合作邀請、展覽提案、支持洽談或一般詢問使用。",
       "section": "museum",
       "section_label": "Museum",
@@ -191,7 +193,7 @@
     {
       "id": "museum-exhibitions",
       "url": "https://starriverarts.github.io/StarRiver-Arts-Site/museum/exhibitions.html",
-      "title": "展覽與體驗 | StarRiver Museum",
+      "title": "展覽目錄 | 美術館",
       "description": "StarRiver Museum 展覽資訊頁，整理正式展覽狀態、展覽形式與參觀入口。",
       "section": "museum",
       "section_label": "Museum",
@@ -207,13 +209,16 @@
         "exhibitions",
         "web exhibition"
       ],
-      "headings": [],
+      "headings": [
+        "展覽目錄",
+        "尚未公告展覽"
+      ],
       "lastmod": "2027-01-01"
     },
     {
       "id": "museum",
       "url": "https://starriverarts.github.io/StarRiver-Arts-Site/museum/",
-      "title": "StarRiver Museum | 展覽、作品與數位策展",
+      "title": "入口 | 美術館",
       "description": "StarRiver Museum 是持續發展中的數位策展與創作平台，連結網頁展覽、作品、文化內容與虛擬空間。",
       "section": "museum",
       "section_label": "Museum",
@@ -227,11 +232,36 @@
         "exhibition",
         "gallery",
         "StarRiver Museum",
-        "online museum",
+        "online museum"
+      ],
+      "headings": [
+        "美術館入口",
+        "展覽"
+      ],
+      "lastmod": "2027-01-01"
+    },
+    {
+      "id": "museum-visit",
+      "url": "https://starriverarts.github.io/StarRiver-Arts-Site/museum/visit.html",
+      "title": "參觀指南 | 美術館",
+      "description": "網頁展覽與未來虛擬館舍的參觀資訊。",
+      "section": "museum",
+      "section_label": "Museum",
+      "languages": [
+        "zh-TW",
+        "en"
+      ],
+      "tags": [
+        "Museum",
+        "VR museum",
+        "exhibition",
+        "gallery",
         "VRChat"
       ],
       "headings": [
-        "StarRiver Museum"
+        "參觀指南",
+        "網頁展覽",
+        "虛擬館舍"
       ],
       "lastmod": "2027-01-01"
     },
@@ -484,6 +514,7 @@
         "community guidelines",
         "code of conduct",
         "Racing Club",
+        "Taiwan",
         "racing",
         "leaderboard"
       ],
@@ -493,7 +524,7 @@
     {
       "id": "play-racingclub",
       "url": "https://starriverarts.github.io/StarRiver-Arts-Site/play/RacingClub/",
-      "title": "VRRCTW｜VRChat 賽車社群｜ProjectT",
+      "title": "VRRCTW 俱樂部｜Project T",
       "description": "VRRCTW 是中文圈主要的 VRChat 賽車社群，提供賽車活動、日常車聚、Time Attack 紀錄與駕駛技術交流。",
       "section": "project-t",
       "section_label": "ProjectT",
@@ -511,20 +542,43 @@
         "Racing Club",
         "Time Attack",
         "Taiwan",
-        "racing",
-        "leaderboard",
-        "exhibition"
+        "mountain road",
+        "racing"
       ],
       "headings": [
         "VRRCTW",
-        "StarRiver Arts"
+        "Discord",
+        "VRChat Group",
+        "Racing Hub"
       ],
+      "lastmod": "2027-01-01"
+    },
+    {
+      "id": "play-articles",
+      "url": "https://starriverarts.github.io/StarRiver-Arts-Site/play/articles/",
+      "title": "文章與紀錄｜Project T",
+      "description": "Project T 入門指南、文章與正式賽事紀錄。",
+      "section": "project-t",
+      "section_label": "ProjectT",
+      "languages": [
+        "zh-TW",
+        "en"
+      ],
+      "tags": [
+        "ProjectT",
+        "project-t",
+        "Taiwan mountain road",
+        "VRChat",
+        "Taiwan",
+        "racing"
+      ],
+      "headings": [],
       "lastmod": "2027-01-01"
     },
     {
       "id": "play",
       "url": "https://starriverarts.github.io/StarRiver-Arts-Site/play/",
-      "title": "ProjectT｜臺灣 VRChat 賽車社群與世界創作計畫",
+      "title": "Project T｜Taiwan Touge Project",
       "description": "ProjectT 以臺灣道路與地景創作為核心，連結 VRChat 世界、Racing Club 與 Time Attack。",
       "section": "project-t",
       "section_label": "ProjectT",
@@ -539,21 +593,245 @@
         "VRChat",
         "Racing Club",
         "Taiwan",
+        "mountain road"
+      ],
+      "headings": [],
+      "lastmod": "2027-01-01"
+    },
+    {
+      "id": "play-timing",
+      "url": "https://starriverarts.github.io/StarRiver-Arts-Site/play/timing/",
+      "title": "Racing Hub 計時入口｜Project T",
+      "description": "Racing Hub 計時入口、世界與正式計時資料。",
+      "section": "project-t",
+      "section_label": "ProjectT",
+      "languages": [
+        "zh-TW",
+        "en"
+      ],
+      "tags": [
+        "ProjectT",
+        "project-t",
+        "Taiwan mountain road",
+        "VRChat",
+        "Taiwan",
         "mountain road",
-        "racing",
-        "leaderboard",
-        "exhibition"
+        "racing"
       ],
       "headings": [
-        "ProjectT",
-        "Articles"
+        "RACING HUB"
       ],
+      "lastmod": "2027-01-01"
+    },
+    {
+      "id": "play-worlds-9turns",
+      "url": "https://starriverarts.github.io/StarRiver-Arts-Site/play/worlds/9turns.html",
+      "title": "九彎十八拐｜Project T",
+      "description": "九彎十八拐｜Project T 世界與路線資訊。",
+      "section": "project-t",
+      "section_label": "ProjectT",
+      "languages": [
+        "zh-TW",
+        "en"
+      ],
+      "tags": [
+        "ProjectT",
+        "project-t",
+        "Taiwan mountain road",
+        "VRChat",
+        "Taiwan",
+        "racing"
+      ],
+      "headings": [],
+      "lastmod": "2027-01-01"
+    },
+    {
+      "id": "play-worlds",
+      "url": "https://starriverarts.github.io/StarRiver-Arts-Site/play/worlds/",
+      "title": "世界總覽｜Project T",
+      "description": "Project T 世界總覽，分為已公開、測試及開發中的世界。",
+      "section": "project-t",
+      "section_label": "ProjectT",
+      "languages": [
+        "zh-TW",
+        "en"
+      ],
+      "tags": [
+        "ProjectT",
+        "project-t",
+        "Taiwan mountain road",
+        "VRChat",
+        "Taiwan",
+        "mountain road",
+        "exhibition"
+      ],
+      "headings": [],
+      "lastmod": "2027-01-01"
+    },
+    {
+      "id": "play-worlds-lantan",
+      "url": "https://starriverarts.github.io/StarRiver-Arts-Site/play/worlds/lantan.html",
+      "title": "蘭潭｜Project T",
+      "description": "蘭潭｜Project T 世界與路線資訊。",
+      "section": "project-t",
+      "section_label": "ProjectT",
+      "languages": [
+        "zh-TW",
+        "en"
+      ],
+      "tags": [
+        "ProjectT",
+        "project-t",
+        "Taiwan mountain road",
+        "VRChat",
+        "Taiwan",
+        "racing"
+      ],
+      "headings": [],
+      "lastmod": "2027-01-01"
+    },
+    {
+      "id": "play-worlds-maolin",
+      "url": "https://starriverarts.github.io/StarRiver-Arts-Site/play/worlds/maolin.html",
+      "title": "茂林多納｜Project T",
+      "description": "茂林多納｜Project T 世界與路線資訊。",
+      "section": "project-t",
+      "section_label": "ProjectT",
+      "languages": [
+        "zh-TW",
+        "en"
+      ],
+      "tags": [
+        "ProjectT",
+        "project-t",
+        "Taiwan mountain road",
+        "VRChat",
+        "Taiwan",
+        "mountain road",
+        "racing"
+      ],
+      "headings": [],
+      "lastmod": "2027-01-01"
+    },
+    {
+      "id": "play-worlds-qilan777-release",
+      "url": "https://starriverarts.github.io/StarRiver-Arts-Site/play/worlds/qilan777-release.html",
+      "title": "棲蘭 777 獨立展示｜Project T",
+      "description": "棲蘭 777 獨立展示｜Project T 世界與路線資訊。",
+      "section": "project-t",
+      "section_label": "ProjectT",
+      "languages": [
+        "zh-TW",
+        "en"
+      ],
+      "tags": [
+        "ProjectT",
+        "project-t",
+        "Taiwan mountain road",
+        "VRChat",
+        "Taiwan",
+        "mountain road",
+        "exhibition"
+      ],
+      "headings": [],
+      "lastmod": "2027-01-01"
+    },
+    {
+      "id": "play-worlds-qilan777",
+      "url": "https://starriverarts.github.io/StarRiver-Arts-Site/play/worlds/qilan777.html",
+      "title": "棲蘭 777｜Project T",
+      "description": "棲蘭 777｜Project T 世界與路線資訊。",
+      "section": "project-t",
+      "section_label": "ProjectT",
+      "languages": [
+        "zh-TW",
+        "en"
+      ],
+      "tags": [
+        "ProjectT",
+        "project-t",
+        "Taiwan mountain road",
+        "VRChat",
+        "Taiwan",
+        "mountain road",
+        "racing",
+        "exhibition"
+      ],
+      "headings": [],
+      "lastmod": "2027-01-01"
+    },
+    {
+      "id": "play-worlds-starsight-mt",
+      "url": "https://starriverarts.github.io/StarRiver-Arts-Site/play/worlds/starsight-mt.html",
+      "title": "觀星山｜Project T",
+      "description": "觀星山｜Project T 世界與路線資訊。",
+      "section": "project-t",
+      "section_label": "ProjectT",
+      "languages": [
+        "zh-TW",
+        "en"
+      ],
+      "tags": [
+        "ProjectT",
+        "project-t",
+        "Taiwan mountain road",
+        "VRChat",
+        "Taiwan",
+        "mountain road",
+        "racing"
+      ],
+      "headings": [],
+      "lastmod": "2027-01-01"
+    },
+    {
+      "id": "play-worlds-wuling",
+      "url": "https://starriverarts.github.io/StarRiver-Arts-Site/play/worlds/wuling.html",
+      "title": "武嶺｜Project T",
+      "description": "武嶺｜Project T 世界與路線資訊。",
+      "section": "project-t",
+      "section_label": "ProjectT",
+      "languages": [
+        "zh-TW",
+        "en"
+      ],
+      "tags": [
+        "ProjectT",
+        "project-t",
+        "Taiwan mountain road",
+        "VRChat",
+        "Taiwan",
+        "mountain road",
+        "racing"
+      ],
+      "headings": [],
+      "lastmod": "2027-01-01"
+    },
+    {
+      "id": "play-worlds-yuchang",
+      "url": "https://starriverarts.github.io/StarRiver-Arts-Site/play/worlds/yuchang.html",
+      "title": "玉長公路｜Project T",
+      "description": "玉長公路｜Project T 世界與路線資訊。",
+      "section": "project-t",
+      "section_label": "ProjectT",
+      "languages": [
+        "zh-TW",
+        "en"
+      ],
+      "tags": [
+        "ProjectT",
+        "project-t",
+        "Taiwan mountain road",
+        "VRChat",
+        "Taiwan",
+        "racing"
+      ],
+      "headings": [],
       "lastmod": "2027-01-01"
     },
     {
       "id": "studio",
       "url": "https://starriverarts.github.io/StarRiver-Arts-Site/studio.html",
-      "title": "Studio | StarRiver Arts",
+      "title": "星河｜作品集",
       "description": "StarRiver Arts 的精選作品與專業能力：VR 應用設計、景觀地景建模與數位策展規劃。",
       "section": "studio",
       "section_label": "Studio",
@@ -571,135 +849,23 @@
         "environment design",
         "Taiwan",
         "mountain road",
-        "racing",
         "museum",
         "exhibition"
       ],
       "headings": [
-        "星河 StarRiver Arts"
-      ],
-      "lastmod": "2027-01-01"
-    },
-    {
-      "id": "museum-interactive-design-system-visualize-falloff-predictor",
-      "url": "https://starriverarts.github.io/StarRiver-Arts-Site/museum/interactive/design-system-visualize/falloff-predictor.html",
-      "title": "Falloff Predictor · 光衰減預估",
-      "description": "VR Gallery Spatial System 的光衰減預估工具，用於比較虛擬展場光線距離與可讀性。",
-      "section": "interactive",
-      "section_label": "Museum Interactive Systems",
-      "languages": [
-        "zh-TW",
-        "en"
-      ],
-      "tags": [
-        "Museum Interactive Systems",
-        "interactive",
-        "interactive design system",
-        "spatial system",
-        "museum tool",
-        "falloff predictor",
-        "lighting",
-        "VR gallery",
-        "interactive tool",
-        "museum",
-        "exhibition"
-      ],
-      "headings": [
-        "光線衰減預測器 | StarRiver Museum"
-      ],
-      "lastmod": "2027-01-01"
-    },
-    {
-      "id": "museum-interactive-design-system-visualize",
-      "url": "https://starriverarts.github.io/StarRiver-Arts-Site/museum/interactive/design-system-visualize/",
-      "title": "Gallery Study Modules | Museum | StarRiver Arts",
-      "description": "Gallery Study Modules：整理空間規劃與光衰減預估兩個 VR 展場研究互動模組。",
-      "section": "interactive",
-      "section_label": "Museum Interactive Systems",
-      "languages": [
-        "zh-TW",
-        "en"
-      ],
-      "tags": [
-        "Museum Interactive Systems",
-        "interactive",
-        "interactive design system",
-        "spatial system",
-        "museum tool",
-        "gallery study",
-        "spatial planner",
-        "falloff predictor",
-        "interactive module",
-        "museum",
-        "exhibition"
-      ],
-      "headings": [],
-      "lastmod": "2027-01-01"
-    },
-    {
-      "id": "museum-interactive-design-system-visualize-spatial-planner",
-      "url": "https://starriverarts.github.io/StarRiver-Arts-Site/museum/interactive/design-system-visualize/spatial-planner.html",
-      "title": "Spatial Planner · 空間規劃工具",
-      "description": "VR Gallery Spatial System 的空間規劃互動工具，用於理解展場尺度、觀看距離與配置。",
-      "section": "interactive",
-      "section_label": "Museum Interactive Systems",
-      "languages": [
-        "zh-TW",
-        "en"
-      ],
-      "tags": [
-        "Museum Interactive Systems",
-        "interactive",
-        "interactive design system",
-        "spatial system",
-        "museum tool",
-        "spatial planner",
-        "VR gallery",
-        "interactive tool",
-        "museum",
-        "exhibition"
-      ],
-      "headings": [
-        "展場空間規劃器 | StarRiver Museum"
-      ],
-      "lastmod": "2027-01-01"
-    },
-    {
-      "id": "museum-interactive-vr-gallery-spatial-system",
-      "url": "https://starriverarts.github.io/StarRiver-Arts-Site/museum/interactive/vr-gallery-spatial-system/",
-      "title": "VR Gallery Spatial System — Web Exhibitions · StarRiver Arts",
-      "description": "VR Gallery Spatial System：虛擬實境美術館的空間、文字標識與展場設計系統網頁展覽。",
-      "section": "interactive",
-      "section_label": "Museum Interactive Systems",
-      "languages": [
-        "zh-TW",
-        "en"
-      ],
-      "tags": [
-        "Museum Interactive Systems",
-        "interactive",
-        "interactive design system",
-        "spatial system",
-        "museum tool",
-        "VR Gallery Spatial System",
-        "signage",
-        "spatial design",
-        "VR museum",
-        "VRChat",
-        "museum",
-        "exhibition"
-      ],
-      "headings": [
-        "VR Gallery Spatial System",
-        "Spatial Design System",
-        "Typography & Signage System"
+        "星河",
+        "棲蘭 777",
+        "林道、河谷與路網",
+        "觀星山",
+        "創作歷程",
+        "星河 / Star River"
       ],
       "lastmod": "2027-01-01"
     },
     {
       "id": "projects-9turns",
       "url": "https://starriverarts.github.io/StarRiver-Arts-Site/projects/9turns.html",
-      "title": "Project T — 九彎十八拐 — StarRiver Arts",
+      "title": "九彎十八拐 | Studio",
       "description": "ProjectT 九彎十八拐：以臺 9 線石牌至頭城段為基礎的 VRChat 道路地景作品。",
       "section": "project",
       "section_label": "Studio Projects",
@@ -716,16 +882,18 @@
         "Taiwan road",
         "VRChat",
         "9 Turns",
-        "Taiwan",
         "mountain road"
       ],
-      "headings": [],
+      "headings": [
+        "九彎十八拐",
+        "從路面到道路設施"
+      ],
       "lastmod": "2027-01-01"
     },
     {
       "id": "projects-beyond-gravity",
       "url": "https://starriverarts.github.io/StarRiver-Arts-Site/projects/beyond-gravity.html",
-      "title": "Beyond Gravity — StarRiver Arts",
+      "title": "Beyond Gravity | Studio",
       "description": "Beyond Gravity：以 VRChat 空間呈現 Skyhook 軌道運輸與太空站尺度的沉浸式概念作品。",
       "section": "project",
       "section_label": "Studio Projects",
@@ -745,13 +913,70 @@
         "mountain road",
         "exhibition"
       ],
-      "headings": [],
+      "headings": [
+        "Beyond Gravity",
+        "展場空間與構造"
+      ],
+      "lastmod": "2027-01-01"
+    },
+    {
+      "id": "projects-free-trajectory",
+      "url": "https://starriverarts.github.io/StarRiver-Arts-Site/projects/free-trajectory.html",
+      "title": "Free Trajectory | Studio",
+      "description": "Free Trajectory：NCHU 相關 VR 景觀提案與街道改善視覺紀錄，聚焦自行車道、街道與城市空間。",
+      "section": "project",
+      "section_label": "Studio Projects",
+      "languages": [
+        "zh-TW",
+        "en"
+      ],
+      "tags": [
+        "Studio Projects",
+        "project",
+        "project case study",
+        "environment design",
+        "Free Trajectory",
+        "landscape proposal",
+        "street design",
+        "VR",
+        "VRChat",
+        "exhibition"
+      ],
+      "headings": [
+        "Free Trajectory",
+        "空間提案"
+      ],
+      "lastmod": "2027-01-01"
+    },
+    {
+      "id": "projects-qilan777",
+      "url": "https://starriverarts.github.io/StarRiver-Arts-Site/projects/qilan777.html",
+      "title": "棲蘭 777 | Studio",
+      "description": "棲蘭 777：StarRiver Arts 作品集。",
+      "section": "project",
+      "section_label": "Studio Projects",
+      "languages": [
+        "zh-TW",
+        "en"
+      ],
+      "tags": [
+        "Studio Projects",
+        "project",
+        "project case study",
+        "environment design",
+        "VRChat",
+        "mountain road"
+      ],
+      "headings": [
+        "棲蘭 777",
+        "道路與地形"
+      ],
       "lastmod": "2027-01-01"
     },
     {
       "id": "projects-starsight-mt",
       "url": "https://starriverarts.github.io/StarRiver-Arts-Site/projects/starsight-mt.html",
-      "title": "StarSight Mt. 觀星山 — StarRiver Arts",
+      "title": "觀星山 | Studio",
       "description": "StarSight Mt. 觀星山：ProjectT 的 VRChat 山地觀星與臺灣地景世界專案。",
       "section": "project",
       "section_label": "Studio Projects",
@@ -772,7 +997,39 @@
         "mountain road",
         "exhibition"
       ],
-      "headings": [],
+      "headings": [
+        "觀星山",
+        "從模型到場域"
+      ],
+      "lastmod": "2027-01-01"
+    },
+    {
+      "id": "projects-wuling",
+      "url": "https://starriverarts.github.io/StarRiver-Arts-Site/projects/wuling.html",
+      "title": "武嶺 | Studio",
+      "description": "ProjectT 武嶺：以臺灣高山道路與武嶺地景為題的 VRChat 山道世界製作紀錄。",
+      "section": "project",
+      "section_label": "Studio Projects",
+      "languages": [
+        "zh-TW",
+        "en"
+      ],
+      "tags": [
+        "Studio Projects",
+        "project",
+        "project case study",
+        "environment design",
+        "武嶺",
+        "Wuling",
+        "ProjectT",
+        "Taiwan mountain road",
+        "VRChat",
+        "mountain road"
+      ],
+      "headings": [
+        "武嶺",
+        "建模與早期測試"
+      ],
       "lastmod": "2027-01-01"
     },
     {

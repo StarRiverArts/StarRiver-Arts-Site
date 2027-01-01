@@ -432,3 +432,14 @@ Use these labels during page review:
 - `rewrite`: concept is useful, but wording, placement, category, or claim strength should change.
 - `remove/defer`: claim is too broad, is placeholder content, belongs to design notes, or depends on future IA/content that is not finalized.
 - `contaminated-placeholder`: realistic-looking generated copy that must not be reused or indexed as real content.
+
+## 2027-01-01 owner-approved site replacement
+
+The latest owner-approved visual review supersedes older page ordering and prototype layouts.
+
+- Root: retain original vertical three-brand entrance and star field; polish CSS only.
+- Studio: one-page, evidence-led portfolio with six independent case pages. 棲蘭 777 is the visual representative; technical evidence may be shown only within approved scope. Development status is not a public VRChat release.
+- Project T: retain mountain layers and compact two-line Project T / TAIWAN TOUGE PROJECT masthead, public/development world separation, individual world pages and a separate 棲蘭 showcase. Real timing data remains in Racing Hub; no database copy. Existing article publication gate remains; unapproved drafts stay outside the public website.
+- Museum: visitor-guide entrance, exhibitions foregrounded, web and virtual venues independent. No exhibits are announced yet and the venue is in preparation. Only the owner may select works. 日常中斷之後 is explicitly excluded. Older spatial-system studies are not active exhibits and must not be promoted/indexed. The museum name remains provisional.
+- Social Hub and actual Time Attack pages/data remain unchanged. Store and separate tool prototypes are not incorporated.
+- Existing content and private source history are preserved by Git; no review-only notices, drafts, review screenshots or placeholders are promoted as published works.

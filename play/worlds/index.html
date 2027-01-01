@@ -1,136 +1,526 @@
-<!doctype html>
-<html lang="zh-TW" class="lang-zh">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Project T Worlds | 星河 StarRiver Arts</title>
-<link rel="icon" href="../../assets/logos/starriver-primary.png">
-<link rel="stylesheet" href="../../colors_and_type.css">
-<link rel="stylesheet" href="../../ds-additions.css">
-<link rel="stylesheet" href="../play-landing.css">
-<link rel="stylesheet" href="../play-readability.css">
-<style>
-  .worlds-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
-  .wcard{background:var(--pt-panel,#fffdf7);border:1px solid rgba(42,42,43,.14);border-radius:var(--r-sm);overflow:hidden;display:flex;flex-direction:column}
-  .wcard-fig{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--pt-mtn-blue)}
-  .wcard-fig img{width:100%;height:100%;object-fit:cover}
-  .wcard-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:12px;flex:1}
-  @media(max-width:800px){.worlds-grid{grid-template-columns:1fr}}
-</style>
-</head>
-<body>
-<div class="sr-brand-project-t sr-type" data-screen-label="Play / Worlds">
+<!doctype html><html lang="zh-Hant-TW" class="lang-zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><title>世界總覽｜Project T</title><meta name="description" content="Project T 世界總覽，分為已公開、測試及開發中的世界。"><link rel="canonical" href="https://starriverarts.github.io/StarRiver-Arts-Site/play/worlds/"><link rel="icon" href="../../assets/logos/starriver-primary.png"><style>@font-face{font-family:TASA;src:url("../site-assets/ae49ea9d18b77b19.otf");font-weight:700 950}@font-face{font-family:TASAText;src:url("../site-assets/6e49606220b740c1.otf")} :root{--font-display:TASA,"Microsoft JhengHei",sans-serif;--font-body:TASAText,"Microsoft JhengHei",sans-serif}@charset "utf-8";
+:root{--paper:#edf1e9;--ink:#24332d;--line:#c7d2c9;--green:#1e6b3e;--muted:#52645a;--yellow:#f0a94c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body,system-ui),sans-serif;line-height:1.7}img,svg{max-width:100%;display:block}a{color:inherit;text-decoration:none}button,input{font:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #f0a94c;outline-offset:3px}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--font-display,system-ui),sans-serif;line-height:1.15;letter-spacing:-.035em}h1{font-size:clamp(47px,7vw,96px)}h2{font-size:clamp(25px,4vw,40px)}h3{font-size:clamp(23px,3vw,36px)}.wrap{width:min(100% - 80px,1260px);margin:auto}.top{background:#e3ecea;border-bottom:1px solid var(--line)}nav{min-height:67px;display:flex;align-items:center;gap:24px;justify-content:space-between;flex-wrap:wrap}.brand{font-family:var(--font-display,sans-serif);font-weight:800;font-size:24px;display:flex;align-items:center;gap:10px}.brand img{width:35px;height:35px;object-fit:contain}.brand small{font-size:10px;display:block;letter-spacing:.13em;line-height:1.2}.links{display:flex;align-items:center;gap:20px;font-size:13px;font-weight:700;flex-wrap:wrap}.links a:hover{border-bottom:1px solid var(--green)}.lang{border:1px solid #819287;padding:5px 10px;background:transparent;font-size:13px;cursor:pointer}.intro{padding:46px 0 28px}.eyebrow{font:11px/1.5 monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}.intro p{font-size:17px;max-width:62ch;margin-top:14px;color:var(--muted)}.section{margin-top:38px}.head{border-top:1px solid var(--line);padding:13px 0 0;display:flex;justify-content:space-between;align-items:baseline;gap:20px}.head small{font:11px monospace;color:var(--muted)}.filters{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#f8faf5;border:1px solid var(--line);padding:10px;margin:12px 0 20px}.search{flex:1;min-width:160px;max-width:480px;background:white;border:1px solid #afbeb1;padding:9px 12px}.filter{cursor:pointer;padding:9px 14px;border:1px solid var(--line);background:transparent;font-weight:600;font-size:13px}.filter[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}.result-count{font:12px monospace;color:var(--muted);margin-left:auto}.worldgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:18px}.card{min-width:0;background:#f9fbf6;border:1px solid var(--line);display:flex;flex-direction:column}.media{background:#223a30;aspect-ratio:16/9;overflow:hidden}.media img,.media svg{width:100%;height:100%;object-fit:cover}.cardcopy{padding:18px;display:flex;flex-direction:column;flex:1;gap:9px}.cardcopy p{font-size:14px;color:var(--muted)}.tag{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;line-height:1.3}.tag:before{content:'';height:8px;width:8px;border-radius:50%;background:var(--green)}.tag.dev:before{background:#be7b28;border-radius:1px}.tag.dev{color:#75571e}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.btn{display:inline-flex;align-items:center;justify-content:space-between;gap:15px;border:1px solid #637b68;padding:10px 14px;font-size:13px;font-weight:700;min-height:43px}.btn.primary{background:var(--green);color:white;border-color:var(--green)}.btn:hover{opacity:.8}.detail-layout{display:grid;grid-template-columns:1.25fr .75fr;background:#f9fbf6;border:1px solid var(--line)}.detail-art{min-width:0}.detail-art img,.detail-art svg{width:100%;aspect-ratio:16/10;object-fit:cover}.detail-copy{padding:26px;align-self:center}.detail-copy h2{font-size:clamp(26px,4vw,46px);margin:12px 0}.detail-copy p{font-size:15px;color:var(--muted)}.data-label{display:flex;justify-content:space-between;padding:7px 12px;font-size:11px;background:#24332d;color:#edf1e9}.routes{width:100%;border-collapse:collapse;margin:17px 0 0;font-size:14px}.routes th,.routes td{border-bottom:1px solid var(--line);padding:14px 10px;text-align:left;vertical-align:top}.routes th{font-size:12px;color:var(--muted)}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:18px}.gallery img{aspect-ratio:16/9;object-fit:cover}.note{background:#e1e8df;padding:17px;margin:24px 0;font-size:14px;color:var(--muted)}.foot{margin-top:50px;border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font-size:13px}.lang-zh .en,.lang-en .zh{display:none}html [hidden]{display:none!important}.reviewbar{font:11px monospace;padding:8px 20px;color:#f2f3e8;background:#24332d;text-align:center;letter-spacing:.06em}
+@media(max-width:760px){.wrap{width:calc(100% - 36px)}nav{gap:12px;padding:12px 0;align-items:flex-start}.links{gap:12px}.brand{width:100%}.intro{padding:30px 0 20px}.worldgrid,.detail-layout,.gallery{grid-template-columns:1fr}.section{margin-top:26px}.filters{gap:6px}.search{max-width:none;width:100%;flex-basis:100%}.filter{font-size:12px;padding:7px 10px}.result-count{margin-left:0}.detail-copy{padding:18px}.routes th,.routes td{padding:10px 4px}.head small{text-align:right}.cardcopy{padding:15px}.foot{margin-top:30px}}
+html{scroll-behavior:auto}html [hidden]{display:none!important}.lang-zh .en,.lang-en .zh{display:none!important}
+.pt-shell{max-width:1640px;margin:0 auto}.pt-header{position:relative;display:flex;align-items:center;gap:20px;justify-content:space-between;width:100%;padding:17px clamp(20px,5.2vw,82px);border-bottom:1px solid #c3c8bf;background:#edece4;color:#19282b}
+.pt-brand{display:flex;flex:none;gap:11px;align-items:center;color:inherit;text-decoration:none!important;line-height:1}.pt-brand img{width:43px;height:43px;object-fit:contain}.pt-brand b{font:900 27px/1 Arial,sans-serif;letter-spacing:-1px;display:block}.pt-brand small{display:block;font:700 9px/1.4 Arial,sans-serif;letter-spacing:1px;margin-top:5px}
+.pt-nav{margin-left:auto;display:flex!important;align-items:center!important;justify-content:end!important;gap:clamp(13px,2.4vw,36px)!important;padding:0!important;width:auto!important;flex-wrap:wrap!important}.pt-nav a{font:700 14px/1.4 "Noto Sans CJK TC","Microsoft JhengHei",Arial,sans-serif;color:inherit!important;text-decoration:none!important;border-bottom:2px solid transparent;padding:6px 0}.pt-nav a[aria-current=page]{border-bottom:2px solid #185846;color:#185846!important}
+.pt-lang{display:inline-flex!important;flex:none;font-size:12px!important;background:transparent;color:inherit;border:1px solid #6e8374;min-height:34px;padding:5px 11px;cursor:pointer;white-space:nowrap}.pt-footer{padding:26px clamp(20px,5.2vw,82px) 38px;border-top:1px solid #bdc7bf;color:#59665c;font:12px/1.6 "Noto Sans CJK TC","Microsoft JhengHei",sans-serif;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.pt-footer b{font:800 15px Arial,sans-serif;color:#19282b}.pt-footer a{text-decoration:underline;text-underline-offset:3px}.review-label{font-size:11px}.pt-footer span{max-width:700px}
+.pt-release .pt-header,.pt-release .pt-footer{background:#22362c;color:#eef1e8;border-color:#566b5f}.pt-release .pt-brand,.pt-release .pt-footer b{color:#eef1e8}.pt-release .pt-nav a[aria-current=page]{color:#eeb13c!important;border-color:#eeb13c}.pt-release .pt-footer a{color:#eeb13c}
+.portal-band{padding-bottom:clamp(40px,6vw,80px)}.portal-pair{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:#b6bdb4;border-top:3px solid #185846}.portal-pair>a{display:flex;min-height:225px;background:#dce3d7;padding:35px;flex-direction:column;justify-content:space-between}.portal-pair>a:first-child{background:#17312d;color:#f1f1e8}.portal-pair>a:hover{text-decoration:underline;text-underline-offset:4px}.portal-code{font:750 12px/1.3 Arial,sans-serif;letter-spacing:.1em}.portal-pair h2{font-size:clamp(27px,3.5vw,49px);line-height:1.12;margin:18px 0;letter-spacing:-.03em}.portal-pair>a>span:last-child{font-size:14px}
+.storyline{display:grid;grid-template-columns:.95fr 1.05fr;gap:40px;margin-top:50px;align-items:start}.storyline h2{font-size:clamp(30px,4vw,52px);margin:10px 0;line-height:1.1}.storyline p{font-size:13px;color:#59665c}.story-links{border-top:1px solid #8e9b90}.story-links a{display:grid;grid-template-columns:110px 1fr auto;gap:8px;border-bottom:1px solid #bdc5be;padding:18px 2px;align-items:center;font-size:14px}.story-links a span{font-size:11px;color:#59665c}.story-links a:last-child{grid-template-columns:1fr auto;color:#185846}
+.detail-second{display:inline-block;margin:12px 0 0 15px;font-size:13px;font-weight:800;text-decoration:underline;text-underline-offset:4px}.backlink{display:inline-block;text-decoration:underline;text-underline-offset:4px;font-weight:700;font-size:13px;margin-bottom:25px}.timing-bottom{padding-bottom:48px;color:#c6d2c9}.timing-bottom a{margin-left:0;color:#f7c76d}.timing-history{padding:16px 18px;margin:18px 0;background:#e4e6d9;border-left:3px solid #b78c37;color:#34493b;font-size:14px}.timing-history p{line-height:1.7;margin:7px 0}.timing-history a{text-decoration:underline;text-underline-offset:3px}
+.club-page{padding-top:32px;padding-bottom:65px}.club-hero{display:grid;grid-template-columns:1.35fr .65fr;align-items:center;padding:clamp(25px,5vw,65px);background:#17312d;color:#f0f1e6;gap:35px}.club-hero h1{font:900 clamp(60px,10vw,142px)/.95 Arial,sans-serif;letter-spacing:-.07em;margin:20px 0 0}.club-hero h2{font-size:clamp(27px,4vw,55px);line-height:1.1;margin:10px 0 20px}.club-hero p{font-size:16px;max-width:500px}.club-sign{border:2px solid #85a68e;padding:22px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;aspect-ratio:1;max-width:275px;justify-self:end}.club-sign svg{width:100%}.club-sign b{font:900 clamp(18px,2.5vw,32px) Arial,sans-serif}.club-sign span{font-size:12px;color:#c5d5c9;margin-top:5px}
+.club-destinations{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid #8d9d90;margin-bottom:60px}.club-destinations a{padding:26px 25px 32px;border-right:1px solid #8d9d90;display:flex;flex-direction:column;align-items:start}.club-destinations a:last-child{border-right:0}.club-destinations small{font-size:12px;color:#185846;font-weight:bold}.club-destinations h2{font:900 clamp(24px,3vw,36px)/1.05 Arial,sans-serif;margin:15px 0}.club-destinations p{font-size:14px;margin-bottom:20px}.club-destinations b{color:#185846;font-size:13px;margin-top:auto}.club-main{display:grid;grid-template-columns:1fr 1fr;gap:55px}.club-info h2{margin:0 0 10px;font-size:28px}.club-info h2:not(:first-child){margin-top:35px}.club-info p{font-size:15px}.club-info a{color:#185846;text-decoration:underline;text-underline-offset:4px;font-weight:700;font-size:13px}.club-source{font-size:11px!important;color:#56675d}
+.pt-worlds,.pt-articles{background:#edece4}.pt-worlds .wrap,.pt-articles .wrap{max-width:1470px;width:calc(100% - clamp(40px,10.4vw,164px));margin:0 auto}.pt-worlds main,.pt-articles main{padding-bottom:50px}.pt-worlds .intro,.pt-articles .intro{padding-top:49px}.pt-worlds .intro h1,.pt-articles .intro h1{letter-spacing:-.035em}.pt-worlds .card,.pt-worlds .detail-layout{background:#f8f7f2}.pt-worlds .card{border:0;border-bottom:1px solid #95a297}.pt-worlds .cardcopy{padding:17px 0 22px}.pt-worlds .btn{border-radius:0}.pt-worlds .section,.pt-articles .section{margin-top:32px}.pt-worlds .worldgrid{gap:22px}
+@media(max-width:800px){.pt-header{padding:12px 18px;gap:10px;flex-wrap:wrap}.pt-brand{gap:8px}.pt-brand img{width:35px;height:35px}.pt-brand b{font-size:22px}.pt-brand small{font-size:8px}.pt-lang{order:1;margin-left:auto}.pt-nav{order:3;width:100%!important;justify-content:space-between!important;gap:9px!important;border-top:1px solid #bdc5bd;padding-top:8px!important}.pt-nav a{font-size:12px;padding:4px 0}.pt-release .pt-nav{border-color:#566b5f}.pt-footer{display:block}.pt-footer b{display:block;margin-bottom:6px}.portal-pair,.storyline,.club-main,.club-hero{grid-template-columns:1fr;gap:0}.portal-pair>a{padding:24px;min-height:175px}.storyline{gap:25px;margin-top:35px}.story-links a{grid-template-columns:72px 1fr auto;font-size:13px}.detail-second{margin-left:10px}.club-sign{display:none}.club-hero{padding:27px}.club-destinations{grid-template-columns:1fr;margin-bottom:35px}.club-destinations a{border-right:0;border-bottom:1px solid #8d9d90;padding:22px 10px}.club-destinations a:last-child{border-bottom:0}.club-main{gap:40px}.pt-worlds .intro,.pt-articles .intro{padding-top:27px}.pt-worlds .wrap,.pt-articles .wrap{width:calc(100% - 36px)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+/* Project T design v05: road trip product experience, no fabricated brand emblem. */
+:root{--paper:#f2f0e9;--ink:#1a2926;--green:#225844;--muted:#4f6258;--line:#bfc6b9;--accent:#f3b741}
+body{background:var(--paper);color:var(--ink);font-size:16px}
+.pt-header{background:#f6f4ed;color:#173728;padding-block:16px;min-height:72px}
+.pt-brand b{font-size:29px;letter-spacing:-.035em}.pt-brand small{font-size:11px;letter-spacing:.09em;font-weight:600}
+.pt-nav a{font-size:15px;min-height:36px}.pt-lang{font-size:14px!important;min-height:40px}
+.pt-footer{font-size:13px}.review-label{font-size:12px}
+/* Home: no fictitious logo or dramatic generic overlay; poster-like left copy/image separation */
+.pt-home .product-hero{display:grid;grid-template-columns:minmax(325px,.75fr) minmax(0,1.25fr);height:auto;min-height:0;margin:0;background:#214839;overflow:visible;isolation:auto}
+.product-hero:before{display:none!important}
+.pt-home .product-hero .hero-content{position:static;max-width:none;transform:none;align-self:center;padding:clamp(36px,5vw,80px);z-index:1}
+.pt-home .product-hero .hero-tag{font-size:14px;letter-spacing:.04em;color:#c8ddcc}
+.pt-home .product-hero .hero-tag:before{display:none}
+.pt-home .product-hero h1{font-size:clamp(49px,5.3vw,82px);letter-spacing:-.03em;line-height:1.12;max-width:10ch;margin:22px 0 20px}
+.pt-home .product-hero p{font-size:17px;letter-spacing:0;max-width:24em;line-height:1.8}
+.pt-home .product-hero img{position:static;height:clamp(470px,47vw,690px);z-index:auto;object-position:62% center;align-self:stretch}
+.product-hero .hero-label{padding:10px 14px;background:#19382be8;bottom:20px;right:24px}
+.product-hero .hero-label strong{font-size:40px}
+.pt-home .product-hero .cta{font-size:16px;display:block;width:max-content;max-width:100%;padding:14px 20px}
+.pt-home .waybar{margin:0;min-height:88px;padding-inline:clamp(18px,5.2vw,82px);border-bottom:2px solid #aebdb1}
+.pt-home .waybar a{display:flex;padding-inline:20px;justify-content:center}
+.pt-home .waybar small{font-size:12px}.pt-home .waybar b{font-size:21px}
+.pt-home #worlds.section{padding-block:58px}
+.pt-home .portal-pair>a{min-height:190px}
+.pt-home .portal-pair h2{margin-top:0}
+.pt-worlds,.pt-articles{background:var(--paper)}
+.pt-worlds .catalog .intro,.pt-articles .stories-index .intro{padding:44px 0 28px}
+.catalog .intro h1,.stories-index .intro h1{font-size:clamp(44px,5.2vw,74px);line-height:1.1}
+.catalog .filters{background:transparent;border:0;border-bottom:2px solid #acb9ac;padding:0 0 18px;margin:0;gap:10px}
+.catalog .search{max-width:none;min-height:48px;background:#fffdfa}
+.catalog .filter{font-size:14px;min-height:48px;min-width:92px;border-color:#8d9e90;background:#f8f7f2}
+.catalog .filter[aria-pressed=true]{background:#225844;border-color:#225844}
+.catalog .result-count{font-size:14px}
+.catalog .head{padding-top:18px;border:0;align-items:center}.catalog h2{font-size:32px}.catalog .head small{font-size:12px}
+.catalog .worldgrid{gap:14px;margin-top:18px}
+.catalog .worldgrid .card{padding:0;border:0;background:transparent}
+.catalog .cardcopy{padding:16px 14px 18px;background:#e6e9df}
+.catalog .cardcopy h3{font-size:30px;letter-spacing:-.02em}
+.catalog .cardcopy p{font-size:16px;line-height:1.55}
+.catalog .cardcopy .eyebrow{font-size:12px;margin:3px 0 0}
+.catalog .actions .btn{font-size:14px;gap:8px}
+.catalog .media{position:relative;display:block}
+.catalog .map-label{position:absolute;bottom:8px;left:8px;font-size:12px;padding:4px 8px;background:#17372eea;color:white}
+.catalogue-public .worldgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.catalogue-public .card:nth-child(3){grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;min-height:190px}
+.catalogue-public .card:nth-child(3) .media{aspect-ratio:2.8/1}
+.catalogue-public .card:nth-child(3) .cardcopy{justify-content:center}
+.catalogue-dev .worldgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.catalogue-dev .card:first-child{grid-column:1/-1;display:grid;grid-template-columns:1.55fr 1fr}
+.catalogue-dev .card:first-child .media{aspect-ratio:2.2/1}
+.catalogue-dev .card:first-child .cardcopy{justify-content:center;padding:26px}
+.catalogue-dev .card:first-child h3{font-size:42px}
+.catalogue-dev .card:not(:first-child) .media{aspect-ratio:2/1}
+.catalog .tag{font-size:14px}
+.catalog .btn:not(.primary){background:transparent}
+.detail-intro{padding:24px 0 16px!important}
+.detail-intro .eyebrow{font-family:inherit;font-size:14px;letter-spacing:0}
+.pt-worlds .world-detail .detail-layout{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);border:0;background:#e8e8dd}
+.world-detail .detail-art img,.world-detail .detail-art svg{aspect-ratio:unset;height:100%;min-height:390px;object-fit:cover}
+.world-detail .detail-art{position:relative}
+.world-detail .detail-art figcaption{position:absolute;bottom:0;left:0;right:0;background:#16281be3;font-size:13px}
+.world-detail .detail-copy{align-self:stretch;display:flex;flex-direction:column;justify-content:center;padding:clamp(25px,3vw,45px)}
+.world-detail .detail-copy h1{font-size:clamp(39px,4.4vw,68px);line-height:1.1;margin:12px 0 8px}
+.world-detail .detail-copy h2{font-size:clamp(21px,2.1vw,30px);line-height:1.4;margin:7px 0 12px;letter-spacing:0}
+.world-detail .detail-copy p{font-size:16px}.world-detail .detail-copy .eyebrow{margin-bottom:0;font-size:12px;letter-spacing:.04em}
+.world-detail .detail-copy .tag{font-size:14px}
+.world-detail .actions{margin-top:18px}.world-detail .actions .btn{font-size:14px;min-height:45px}
+.world-detail .note{padding:12px 15px;margin:16px 0}
+.world-detail .section .head{padding:14px 0 0}.world-detail h2{font-size:32px}
+.world-detail .routes{font-size:16px}.world-detail .routes th{font-size:14px}
+/* Independent campaign feature: poster typography, actual image intact and named */
+.pt-release{background:#15271e;color:#f7f4df}.pt-release .pt-header,.pt-release .pt-footer{background:#15271e}
+.pt-release .release-stage{display:grid;grid-template-columns:.6fr 1.4fr;height:auto;min-height:0;overflow:visible;background:#183d2d}
+.pt-release .release-stage:after{display:none}
+.pt-release .release-stage .hero-copy{position:static;display:flex;align-items:center;padding:clamp(30px,4vw,64px)}
+.pt-release .release-stage .hero-copy .wrap{width:auto;margin:0;display:block}
+.pt-release .release-stage h1{font-size:clamp(43px,5.3vw,78px);letter-spacing:0;line-height:1.05;margin:20px 0;text-shadow:none}
+.pt-release .release-stage h1 .latin{display:block;font-size:clamp(108px,14vw,225px);line-height:.85;letter-spacing:-.08em;color:#f4ce72;margin-top:10px}
+.pt-release .release-stage .sub{font-size:22px;line-height:1.5;letter-spacing:0;font-weight:700}
+.pt-release .release-stage .hero-stamp{letter-spacing:.08em;font-size:14px}
+.pt-release .release-visual{position:relative;margin:0}
+.pt-release .release-visual img{display:block;width:100%;height:clamp(430px,45vw,680px);object-fit:cover;object-position:58% center}
+.pt-release .release-visual .hero-source{position:absolute;bottom:16px;right:15px;background:#10281edb;padding:7px 12px;font-size:13px;text-shadow:none;max-width:none}
+.pt-release .statusline{background:#f1e7ce;color:#213929}.pt-release .state{color:#855611;font-size:14px}.pt-release .statusline p{color:#273e30;font-size:16px}
+.pt-release .statusline .btn{background:#265640;color:white;font-size:15px;border-color:#265640}
+.pt-release .copy-block h2,.pt-release .map-section h2{letter-spacing:0;font-size:clamp(32px,3.3vw,48px)}
+.pt-release .quote{font-size:20px;line-height:1.9}.pt-release .cap,.pt-release .quote small{font-size:13px}
+.pt-release .map-note{font-size:15px}.pt-release .area b span{font-size:20px;color:#f0f2e6}.pt-release .area p,.pt-release .area span{font-size:15px}.pt-release .area small{font-size:14px}
+/* Journal as a spread: factual road imagery for guide, event date for the record */
+.stories-index .draftlabel{background:transparent;border:0;border-left:3px solid #b68b42;font-size:14px;padding:9px 12px}
+.stories-index .article-list .head{display:none}
+.stories-index .article-list .card-grid{grid-template-columns:1.2fr .8fr;gap:26px}
+.stories-index .article-list .card{padding:0;background:#e2e6d9;overflow:hidden;border:0}
+.stories-index .article-list .card:hover{background:#d6e0d1}
+.stories-index .journal-photo{position:relative}
+.stories-index .journal-photo img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.stories-index .journal-photo span{position:absolute;bottom:0;left:0;background:#15372ce8;color:white;padding:7px 12px;font-size:12px}
+.stories-index .journal-race .race-ticket{background:#1b4133;color:#f6da8d;min-height:clamp(170px,21vw,340px);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px}
+.race-ticket strong{font:900 clamp(66px,10vw,142px)/.95 Arial,sans-serif;letter-spacing:-.065em}
+.race-ticket span{font-size:16px;color:#f1f2e0;margin-top:15px}
+.stories-index .pa-card-title,.stories-index .pa-card-summary,.stories-index .pa-card-date,.stories-index .card-label{margin-left:20px;margin-right:20px}
+.stories-index .card-label{padding-top:18px;font-size:14px}
+.stories-index .pa-card-title{font-size:clamp(29px,3.2vw,43px);line-height:1.25}
+.stories-index .pa-card-summary{font-size:17px}
+.stories-index .pa-card-date{margin-bottom:25px;font-size:14px}
+.story-reader .articleview{max-width:1230px;display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:28px 52px;align-items:start}
+.story-reader .articleview>a,.story-reader .pa-lede,.story-reader .editorial-image{grid-column:1/-1}
+.story-reader .articleview>a{width:max-content;margin-bottom:0}
+.story-reader .pa-lede{padding:32px 0 28px;margin-bottom:0;border-top:2px solid #658575;border-bottom:1px solid #b0bfb0}
+.reader-outline{position:sticky;top:18px;border-top:3px solid #2f6048;padding-top:14px}
+.reader-outline b{font-size:18px}
+.reader-outline button{display:block;border:0;background:none;text-align:left;width:100%;padding:9px 0;font-size:15px;color:#225844;border-bottom:1px solid #cbd1c7}
+.reader-outline button:hover{text-decoration:underline}
+.story-reader .pa-body{grid-column:2;max-width:850px;font-size:18px;line-height:1.88}
+.story-reader .pa-body h2{letter-spacing:0;font-size:30px;margin-top:26px;padding-top:14px;scroll-margin-top:20px}
+.story-reader .pa-body h2:first-child{margin-top:0}
+.story-reader .pa-title{font-size:clamp(39px,5.1vw,72px);line-height:1.14;letter-spacing:-.025em}
+.story-reader .pa-spec-v{font-size:13px}
+.editorial-image img{width:100%;max-height:430px;object-fit:cover}
+.editorial-image figcaption{padding:8px 14px;color:#506258;font-size:13px;background:#dde5da}
+#timing .timing-inner{padding-block:35px 48px}
+#timing .timing-head{margin-bottom:38px}
+#timing .timing-head h2{font-size:clamp(44px,5.5vw,84px)}
+#timing .timing-head span{font-size:27px}
+#timing .timing-grid{grid-template-columns:1.15fr .85fr;gap:36px}
+#timing .route-console{padding:clamp(22px,3.2vw,45px);background:#e0e9dd;color:#1a3e2b}
+#timing .route-console p{color:#486250;font-size:16px}
+#timing .route-console h3{font-size:32px}
+#timing .quick button{background:transparent;color:#204837;border-color:#657f6c;font-size:15px;min-height:44px}
+#timing .quick button[aria-pressed=true]{background:#234f39;color:#fff}
+#timing .quick-answer{background:#cbd9c9;border-color:#4d725a;min-height:145px;padding:18px 20px}
+#timing .quick-answer b{font-size:26px}#timing .quick-answer a{color:#214f37;font-size:15px}
+#timing .data-console{padding:18px 0}#timing .data-console h3{font-size:28px}#timing .data-console p{font-size:16px}#timing .timing-links a{font-size:16px}
+#timing .stats{margin-top:40px;gap:5vw;justify-content:start}
+#timing .stats strong{font-size:44px;color:#f2d28d}
+#timing .stats small,#timing .snapshot{font-size:14px}
+#timing .snapshot{margin:0}
+.club-page .club-hero{background:#204737;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:45px}
+.club-page .club-hero h1{font-size:clamp(60px,7vw,108px);letter-spacing:-.045em}
+.club-page .club-hero h2{font-size:clamp(25px,3vw,42px);margin:18px 0}
+.club-page .club-hero p{font-size:17px}
+.club-join{border-left:1px solid #86a291;padding:8px 0 8px 35px;align-self:center;min-width:0}
+.club-join p{font-size:14px!important;margin:0;color:#bed1c2}
+.club-join b{font-size:clamp(24px,3vw,44px);display:block;letter-spacing:-.035em;overflow-wrap:anywhere}
+.club-join a{display:inline-flex;background:#f0cc7b;color:#203f31;padding:13px 18px;margin-top:20px;font-weight:750}
+.club-page .club-destinations{margin-bottom:45px}
+.club-page .club-destinations p{font-size:16px}.club-page .club-destinations b{font-size:15px}
+.club-page .club-main{grid-template-columns:1fr 1fr;gap:55px}
+.club-page .club-main .event{background:#dfe5d7;border-top:4px solid #29583b;padding:22px 26px}
+.club-page .club-main .event h3{font-size:32px;line-height:1.2}
+.club-page .club-main .event td{font-size:17px}.club-page .club-main .event-meta{font-size:14px}
+.club-page .club-main .club-info p{font-size:17px}.club-page .club-main .club-info a{font-size:15px}
+@media(max-width:800px){
+.pt-header{min-height:0}.pt-brand b{font-size:24px}.pt-brand small{font-size:10px}.pt-nav a{font-size:14px}
+.pt-home .product-hero{grid-template-columns:1fr;overflow:hidden}
+.pt-home .product-hero .hero-content{padding:32px 24px 28px}
+.pt-home .product-hero h1{font-size:52px;margin:14px 0;max-width:none}
+.pt-home .product-hero p{font-size:16px;line-height:1.6;margin-bottom:20px}
+.pt-home .product-hero img{height:auto;aspect-ratio:16/10;object-position:70% center}
+.product-hero .hero-label{bottom:8px;right:10px;padding:5px 7px}
+.product-hero .hero-label strong{font-size:27px}
+.pt-home .waybar{padding-inline:8px;min-height:0}.pt-home .waybar a{padding:13px 8px;justify-content:start}.pt-home .waybar b{font-size:17px}
+.pt-home .waybar small{font-size:11px}
+.pt-home #worlds.section{padding-block:38px}
+.catalog .intro{padding:30px 0 22px!important}
+.catalog .intro p{font-size:16px}
+.catalog .filter{min-width:0;padding:9px 11px;font-size:14px;min-height:42px}
+.catalog .result-count{margin-left:0}
+.catalogue-public .worldgrid,.catalogue-dev .worldgrid{grid-template-columns:1fr}
+.catalogue-public .card:nth-child(3),.catalogue-dev .card:first-child{grid-column:auto;display:flex;min-height:0}
+.catalogue-public .card:nth-child(3) .media,.catalogue-dev .card:first-child .media{aspect-ratio:16/9}
+.catalog .cardcopy{padding:17px 16px}.catalogue-dev .card:first-child .cardcopy{padding:17px 16px}
+.catalogue-dev .card:first-child h3{font-size:32px}
+.catalog .head h2{font-size:27px}
+.pt-worlds .world-detail .detail-layout{grid-template-columns:1fr}
+.world-detail .detail-art img,.world-detail .detail-art svg{height:auto;min-height:0;aspect-ratio:16/10}
+.world-detail .detail-copy{padding:22px}.world-detail .detail-copy h1{font-size:39px}
+.world-detail .detail-copy h2{font-size:24px}
+.world-detail .routes td{font-size:14px}
+.pt-release .release-stage{grid-template-columns:1fr}
+.pt-release .release-stage .hero-copy{padding:30px 22px}
+.pt-release .release-stage .hero-copy .wrap{width:100%}
+.pt-release .release-stage h1{font-size:45px;margin:14px 0}
+.pt-release .release-stage h1 .latin{display:inline-block;font-size:80px;margin:0 0 0 10px}
+.pt-release .release-stage .sub{font-size:19px}
+.pt-release .release-visual img{height:auto;aspect-ratio:16/10;object-position:64% center}
+.pt-release .release-visual .hero-source{font-size:12px;bottom:7px;right:8px;padding:5px 8px}
+.pt-release .state{font-size:13px}.pt-release .statusline p{font-size:15px}
+.pt-release .area span{grid-column:auto}
+.pt-release .area{grid-template-columns:18px 1fr auto}
+.pt-release .area b span{font-size:18px}
+.stories-index .article-list .card-grid{grid-template-columns:1fr}
+.story-reader .articleview{display:block;padding-top:25px}
+.story-reader .pa-lede{margin-bottom:25px}
+.story-reader .reader-outline{position:static;padding:13px 0;margin:16px 0 24px}
+.story-reader .pa-body{font-size:16px}.story-reader .pa-body h2{font-size:26px}
+.story-reader .pa-spec-v{font-size:13px}
+#timing .timing-head span{font-size:22px}
+#timing .timing-grid{grid-template-columns:1fr;gap:22px}
+#timing .timing-head{margin-bottom:24px}#timing .timing-head h2{font-size:51px}
+#timing .stats{gap:16px;justify-content:space-between}
+#timing .stats strong{font-size:32px}
+#timing .stats small{font-size:12px}
+#timing .snapshot{font-size:13px}
+.club-page .club-hero{grid-template-columns:1fr;gap:22px;padding:24px}
+.club-join{border-left:0;border-top:1px solid #86a291;padding:16px 0 0}
+.club-page .club-hero h1{font-size:64px}
+.club-page .club-main{grid-template-columns:1fr;gap:28px}
+.club-page .club-main .event{padding:20px}
+}
+/* Final pass: nested translation spans remain inline, calls-to-action stay visible. */
+.stories-index .journal-photo>span{position:absolute;bottom:0;left:0;padding:7px 12px;white-space:nowrap}
+.stories-index .journal-photo>span>span{position:static;background:none;padding:0;white-space:nowrap}
+.pt-home .product-hero img{object-position:83% center}
+.pt-release .release-visual img{object-position:78% center}
+.pt-worlds .world-detail .actions{align-items:center}
+.world-detail .actions .note{margin:0;flex:1;min-width:0}
+.catalogue-public .worldgrid>.card:not(:nth-child(3)) .media{aspect-ratio:16/7}
+.catalog .intro h1{font-size:clamp(44px,4.4vw,66px)}
+.catalog .section{margin-top:22px}
+.catalog .head{padding-top:14px}
+.catalog .cardcopy{gap:6px}
+.pt-worlds .catalog .intro{padding-bottom:20px}
+@media(max-width:800px){
+.pt-home .product-hero img{object-position:70% center}
+.pt-release .release-visual img{object-position:64% center}
+.pt-worlds .catalog .intro{padding:24px 0 18px!important}
+.catalog .intro h1{font-size:42px}
+.catalog .intro p{margin-top:9px}
+.catalog .section{margin-top:15px}
+.catalog .cardcopy{padding:14px 14px}
+.catalog .actions{margin-top:5px}
+.catalogue-public .worldgrid>.card:not(:nth-child(3)) .media{aspect-ratio:16/7.5}
+}
+/* New art direction, scoped to the photographic experience pages only. */
+.pt-shell:has(.experience){max-width:1700px;background:#f8f5ee;color:#1a2929}
+.pt-shell:has(.experience) .pt-header{background:#f8f5ee;border:0;padding:23px clamp(22px,5vw,74px) 12px;min-height:0;color:#22342e}
+.pt-shell:has(.experience) .pt-brand b{font-size:25px;letter-spacing:-.02em}
+.pt-shell:has(.experience) .pt-brand small{font-size:10px;letter-spacing:.08em}
+.pt-shell:has(.experience) .pt-nav{gap:32px!important}
+.pt-shell:has(.experience) .pt-nav a{font-size:15px}
+.pt-shell:has(.experience) .pt-footer{background:#f8f5ee;color:#59685d;border-color:#d0d2c6}
+.pt-shell:has(.experience) .pt-footer b,.pt-shell:has(.experience) .pt-footer a{color:#293b2e}
+.experience{padding-inline:clamp(22px,5vw,74px);font:16px/1.6 "Noto Sans CJK TC","Microsoft JhengHei",system-ui,sans-serif}
+.experience h1,.experience h2,.experience h3,.experience p,.experience figure{margin:0;letter-spacing:0}
+.experience a:focus-visible,.experience button:focus-visible{outline:3px solid #dba72d;outline-offset:4px}
+.experience img,.experience svg{display:block;max-width:100%}
+.trip-intro{display:flex;justify-content:space-between;align-items:end;gap:32px;padding:22px 0 24px;border-top:1px solid #c9cec1}
+.trip-intro h1{font-size:clamp(25px,3.1vw,46px);line-height:1.2;letter-spacing:-.035em;font-weight:800}
+.trip-intro p{font-size:15px;max-width:450px;line-height:1.7;color:#46554a;text-align:right}
+.scenic-spread{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,.31fr);grid-template-rows: auto auto;gap:0 23px;padding-bottom:12px}
+.scenic-main{position:relative;overflow:hidden}
+.scenic-main img{width:100%;height:clamp(370px,34vw,550px);object-fit:cover;object-position:58% 50%}
+.scenic-label{position:absolute;left:0;top:0;color:#f9f8eb;background:#203f32;padding:9px 16px;font-size:14px;font-weight:700}
+.scenic-note{padding:6px 0 0 4px;align-self:start}
+.open-caption{font-size:15px;color:#68765d;font-weight:700;display:block;margin-top:7px}
+.scenic-note h2{font:900 clamp(76px,8.6vw,142px)/.95 Arial,sans-serif;letter-spacing:-.08em;color:#224d35;margin:12px 0 6px}
+.scenic-note p{font-size:22px;font-weight:700}
+.see-preview{display:inline-flex;align-items:center;gap:24px;color:#f8f7ef;background:#265d40;font-weight:700;font-size:15px;padding:10px 18px;margin-top:16px}
+.see-preview b{font-size:18px}
+.scenic-inset{position:absolute;right:0;bottom:34px;width:33%;background:#f8f5ee;padding:7px 7px 0;box-shadow:0 6px 16px #21372b30}
+.scenic-inset img{width:100%;height:clamp(145px,13.8vw,240px);object-fit:cover;object-position:center}
+.scenic-inset figcaption{font-size:13px;color:#4d5c51;padding:5px 3px}
+.scenic-bottom{grid-column:1/-1;color:#586858;font-size:13px;padding-top:8px}
+.trip-dest{padding:24px 0 45px}
+.dest-head{display:flex;align-items:end;justify-content:space-between;gap:20px;border-top:1px solid #aebbad;padding:17px 0 18px}
+.dest-head small{font-size:13px;color:#3f6c4e;font-weight:700}
+.dest-head h2{font-size:clamp(29px,3.6vw,47px);line-height:1.2;font-weight:850;letter-spacing:-.04em}
+.dest-head>a{font-size:15px;color:#255a3d;font-weight:700;border-bottom:1px solid;padding:4px 0;white-space:nowrap}
+.dest-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.dest{min-width:0}
+.dest-photo{display:block;position:relative;overflow:hidden}
+.dest-photo img,.dest-photo svg{width:100%;height:clamp(130px,15vw,230px);object-fit:cover}
+.dest-photo svg{background:#233e32}
+.photo-caption{position:absolute;left:0;bottom:0;background:#183b32d9;color:white;padding:4px 9px;font-size:12px}
+.dest-info{border-bottom:1px solid #b9c6b7;padding:16px 2px 19px}
+.dest-info h3{font-size:clamp(24px,2.4vw,34px);font-weight:800;line-height:1.2;letter-spacing:-.025em}
+.dest-info p{font-size:15px;color:#435347;margin:6px 0 7px}
+.dest-info small{display:block;font-size:13px;color:#526656}
+.dest-actions{display:flex;flex-wrap:wrap;gap:13px;align-items:center;margin-top:14px}
+.dest-actions a{font-size:14px;font-weight:800;padding:9px 12px}
+a.go{background:#f0c755;color:#21392a}
+a.subtle{padding-inline:0;border-bottom:1px solid #6e8977;color:#215339}
+.trip-next{border-top:1px solid #abbcaf;display:grid;grid-template-columns:1.35fr repeat(3,1fr);gap:22px;padding:30px 0 52px;align-items:start}
+.trip-next h2{font-size:23px;line-height:1.3}
+.trip-next p{font-size:15px;color:#526558;margin-top:10px}
+.trip-next a{display:flex;flex-direction:column;border-left:1px solid #b9c6bb;padding-left:18px;min-height:95px;justify-content:center}
+.trip-next a:hover{color:#20593d}
+.trip-next a strong{font-size:23px}
+.trip-next a span{font-size:14px;color:#526558}
+#experience-b{--launch:#17352d;--accent:#f0c755}
+.pt-shell:has(#experience-b){background:#e8efe6}
+.pt-shell:has(#experience-b) .pt-header,.pt-shell:has(#experience-b) .pt-footer{background:#e8efe6}
+.game-intro{display:flex;align-items:baseline;gap:19px;padding:22px 0 18px;border-top:1px solid #b9c8b9}
+.game-intro h2{font-size:40px;letter-spacing:-.045em;line-height:1.05}
+.game-intro p{font-size:16px;color:#526558}
+.game-intro a{margin-left:auto;font-size:15px;border-bottom:1px solid #658675;font-weight:700}
+.road-stage{background:#203e33;position:relative}
+.road-panel{position:relative}
+.road-visual{position:relative;width:100%;overflow:hidden}
+.road-visual img,.road-visual svg{width:100%;height:clamp(340px,38vw,580px);object-fit:cover;object-position:center 52%}
+.road-map .road-visual svg{background:#203e33}
+.road-label{position:absolute;bottom:0;right:0;padding:8px 13px;font-size:13px;background:#13332bd9;color:white}
+.road-bottom{display:flex;justify-content:space-between;align-items:center;gap:22px;padding:17px 26px 21px;color:#f7f9ed}
+.road-name small{font-size:13px;color:#cee3c8;font-weight:700}
+.road-name h1{font-size:clamp(32px,3.1vw,48px);line-height:1.2;margin:6px 0 3px}
+.road-name p{font-size:16px;color:#d8e4d4}
+.road-control{display:flex;gap:18px;align-items:center}
+.road-control a{font-size:15px;font-weight:750;white-space:nowrap}
+.road-control a:not(.road-cta){border-bottom:1px solid #bdd0bf}
+.road-control .road-cta{background:#f0c755;color:#18362a;padding:14px 22px}
+.road-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:#afbdad}
+.road-tab{display:flex;align-items:center;gap:12px;padding:11px 12px;background:#edf0e7;border:0;border-bottom:4px solid transparent;color:#243d32;text-align:left;min-width:0}
+.road-tab[aria-pressed=true]{background:#f3d477;border-color:#40644b}
+.road-tab:hover{background:#f4e3b1;cursor:pointer}
+.road-thumb{width:40%;flex:none;overflow:hidden}
+.road-thumb img,.road-thumb svg{width:100%;aspect-ratio:16/10;object-fit:cover;background:#284536}
+.road-tab b{display:block;font-size:18px;line-height:1.25}
+.road-tab small{font-size:12px;display:block;color:#536453;margin-top:5px}
+.game-explainer{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:29px 0 36px}
+.game-explainer div{font-weight:800;font-size:23px;line-height:1.3;letter-spacing:-.025em}
+.game-explainer p{max-width:470px;font-size:16px;color:#526457}
+.road-feature{padding-bottom:35px}
+.road-feature>a{display:grid;grid-template-columns:1.5fr .65fr;align-items:stretch;background:#d5e0d2}
+.road-feature img{width:100%;aspect-ratio:2.4/1;object-fit:cover}
+.road-feature>a>span{display:flex;flex-direction:column;justify-content:center;padding:24px 30px;font-size:18px;font-weight:700}
+.road-feature b{display:block;font-size:39px;margin:12px 0;line-height:1.1;letter-spacing:-.02em}
+.road-feature small{font-size:13px;color:#486f55}
+.pt-shell:has(#qilan-film){background:#f8f5ee}
+.film-intro{display:flex;align-items:end;justify-content:space-between;gap:20px;padding:24px 0 25px;border-top:1px solid #b8c4b6}
+.film-intro>a{font-size:14px;font-weight:750;color:#29563c;border-bottom:1px solid #829781;padding-bottom:4px}
+.film-intro>div{text-align:center}
+.film-intro small{font-size:14px;font-weight:700;color:#46694f}
+.film-intro h1{font-size:clamp(36px,5.1vw,76px);line-height:1.08;letter-spacing:0}
+.film-hero img{width:100%;height:auto;max-height:700px;object-fit:contain;background:#e2e9df}
+.film-hero figcaption,.film-pair figcaption,.film-map figcaption{font-size:13px;color:#536557;margin-top:7px}
+.film-quote{padding:50px 7% 45px;text-align:center}
+.film-quote p{font-size:clamp(24px,3.3vw,42px);font-weight:800;color:#264c35;line-height:1.6;letter-spacing:-.015em}
+.film-quote small{font-size:14px;color:#526557;display:block;margin-top:15px}
+.film-pair{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:center;padding-bottom:42px}
+.film-pair img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.film-pair>figure:last-child{margin-top:50px}
+.film-map{display:grid;grid-template-columns:.85fr 1fr;gap:48px;border-top:1px solid #a8b8aa;padding:38px 0;align-items:center}
+.film-map figure img{width:100%;max-height:530px;object-fit:contain}
+.film-map h2{font-size:clamp(29px,3.8vw,47px);line-height:1.2;font-weight:850}
+.film-map dl{margin:22px 0}
+.film-map dl div{display:flex;justify-content:space-between;border-bottom:1px solid #bdc8bc;padding:15px 0;gap:20px}
+.film-map dt{font-size:20px;font-weight:700}.film-map dd{margin:0;font-size:18px;color:#366142}
+.film-map p{font-size:15px;color:#536557}
+.film-end{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:23px 0 48px;border-top:1px solid #a9b9aa}
+.film-end p{font-size:16px}
+.film-end a{font-weight:750;color:#285a3e;border-bottom:1px solid #749780;white-space:nowrap}
+@media(max-width:800px){
+.pt-shell:has(.experience) .pt-header{padding:13px 17px 8px;border:0;gap:7px}
+.pt-shell:has(.experience) .pt-nav{gap:9px!important}
+.pt-shell:has(.experience) .pt-nav a{font-size:14px}
+.experience{padding-inline:17px}
+.trip-intro{display:block;padding:20px 0 19px}
+.trip-intro h1{font-size:30px;line-height:1.21}
+.trip-intro p{font-size:15px;text-align:left;line-height:1.6;margin-top:9px}
+.scenic-spread{display:grid;grid-template-columns:1fr .86fr;gap:8px;grid-template-rows:auto auto}
+.scenic-main{grid-column:1/-1}
+.scenic-main img{height:auto;aspect-ratio:16/10}
+.scenic-label{font-size:12px;padding:5px 8px}
+.scenic-note{padding:2px 0}
+.open-caption{font-size:12px;margin:0}
+.scenic-note h2{font-size:68px;line-height:.95;margin:7px 0 5px}
+.scenic-note p{font-size:17px}
+.scenic-note .see-preview{font-size:14px;gap:8px;padding:9px 10px;margin-top:9px}
+.scenic-inset{position:relative;bottom:auto;right:auto;width:auto;padding:4px 4px 0;margin:-19px 0 0;align-self:center}
+.scenic-inset img{height:auto;aspect-ratio:1.2;object-fit:cover}
+.scenic-inset figcaption{font-size:11px;line-height:1.3;padding:4px 2px}
+.scenic-bottom{font-size:12px;line-height:1.5}
+.trip-dest{padding:18px 0 29px}
+.dest-head{padding:13px 0 13px}
+.dest-head h2{font-size:31px}.dest-head small{font-size:12px}.dest-head>a{font-size:13px}
+.dest-grid{grid-template-columns:1fr;gap:18px}
+.dest-photo img,.dest-photo svg{height:auto;aspect-ratio:16/9}
+.dest-info{padding-top:11px}.dest-info h3{font-size:27px}
+.dest-info p{font-size:15px}
+.dest-actions a{font-size:15px}
+.trip-next{grid-template-columns:1fr;gap:13px;padding:23px 0 32px}
+.trip-next a{border-left:0;border-bottom:1px solid #bdc9ba;padding:10px 0;min-height:0}
+.trip-next a strong{font-size:21px}
+.game-intro{flex-wrap:wrap;gap:8px;padding:18px 0 16px}
+.game-intro h2{font-size:32px}
+.game-intro p{font-size:14px;flex:1}
+.game-intro a{font-size:13px}
+.road-visual img,.road-visual svg{height:auto;aspect-ratio:16/11}
+.road-bottom{flex-direction:column;align-items:start;gap:14px;padding:16px 16px 18px}
+.road-name h1{font-size:31px}.road-name p{font-size:15px}
+.road-control{gap:14px;flex-wrap:wrap}
+.road-control .road-cta{font-size:14px;padding:10px 14px}
+.road-tabs{grid-template-columns:repeat(2,1fr)}
+.road-tab{gap:7px;padding:8px}
+.road-thumb{width:40%}
+.road-tab b{font-size:15px;line-height:1.3}
+.road-tab small{font-size:12px;margin-top:2px}
+.game-explainer{display:block;padding:25px 0}
+.game-explainer div{font-size:22px}
+.game-explainer p{margin-top:9px;font-size:15px}
+.road-feature>a{grid-template-columns:1fr}
+.road-feature>a>span{padding:17px}
+.road-feature b{font-size:32px;margin:8px 0}
+.film-intro{flex-wrap:wrap;padding:14px 0 18px}
+.film-intro>div{order:2;width:100%;text-align:left}
+.film-intro h1{font-size:44px}
+.film-hero img{aspect-ratio:16/9}
+.film-quote{padding:28px 0 22px}
+.film-quote p{font-size:24px;line-height:1.48}
+.film-quote small{font-size:13px}
+.film-pair{grid-template-columns:1fr;gap:17px;padding-bottom:25px}
+.film-pair>figure:last-child{margin:0}
+.film-map{grid-template-columns:1fr;gap:23px;padding:24px 0}
+.film-map h2{font-size:29px}
+.film-map dt{font-size:17px}.film-map dd{font-size:15px}
+.film-end{display:block;padding:20px 0 30px}
+.film-end a{display:inline-block;margin-top:14px;white-space:normal}
+}
+/* final collision/contrast correction */
+.pt-shell:has(.experience) .pt-brand{color:#22342e}
+.pt-shell:has(.experience) .pt-nav a[aria-current=page]{color:#285a3e!important;border-color:#285a3e}
+@media(min-width:801px){
+.scenic-inset{width:27%;bottom:33px}
+.scenic-inset img{height:clamp(130px,11.4vw,205px)}
+.scenic-main img{object-position:66% 50%}
+.scenic-note .see-preview{position:relative;z-index:2}
+.road-visual img,.road-visual svg{height:clamp(340px,33vw,530px)}
+}
 
-  <nav class="nav">
-    <a class="nav-home" href="./index.html">
-      <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 5H1M4 2L1 5l3 3"/></svg>
-      <span class="nav-brand">星河 STARRIVER ARTS</span>
-    </a>
-    <div class="nav-links">
-      <a href="play/index.html"><span class="zh">Project T</span><span class="en">Project T</span><span class="jp">Project T</span></a>
-      <a href="Project T Worlds.dc.html" class="active"><span class="zh">世界</span><span class="en">Worlds</span><span class="jp">ワールド</span></a>
-      <a href="Racing Club.dc.html"><span class="zh">賽車社群</span><span class="en">Racing Club</span><span class="jp">レーシングクラブ</span></a>
-      <a href="Project T Articles.dc.html"><span class="zh">專欄</span><span class="en">Articles</span><span class="jp">記事</span></a>
-      <a href="play/RacingClub/TimeAttack/"><span class="zh">Time Attack</span><span class="en">Time Attack</span><span class="jp">Time Attack</span></a>
-    </div>
-    <select class="lang-btn" data-lang-select aria-label="Language">
-      <option value="zh">中文</option>
-      <option value="en">EN</option>
-      <option value="jp">日本語</option>
-    </select>
-  </nav>
+/* Homepage only: restore the original Project T landscape as its own full-width masthead.
+   B's selector, route panels, control positions within them and all links remain unchanged. */
+.pt-shell:has(#experience-b) .pt-header {background:#e3ecea}
+#experience-b .brand-landscape{
+  position:relative;isolation:isolate;overflow:hidden;
+  margin-inline:calc(-1 * clamp(22px,5vw,74px));
+  height:clamp(184px,14vw,218px);
+  padding:23px clamp(22px,5vw,74px) 0;
+  background:linear-gradient(#e3ecea,#d4e1df);
+  color:#24332d;
+}
+#experience-b .brand-landscape:after{
+  content:"";position:absolute;bottom:0;left:0;right:0;height:12px;z-index:2;background:#24332d;
+  border-top:2px dashed #f0a94c;pointer-events:none;
+}
+#experience-b .brand-ranges{position:absolute;inset:0;z-index:-1;pointer-events:none}
+#experience-b .brand-range{position:absolute;left:0;right:0;bottom:0}
+#experience-b .brand-range svg{display:block;width:100%;height:100%}
+#experience-b .brand-range.far{height:75%;bottom:27%;fill:#afc1c2}
+#experience-b .brand-range.blue{height:58%;bottom:15%;fill:#7e99a1}
+#experience-b .brand-range.green{height:47%;bottom:6%;fill:#6e8b77}
+#experience-b .brand-range.near{height:36%;fill:#46624f}
+#experience-b .brand-landscape-name{font-size:clamp(48px,5.1vw,78px);font-weight:900;line-height:1;letter-spacing:-.055em;display:block}
+#experience-b .brand-landscape-sub{font-size:clamp(17px,1.5vw,23px);font-weight:750;line-height:1.3;margin-top:8px;letter-spacing:.035em}
+#experience-b .game-intro{border-top:0}
+@media(max-width:800px){
+  #experience-b .brand-landscape{margin-inline:-17px;padding:18px 17px 0;height:169px}
+  #experience-b .brand-landscape-name{font-size:49px}
+  #experience-b .brand-landscape-sub{font-size:18px;margin-top:6px}
+  #experience-b .brand-range.far{height:64%;bottom:27%}
+  #experience-b .brand-range.blue{height:55%;bottom:15%}
+  #experience-b .brand-range.green{height:45%;bottom:6%}
+  #experience-b .brand-range.near{height:35%}
+}
 
-  <div class="hero">
-    <div class="hero-ranges" aria-hidden="true">
-      <div class="range r-far"><svg viewBox="0 0 1200 200" preserveAspectRatio="none"><path d="M0,200 L0,120 C150,80 280,140 420,90 C560,40 700,110 840,70 C980,40 1080,100 1200,80 L1200,200 Z"/></svg></div>
-      <div class="range r-blue"><svg viewBox="0 0 1200 160" preserveAspectRatio="none"><path d="M0,160 L0,110 C180,70 320,120 480,80 C640,40 760,100 920,75 C1040,55 1120,95 1200,85 L1200,160 Z"/></svg></div>
-      <div class="range r-green"><svg viewBox="0 0 1200 150" preserveAspectRatio="none"><path d="M0,150 L0,96 C120,118 260,62 410,88 C560,114 680,58 830,82 C980,106 1100,72 1200,92 L1200,150 Z"/></svg></div>
-      <div class="range r-near"><svg viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0,120 L0,70 C160,40 330,86 520,60 C710,34 860,80 1030,58 C1110,48 1170,62 1200,56 L1200,120 Z"/></svg></div>
-    </div>
-    <div class="hero-content">
-      <div class="hero-kicker"><span class="zh">Project T / 山道世界一覽</span><span class="en">Project T / Mountain-road worlds</span><span class="jp">Project T / 山道ワールド一覧</span></div>
-      <h1 class="hero-title">Worlds</h1>
-      <p class="hero-sub zh">Project T 的 VRChat 世界，把臺灣山道重建成可步行、可駕駛的數位地景。本頁將整理各世界的狀態、規模與遊玩入口——目前內容建置中。</p>
-      <p class="hero-sub en">The VRChat worlds of Project T — Taiwan mountain roads rebuilt as walkable, drivable digital landscapes. This page will collect each world's status, scale, and entry. Content is in preparation.</p>
-      <p class="hero-sub jp">Project T の VRChat ワールド。各ワールドの状態・規模・入口をまとめる予定です。現在準備中。</p>
-      <div class="hero-actions">
-        <a class="cta" href="play/RacingClub/TimeAttack/"><span class="zh">查看 Time Attack 紀錄</span><span class="en">View Time Attack records</span><span class="jp">Time Attack 記録へ</span></a>
-        <a class="ghost-link" href="play/index.html"><span class="zh">回到 Project T</span><span class="en">Back to Project T</span><span class="jp">Project T へ戻る</span></a>
-      </div>
-    </div>
-  </div>
-  <div class="hero-road"></div>
+/* One masthead, one visible Project T title. Home-only; subordinate headers remain as before. */
+.pt-shell:has(#experience-b){position:relative}
+.pt-shell:has(#experience-b) .pt-header{
+  position:absolute;top:0;right:0;z-index:4;width:auto;
+  background:transparent!important;justify-content:flex-end;
+  padding:23px clamp(22px,5vw,74px) 10px;
+}
+.pt-shell:has(#experience-b) .pt-header .pt-brand{display:none}
+#experience-b .brand-landscape{
+  height:clamp(218px,17.5vw,250px);
+  padding-top:44px;
+}
+#experience-b .brand-landscape-name{width:max-content;max-width:100%;color:inherit;text-decoration:none}
+#experience-b .brand-landscape-name:focus-visible{outline:3px solid #25483b;outline-offset:6px}
+@media(max-width:800px){
+  .pt-shell:has(#experience-b) .pt-header{
+    position:relative;width:100%;padding:12px 17px 8px;
+    background:#e3ecea!important;
+  }
+  #experience-b .brand-landscape{height:172px;padding-top:15px}
+}
 
-  <div class="body-section">
-    <div class="wrap">
-      <p class="lead zh">世界名單 · 詳情建置中</p>
-      <p class="lead en">World roster · Details in preparation</p>
-      <p class="lead jp">ワールド一覧 · 詳細準備中</p>
-      <p class="lead-sub zh">以下為 Project T 場景系列中的世界，各世界的詳細內容將陸續開放。</p>
-      <p class="lead-sub en">The worlds of the Project T scene series. Detailed content for each will open progressively.</p>
-      <p class="lead-sub jp">Project T シリーズのワールド。各詳細は順次公開予定。</p>
+@media(max-width:800px){
+  .pt-shell:has(#experience-b) .pt-header{flex-wrap:nowrap;gap:12px}
+  .pt-shell:has(#experience-b) .pt-nav{order:1;flex:1;width:auto!important;margin:0;justify-content:space-between!important;border:0;padding:0!important}
+  .pt-shell:has(#experience-b) .pt-lang{order:2;margin-left:0}
+  .pt-shell:has(#experience-b) .pt-nav a{font-size:13px}
+}
 
-      <section class="section">
-        <div class="section-head">
-          <h2 class="section-title"><span class="zh">世界名單</span><span class="en">World roster</span><span class="jp">ワールド一覧</span></h2>
-        </div>
-
-        <div class="worlds-grid">
-
-          <!-- 9 Turns -->
-          <article class="wcard">
-            <div class="wcard-fig"><img src="../../projects/9turns/thumb.png" alt="9 Turns"></div>
-            <div class="wcard-body">
-              <h3 class="card-title"><span class="zh">九彎十八拐</span><span class="en">9 Turns</span><span class="jp">九彎十八拐</span></h3>
-              <p class="card-text zh">詳情建置中</p>
-              <p class="card-text en">Details coming soon</p>
-              <p class="card-text jp">詳細準備中</p>
-            </div>
-          </article>
-
-          <!-- Wuling -->
-          <article class="wcard">
-            <div class="wcard-fig"><img src="../../projects/wuling/thumb.png" alt="Wuling"></div>
-            <div class="wcard-body">
-              <h3 class="card-title"><span class="zh">武嶺</span><span class="en">Wuling</span><span class="jp">武嶺</span></h3>
-              <p class="card-text zh">詳情建置中</p>
-              <p class="card-text en">Details coming soon</p>
-              <p class="card-text jp">詳細準備中</p>
-            </div>
-          </article>
-
-          <!-- WorldsEnd -->
-        </div>
-      </section>
-    </div>
-  </div>
-
-  <div class="road-line"></div>
-  <footer class="site-footer">
-    <div class="footer-row">
-      <span class="footer-name">星河 STARRIVER ARTS</span>
-      <span class="footer-copy">© 2026 · Project T · Worlds · <span class="zh">臺灣場景系列</span><span class="en">Taiwan Scene Series</span><span class="jp">台湾景観シリーズ</span></span>
-    </div>
-  </footer>
-
-</div>
-<script>
-(function(){
-  var h=document.documentElement, avail=[];
-  ['zh','en','jp'].forEach(function(l){ if(document.querySelector('.'+l)) avail.push(l); });
-  if(avail.length===0) avail=['zh'];
-  function norm(l){ return avail.indexOf(l)>=0 ? l : avail[0]; }
-  function apply(l){ l=norm(l);
-    h.className=h.className.replace(/\blang-\w+\b/g,'').trim()+' lang-'+l;
-    h.lang = l==='zh'?'zh-TW':(l==='jp'?'ja':'en');
-    try{localStorage.setItem('sr-lang',l);}catch(e){} }
-  var saved='zh'; try{saved=localStorage.getItem('sr-lang')||'zh';}catch(e){}
-  apply(saved);
-  window.srLangToggle=function(){
-    var m=h.className.match(/lang-(\w+)/), cur=m?m[1]:avail[0];
-    apply(avail[(avail.indexOf(cur)+1)%avail.length]); };
-})();
-</script>
-</body>
-</html>
+/* v06.5: restore the compact original wordmark, home only. */
+.pt-shell:has(#experience-b) .pt-header{left:0;width:100%;box-sizing:border-box;justify-content:space-between}
+.pt-shell:has(#experience-b) .pt-header .pt-brand{display:flex;color:#173728}
+.pt-shell:has(#experience-b) .pt-header .pt-brand b{font-size:29px;letter-spacing:-.035em}
+.pt-shell:has(#experience-b) .pt-header .pt-brand small{font-size:11px;letter-spacing:.09em;font-weight:600}
+@media(max-width:800px){
+ .pt-shell:has(#experience-b) .pt-header{flex-wrap:wrap;gap:8px}
+ .pt-shell:has(#experience-b) .pt-header .pt-brand b{font-size:24px}
+ .pt-shell:has(#experience-b) .pt-header .pt-brand small{font-size:10px}
+ .pt-shell:has(#experience-b) .pt-nav{order:3;flex:0 0 100%;width:100%!important}
+ .pt-shell:has(#experience-b) .pt-lang{order:2;margin-left:auto}
+}
+</style></head><body><div id="shell" class="pt-shell pt-worlds"><header class="pt-header"><a class="pt-brand" href="../index.html"><span><b>Project T</b><small>TAIWAN TOUGE PROJECT</small></span></a><nav class="pt-nav" aria-label="主要導覽"><a href="index.html" aria-current="page"><span class="zh">世界</span><span class="en">Worlds</span></a><a href="../timing/index.html"><span class="zh">計時</span><span class="en">Timing</span></a><a href="../RacingClub/index.html"><span class="zh">俱樂部</span><span class="en">Club</span></a><a href="../articles/index.html"><span class="zh">文章</span><span class="en">Articles</span></a></nav><button type="button" class="pt-lang" data-language aria-label="切換語言 / Switch language">EN</button></header><main id="main" class="wrap catalog"><section class="intro"><h1><span class="zh">世界總覽</span><span class="en">Worlds</span></h1><p><span class="zh">已公開 3 個，開發／測試中 4 個。</span><span class="en">3 available worlds, 4 in development or testing.</span></p></section><section class="filters"><input type="search" class="search" data-search placeholder="搜尋世界 / Search worlds" aria-label="搜尋世界 / Search worlds"><button class="filter" data-filter="all" aria-pressed="true"><span class="zh">全部</span><span class="en">All</span></button><button class="filter" data-filter="public" aria-pressed="false"><span class="zh">可遊玩</span><span class="en">Available</span></button><button class="filter" data-filter="dev" aria-pressed="false"><span class="zh">開發中</span><span class="en">In development</span></button><span class="result-count" data-count></span></section><p class="note" data-empty hidden><span class="zh">找不到符合的世界。</span><span class="en">No matching worlds.</span></p><section class="section catalogue-public" data-world-section><div class="head"><h2><span class="zh">公開世界</span><span class="en">Available worlds</span></h2><small>VRChat</small></div><div class="worldgrid"><article class="card" data-world data-status="public" data-search="觀星山 StarSight Mt. 觀星山是原創虛構臺灣山景，結合短程山道、下行計時與 VRRCTW 聚會空間。 An original fictional Taiwanese landscape combining a short mountain road, downhill timing and VRRCTW gathering space. CVS"><a class="media" href="starsight-mt.html"><img src="../site-assets/862317474a36c672.webp" alt="觀星山"><span class="map-label capture-label"><span class="zh">世界畫面</span><span class="en">World capture</span></span></a><div class="cardcopy"><span class="tag "><span class="zh">公開</span><span class="en">Available</span></span><h3><span class="zh">觀星山</span><span class="en">StarSight Mt.</span></h3><p><span class="zh">原創山道、下坡計時</span><span class="en">Original mountain road with downhill timing</span></p><div class="eyebrow">CVS · PC＋Quest</div><div class="actions"><a class="btn primary" href="https://vrchat.com/home/world/wrld_c0f03f3e-ca4c-48cb-8aea-14ed13c1ee03" title="前往 VRChatOpen VRChat ↗"><span class="zh">前往 VRChat</span><span class="en">Open VRChat</span> <span aria-hidden="true">↗</span></a><a class="btn " href="starsight-mt.html" title="世界詳情World details ↗"><span class="zh">世界詳情</span><span class="en">World details</span> <span aria-hidden="true">↗</span></a></div></div></article><article class="card" data-world data-status="public" data-search="九彎十八拐 9 Turns 以臺 9 線石牌至頭城段為基礎的長程山道。CVS 與 Sacc 版本屬同一世界作品，保留各自遊玩入口與計時資料。 A long mountain road based on Provincial Highway 9 between Shipai and Toucheng. CVS and Sacc belong to the same work, with separate entry points and timing records. CVS / Sacc"><a class="media" href="9turns.html"><img src="../site-assets/a752b930387b9afc.webp" alt="九彎十八拐"><span class="map-label capture-label"><span class="zh">世界畫面</span><span class="en">World capture</span></span></a><div class="cardcopy"><span class="tag "><span class="zh">公開</span><span class="en">Available</span></span><h3><span class="zh">九彎十八拐</span><span class="en">9 Turns</span></h3><p><span class="zh">台 9 線石牌至頭城</span><span class="en">Provincial Highway 9 from Shipai to Toucheng</span></p><div class="eyebrow">CVS / Sacc · PC＋Quest</div><div class="actions"><a class="btn primary" href="https://vrchat.com/home/world/wrld_c4d985d3-11de-4a89-9e8b-60b0342a1676" title="前往 VRChatOpen VRChat ↗"><span class="zh">前往 VRChat</span><span class="en">Open VRChat</span> <span aria-hidden="true">↗</span></a><a class="btn " href="9turns.html" title="世界詳情World details ↗"><span class="zh">世界詳情</span><span class="en">World details</span> <span aria-hidden="true">↗</span></a></div></div></article><article class="card" data-world data-status="public" data-search="玉長公路 Yuli–Changbin 以花蓮玉里至臺東長濱的道路地景為主題，包含全程及半程的雙向計時路線。 Based on the roads linking Yuli in Hualien and Changbin in Taitung, with timed full and half courses in both directions. CVS"><a class="media" href="yuchang.html"><svg role="img" aria-label="既有路線資料圖 / Existing route trace" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 560 300"><defs><pattern id="g-pt_ych_starriver_arts" width="25" height="25" patternunits="userSpaceOnUse"><path d="M25 0H0V25" stroke="#cfdfd1" stroke-opacity=".11" fill="none"></path></pattern></defs><rect width="560" height="300" fill="#243d31"></rect><rect width="560" height="300" fill="url(#g-pt_ych_starriver_arts)"></rect><polyline points="458.46,267.50 451.42,265.60 449.08,263.14 447.07,256.66 440.48,254.43 439.58,249.07 432.77,245.38 428.52,250.63 425.17,256.22 425.84,259.68 426.18,262.14 423.39,262.14 424.17,258.01 423.39,253.20 423.72,249.07 416.80,241.59 407.86,247.95 400.27,245.27 396.69,245.83 393.79,247.95 389.43,248.18 386.08,249.74 380.14,245.30 363.93,241.32 359.58,238.79 352.79,240.23 344.64,236.79 334.96,234.26 330.07,236.07 328.26,236.07 326.08,233.81 317.57,231.36 317.21,229.64 318.66,228.01 321.10,230.00 328.35,232.17 330.25,231.63 332.15,227.56 336.59,226.83 338.04,222.19 336.14,217.76 336.14,212.87 334.78,211.42 330.52,209.43 325.63,209.34 321.74,202.46 323.28,200.64 330.25,198.74 331.79,197.02 331.52,193.85 326.63,188.51 244.95,173.42 217.69,168.89 202.84,177.22 196.86,175.04 190.17,176.67 183.56,180.93 174.23,181.47 168.25,176.40 165.54,171.06 162.19,167.35 163.18,165.36 166.44,165.45 169.88,170.52 175.41,171.42 177.22,169.43 178.84,165.09 180.02,156.03 179.93,145.26 176.94,142.99 177.94,140.37 180.11,140.73 182.56,142.99 184.73,143.72 185.73,142.18 184.10,140.37 181.83,139.01 179.84,135.57 175.13,132.76 170.50,127.58 168.42,122.78 163.25,119.16 158.09,118.16 156.65,115.45 157.23,109.57 156.41,106.77 152.43,107.04 147.18,110.48 140.48,112.56 134.69,109.67 130.07,105.05 131.75,87.26 129.31,78.03 123.15,71.42 121.97,66.35 120.07,64.72 113.73,64.62 109.02,63.63 107.03,55.57 104.35,34.31 101.54,32.50" fill="none" stroke="#d4e5c8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></polyline><text x="20" y="25" fill="#d4e5c8" font-family="monospace" font-size="11" letter-spacing="2">ROUTE TRACE</text><path d="M530 53V28L524 36M530 28l6 8" stroke="#d4e5c8" fill="none"></path><text x="526" y="20" fill="#d4e5c8" font-family="monospace" font-size="10">N</text></svg><span class="map-label"><span class="zh">既有路線圖</span><span class="en">Existing route map</span></span></a><div class="cardcopy"><span class="tag "><span class="zh">公開</span><span class="en">Available</span></span><h3><span class="zh">玉長公路</span><span class="en">Yuli–Changbin</span></h3><p><span class="zh">玉里至長濱，雙向計時</span><span class="en">Yuli to Changbin, timing in both directions</span></p><div class="eyebrow">CVS </div><div class="actions"><a class="btn primary" href="https://vrchat.com/home/world/wrld_3b184bcb-26cb-4d7a-bbfa-091fbfbb093a" title="前往 VRChatOpen VRChat ↗"><span class="zh">前往 VRChat</span><span class="en">Open VRChat</span> <span aria-hidden="true">↗</span></a><a class="btn " href="yuchang.html" title="世界詳情World details ↗"><span class="zh">世界詳情</span><span class="en">World details</span> <span aria-hidden="true">↗</span></a></div></div></article></div></section><section class="section catalogue-dev" data-world-section><div class="head"><h2><span class="zh">開發中的世界</span><span class="en">Worlds in development</span></h2><small></small></div><div class="worldgrid"><article class="card" data-world data-status="dev" data-search="棲蘭 777 Qilan 777 以宜蘭棲蘭地景為主題，已有 PC 版上傳紀錄，仍在開發與整合階段。公開發行尚未確認。 Based on Qilan in Yilan. A PC build has been uploaded; development and integration continue. Public release has not been confirmed. CVS"><a class="media" href="qilan777.html"><img src="../site-assets/60a6947dcb7de1e4.webp" alt="棲蘭 777"><span class="map-label capture-label"><span class="zh">世界畫面</span><span class="en">World capture</span></span></a><div class="cardcopy"><span class="tag dev"><span class="zh">測試中</span><span class="en">In testing</span></span><h3><span class="zh">棲蘭 777</span><span class="en">Qilan 777</span></h3><p><span class="zh">宜蘭棲蘭山區及蘭陽溪河谷</span><span class="en">Qilan mountain roads and the Lanyang River valley</span></p><div class="eyebrow">CVS </div><div class="actions"><a class="btn primary" href="qilan777-release.html" title="獨立展示Feature page ↗"><span class="zh">開發展示</span><span class="en">Development preview</span> <span aria-hidden="true">↗</span></a><a class="btn " href="qilan777.html" title="世界詳情World details ↗"><span class="zh">世界詳情</span><span class="en">World details</span> <span aria-hidden="true">↗</span></a></div></div></article><article class="card" data-world data-status="dev" data-search="武嶺 Wuling 以合歡山與武嶺周邊高山道路為題的測試中世界。 A world in testing based on the high-altitude roads around the Hehuan Mountains and Wuling. CVS"><a class="media" href="wuling.html"><svg role="img" aria-label="既有路線資料圖 / Existing route trace" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 560 300"><defs><pattern id="g-pt_wuling_starriver_arts" width="25" height="25" patternunits="userSpaceOnUse"><path d="M25 0H0V25" stroke="#cfdfd1" stroke-opacity=".11" fill="none"></path></pattern></defs><rect width="560" height="300" fill="#243d31"></rect><rect width="560" height="300" fill="url(#g-pt_wuling_starriver_arts)"></rect><polyline points="482.13,32.50 482.75,35.91 482.36,40.01 481.78,42.30 480.35,42.65 474.58,40.71 473.26,40.90 472.06,42.26 470.24,43.27 468.84,42.73 466.21,41.53 465.28,41.87 464.43,42.03 462.65,41.33 461.13,41.95 459.82,42.65 458.62,43.27 457.92,44.70 457.05,48.76 455.62,50.58 453.92,51.36 451.82,53.18 451.09,55.42 451.20,57.87 451.01,59.26 450.28,59.90 449.01,60.08 448.04,60.79 447.88,62.01 448.13,63.59 447.54,64.66 446.70,65.72 445.32,66.45 444.19,67.06 443.80,68.35 443.33,69.84 443.55,72.01 443.23,74.27 443.79,76.34 442.96,77.51 441.35,78.54 439.44,79.87 438.55,81.12 438.74,82.33 439.76,83.39 439.92,84.04 439.48,84.82 437.91,85.79 437.34,87.50 436.12,89.86 434.30,91.60 432.63,91.36 431.97,91.04 429.83,91.85 428.61,91.63 424.87,89.37 423.38,87.87 420.46,87.09 419.70,86.01 419.18,84.63 417.29,84.12 415.60,84.61 413.74,85.26 406.55,84.61 403.00,82.41 398.93,80.79 397.61,79.42 392.84,78.23 391.31,78.53 390.77,79.79 391.28,81.68 390.88,82.81 389.48,83.86 388.08,84.24 387.27,84.83 386.78,85.64 385.65,86.10 384.85,86.93 384.46,93.62 382.81,98.65 382.31,102.40 381.31,104.34 380.47,108.42 376.42,116.69 375.37,122.68 373.67,127.41 373.30,130.73 371.74,135.83 370.96,137.50 371.34,139.20 370.39,145.64 368.80,151.71 366.78,157.38 368.11,160.26 367.69,162.45 367.69,164.59 367.37,166.81 368.23,170.46 368.24,171.42 366.66,175.18 368.43,180.68 368.13,182.68 369.88,184.63 370.45,186.38 370.43,187.93 369.35,190.13 368.73,192.31 368.78,194.22 368.10,195.90 368.19,200.52 369.84,202.71 372.63,206.28 373.76,207.07 375.00,208.99 377.82,211.06 380.23,214.19 382.34,219.53 385.20,221.60 385.42,222.50 384.90,223.18 383.13,222.96 374.96,221.22 373.83,222.05 373.27,223.41 371.95,223.78 370.33,222.99 368.82,223.04 366.35,224.40 364.65,225.97 363.33,225.97 360.77,224.94 359.20,225.27 357.22,226.22 353.92,226.42 353.17,227.08 353.71,228.65 355.16,228.98 359.78,226.75 361.68,226.83 364.08,228.36 365.97,228.57 368.62,227.91 370.68,226.50 371.67,226.63 372.17,227.58 370.85,228.73 368.29,229.73 360.90,230.39 359.78,231.01 357.18,232.86 354.16,233.57 349.95,233.81 349.13,233.28 347.23,230.47 345.78,229.73 342.48,228.11 338.89,226.88 336.57,226.34 334.80,225.51 331.41,226.09 328.89,224.03 327.66,223.74 326.29,224.36 324.72,224.03 320.88,226.96 318.34,228.56 315.47,233.77 311.33,235.47 306.87,233.66 304.32,235.57 302.20,238.55 301.03,242.37 298.06,240.46 289.77,234.83 286.59,235.89 283.19,238.97 280.85,241.94 274.48,244.60 271.19,244.07 264.50,246.72 259.00,247.92 256.71,249.86 253.69,250.82 249.82,252.27 246.68,251.55 244.50,253.84 240.63,256.14 233.99,258.44 232.05,263.15 230.24,266.05 228.31,267.50 225.89,265.57 224.92,262.79 222.14,260.49 219.85,257.59 215.50,255.41 208.85,254.45 203.90,253.48 201.24,254.81 190.97,252.76 187.46,253.24 185.89,255.17 180.94,254.45 177.07,256.62 173.20,253.96 169.94,255.78 167.76,257.83 164.62,258.56 160.51,255.66 157.61,250.58 157.49,247.08 159.30,244.78 156.40,242.00 152.05,239.34 146.37,234.63 142.26,234.75 140.69,231.73 137.91,230.28 135.13,230.64 131.51,231.73 125.59,232.45 123.29,234.87 119.91,236.80 116.77,238.49 113.38,240.79 110.72,245.26 107.22,250.82 97.31,251.43 90.30,259.52 87.04,259.89 85.22,261.58 81.48,261.09 80.15,262.67 77.25,262.30" fill="none" stroke="#d4e5c8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></polyline><text x="20" y="25" fill="#d4e5c8" font-family="monospace" font-size="11" letter-spacing="2">ROUTE TRACE</text><path d="M530 53V28L524 36M530 28l6 8" stroke="#d4e5c8" fill="none"></path><text x="526" y="20" fill="#d4e5c8" font-family="monospace" font-size="10">N</text></svg><span class="map-label"><span class="zh">既有路線圖</span><span class="en">Existing route map</span></span></a><div class="cardcopy"><span class="tag dev"><span class="zh">測試中</span><span class="en">In testing</span></span><h3><span class="zh">武嶺</span><span class="en">Wuling</span></h3><p><span class="zh">合歡山高山道路</span><span class="en">Hehuan mountain roads</span></p><div class="eyebrow">CVS </div><div class="actions"><a class="btn " href="wuling.html" title="世界詳情World details ↗"><span class="zh">世界詳情</span><span class="en">World details</span> <span aria-hidden="true">↗</span></a></div></div></article><article class="card" data-world data-status="dev" data-search="茂林多納 Maolin Duona 以茂林往多納的山區公路及多納大橋為題的測試中世界。 A world in testing themed around the mountain road to Duona and the Duona Bridge. CVS"><a class="media" href="maolin.html"><svg role="img" aria-label="既有路線資料圖 / Existing route trace" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 560 300"><defs><pattern id="g-maolin_duona" width="25" height="25" patternunits="userSpaceOnUse"><path d="M25 0H0V25" stroke="#cfdfd1" stroke-opacity=".11" fill="none"></path></pattern></defs><rect width="560" height="300" fill="#243d31"></rect><rect width="560" height="300" fill="url(#g-maolin_duona)"></rect><polyline points="30.00,232.08 37.34,225.64 50.00,221.94 54.40,227.68 55.87,235.78 61.71,240.96 69.95,236.13 71.39,228.50 71.83,220.97 75.76,213.37 81.97,209.86 92.17,214.16 99.69,214.60 108.16,216.07 117.93,216.89 125.01,215.60 133.22,216.39 142.06,225.39 149.70,232.42 163.74,246.10 172.30,254.01 178.54,259.41 185.77,258.91 183.43,247.92 181.78,240.33 178.92,231.95 164.70,219.05 149.87,206.28 142.12,197.93 138.28,190.34 134.58,181.15 129.20,172.77 125.82,163.42 122.99,153.88 121.69,145.59 125.16,139.53 128.16,132.57 127.21,123.69 129.32,116.63 143.08,111.13 148.86,106.46 149.96,88.20 156.55,79.79 163.22,78.09 168.25,84.37 176.06,87.38 182.56,81.76 190.39,77.71 198.40,78.62 206.47,78.97 217.13,75.96 220.63,81.51 214.79,85.21 206.03,85.03 194.41,83.68 189.47,88.01 203.31,89.39 213.72,91.77 222.97,94.50 231.82,98.61 246.35,120.77 258.96,142.23 262.86,148.89 266.67,155.48 271.44,161.75 325.27,184.53 344.34,194.36 350.85,197.12 359.20,194.98 364.26,189.52 367.29,178.48 371.66,163.95 370.50,154.00 366.19,146.81 360.33,140.13 341.65,132.00 337.49,126.95 359.66,132.88 369.55,139.82 376.28,146.75 381.51,160.43 382.90,168.75 378.74,191.25 375.79,198.84 372.12,206.91 366.74,214.60 361.43,219.24 353.45,223.45 340.09,222.88 331.60,227.06 326.97,233.87 330.55,241.96 337.58,244.82 353.91,245.82 362.21,245.95 371.20,244.00 382.12,238.92 393.77,231.95 402.21,225.39 403.80,217.20 403.63,208.98 399.18,202.05 394.98,196.27 395.39,182.56 398.92,169.97 403.31,161.22 408.31,154.69 409.00,142.48 414.87,130.40 420.31,121.96 425.54,116.00 431.58,110.85 447.79,93.75 453.66,89.61 461.44,89.11 470.63,85.68 481.35,76.62 488.03,72.94 495.11,72.38 503.93,74.32 510.52,71.31 516.67,65.00 525.69,62.43 530.00,56.50 523.44,54.05 513.47,58.45 505.20,59.67 497.68,59.07 490.52,59.42 475.34,65.63 467.62,66.32 460.74,64.09 457.82,58.01 466.26,57.47 473.84,59.32 491.93,52.36 500.86,49.91 511.62,46.05 527.69,40.59" fill="none" stroke="#d4e5c8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></polyline><text x="20" y="25" fill="#d4e5c8" font-family="monospace" font-size="11" letter-spacing="2">ROUTE TRACE</text><path d="M530 53V28L524 36M530 28l6 8" stroke="#d4e5c8" fill="none"></path><text x="526" y="20" fill="#d4e5c8" font-family="monospace" font-size="10">N</text></svg><span class="map-label"><span class="zh">既有路線圖</span><span class="en">Existing route map</span></span></a><div class="cardcopy"><span class="tag dev"><span class="zh">測試中</span><span class="en">In testing</span></span><h3><span class="zh">茂林多納</span><span class="en">Maolin Duona</span></h3><p><span class="zh">高雄茂林、多納大橋</span><span class="en">Maolin, Kaohsiung and Duona Bridge</span></p><div class="eyebrow">CVS </div><div class="actions"><a class="btn " href="maolin.html" title="世界詳情World details ↗"><span class="zh">世界詳情</span><span class="en">World details</span> <span aria-hidden="true">↗</span></a></div></div></article><article class="card" data-world data-status="dev" data-search="蘭潭 Lantan 以嘉義蘭潭水庫周邊環湖道路為題，尚在開發。 A world in development based on roads around Chiayi’s Lantan Reservoir. CVS"><a class="media" href="lantan.html"><svg role="img" aria-label="既有路線資料圖 / Existing route trace" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 560 300"><defs><pattern id="g-lantan" width="25" height="25" patternunits="userSpaceOnUse"><path d="M25 0H0V25" stroke="#cfdfd1" stroke-opacity=".11" fill="none"></path></pattern></defs><rect width="560" height="300" fill="#243d31"></rect><rect width="560" height="300" fill="url(#g-lantan)"></rect><polyline points="297.90,32.50 293.74,32.74 289.49,33.15 285.24,33.64 281.01,34.13 276.76,34.58 272.52,35.02 268.27,35.47 264.02,35.86 259.77,36.29 255.65,37.35 251.83,39.22 248.32,41.65 245.12,44.49 241.91,47.30 238.58,49.96 235.20,52.59 231.83,55.20 228.44,57.80 224.94,60.26 221.53,62.82 218.21,65.49 214.86,68.15 211.50,70.79 208.16,73.44 204.68,75.93 200.88,77.83 197.01,79.64 193.20,81.54 189.38,83.44 185.55,85.33 181.71,87.22 177.87,89.07 174.00,90.85 170.17,92.75 166.39,94.74 162.65,96.77 158.88,98.81 155.13,100.83 151.38,102.86 147.65,104.97 144.03,107.20 141.86,110.07 145.15,112.75 148.61,115.23 152.50,116.88 156.61,118.00 160.85,118.48 165.13,118.67 169.10,120.06 170.94,123.54 171.28,127.79 171.76,132.04 172.20,136.29 172.75,140.51 174.45,144.43 176.88,147.91 179.64,151.17 182.54,154.31 185.49,157.40 188.47,160.44 191.49,163.47 194.51,166.50 197.49,169.55 200.45,172.62 202.72,176.22 203.95,180.24 204.10,184.50 204.23,188.79 204.00,193.04 203.27,197.26 203.02,201.51 203.94,205.66 205.22,209.74 206.40,213.85 207.88,217.83 211.81,218.63 215.90,217.59 219.78,219.19 223.23,221.73 226.59,224.34 229.86,227.09 233.06,229.93 236.25,232.77 239.33,235.72 241.99,239.05 244.28,242.65 246.39,246.37 248.31,250.18 250.18,254.02 252.21,257.78 254.39,261.46 257.46,264.34 260.99,266.71 264.98,267.50 267.95,264.47 271.16,261.66 274.38,258.86 277.55,256.00 280.71,253.13 283.75,250.13 286.58,246.95 287.89,242.96 286.90,238.86 285.26,234.92 284.23,230.78 283.59,226.56 283.62,222.30 284.26,218.08 285.17,213.91 286.42,209.83 288.47,206.14 291.75,203.41 295.17,200.86 298.15,197.79 300.88,194.53 303.36,191.05 306.16,187.83 307.94,183.98 308.93,179.83 309.47,175.59 310.72,171.51 312.26,167.52 313.95,163.60 315.55,159.65 315.61,155.48 315.61,151.31 318.40,148.14 321.37,145.09 323.10,141.21 325.73,137.89 329.60,136.15 333.43,134.39 334.46,130.29 335.84,126.38 339.89,125.30 343.23,123.09 343.58,118.86 345.40,115.08 348.54,112.20 352.66,111.78 356.59,113.42 360.72,113.47 364.19,110.99 367.70,108.57 371.67,107.15 375.90,107.57 379.93,109.01 384.08,109.90 388.34,109.71 392.02,111.50 395.73,113.21 399.86,113.80 403.41,113.01 403.62,108.76 406.25,105.57 410.35,104.97 412.24,101.27 411.49,97.23 408.97,93.77 407.50,89.82 408.64,85.76 410.32,81.95 414.21,80.57 418.06,79.32 418.14,75.20 417.23,71.06 415.36,67.23 412.51,64.14 408.27,64.22 404.05,63.74 400.21,61.90 396.55,59.76 393.77,56.56 389.94,57.15 387.60,60.70 384.74,63.86 381.21,65.66 378.95,62.21 375.69,59.99 371.50,60.78 367.32,61.68 363.29,63.08 359.06,62.94 354.90,61.94 350.66,61.46 346.72,62.95 343.07,65.16 339.01,66.44 335.04,68.03 330.91,68.85 327.35,66.60 323.36,67.79 321.57,71.55 319.79,75.23 315.77,76.58 311.85,78.27 308.00,80.10 303.76,80.57 299.52,80.29 295.43,79.10 293.64,75.51 293.87,71.26 294.26,67.01 294.44,62.75 292.74,58.89 291.43,54.93 294.15,52.02 297.35,49.38 297.67,45.12 297.94,40.87 298.45,36.62 297.92,32.52 297.90,32.50" fill="none" stroke="#d4e5c8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></polyline><text x="20" y="25" fill="#d4e5c8" font-family="monospace" font-size="11" letter-spacing="2">ROUTE TRACE</text><path d="M530 53V28L524 36M530 28l6 8" stroke="#d4e5c8" fill="none"></path><text x="526" y="20" fill="#d4e5c8" font-family="monospace" font-size="10">N</text></svg><span class="map-label"><span class="zh">既有路線圖</span><span class="en">Existing route map</span></span></a><div class="cardcopy"><span class="tag dev"><span class="zh">開發中</span><span class="en">In development</span></span><h3><span class="zh">蘭潭</span><span class="en">Lantan</span></h3><p><span class="zh">嘉義蘭潭環湖道路</span><span class="en">Roads around Lantan Reservoir, Chiayi</span></p><div class="eyebrow">CVS </div><div class="actions"><a class="btn " href="lantan.html" title="世界詳情World details ↗"><span class="zh">世界詳情</span><span class="en">World details</span> <span aria-hidden="true">↗</span></a></div></div></article></div></section></main><footer class="pt-footer"><b>PROJECT T</b><span><span class="zh">網站由 StarRiver Arts 主導，AI Agent 協助程式及部分文案。</span><span class="en">Website directed by StarRiver Arts; AI assists code and some editorial text.</span></span><a href="../index.html"><span class="zh">回 Project T</span><span class="en">Project T home</span></a><a href="https://starriverarts.github.io/StarRiver-Arts-Site/"><span class="zh">StarRiver Arts 總入口</span><span class="en">StarRiver Arts</span></a></footer></div><script src="../site-interactions.js"></script></body></html>

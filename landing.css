@@ -297,3 +297,58 @@ html { font-size: 16px; }
   line-height: 1.6;
   color: #8e887b;
 }
+
+/* Root landing: conservative visual polish. No new DOM, artwork or navigation. */
+.lp-opening {
+  min-height: clamp(330px, calc(100svh - 440px), 480px);
+}
+.lp-intro {
+  padding-top: clamp(44px, 8vh, 78px);
+}
+.sr-type h1.lp-title {
+  font-size: clamp(3rem, 4.5vw, 4.15rem);
+  font-weight: 900;
+  line-height: 1.02;
+  letter-spacing: -.028em;
+  margin-bottom: 15px;
+}
+.lp-kicker { letter-spacing: .15em; margin-bottom: 17px; }
+.lp-sub { color: #d4cfc5; line-height: 1.6; }
+.lp-scroll-cue { color: #c1bbae; letter-spacing: .10em; margin-bottom: 16px; }
+.lp-cards { gap: 22px; padding-block-start: 22px; padding-block-end: 46px; }
+.lp-card {
+  min-width: 0;
+  padding: 28px 25px 25px;
+  border-color: rgba(255,255,255,.16);
+  border-top-color: var(--card-accent, var(--sr-amber));
+  background: linear-gradient(155deg, rgba(255,255,255,.058), rgba(255,255,255,.028));
+}
+.lp-card:hover {
+  border-color: rgba(255,255,255,.30);
+  border-top-color: var(--card-accent, var(--sr-amber));
+  background: rgba(255,255,255,.075);
+}
+.lp-card-idx { color: #b1aa9c; letter-spacing: .14em; margin-bottom: 18px; }
+.sr-type h2.lp-card-title {
+  font-size: clamp(1.85rem, 2.7vw, 2.15rem);
+  line-height: 1.05;
+  letter-spacing: -.025em;
+  margin-bottom: 10px;
+}
+.lp-card-zh { line-height: 1.5; margin-bottom: 10px; }
+.lp-card-desc { color: #cbc5ba; line-height: 1.65; margin-bottom: 24px; }
+.lp-card .sr-btn { letter-spacing: .075em; }
+.lp-card .sr-btn svg { margin-left: 2px; }
+.lp-connect { padding-block: 20px; margin-bottom: 42px; }
+.lp-credit { color: #a6a096; }
+.sr-sky::after { opacity: .37; }
+@media (max-width:860px) {
+  .lp-opening { min-height: clamp(270px, 39svh, 370px); }
+  .lp-intro { padding-top: 45px; }
+  .sr-type h1.lp-title { font-size: clamp(2.35rem, 7.8vw, 3.1rem); }
+  .lp-cards { gap: 14px; padding-block-start: 14px; padding-block-end: 32px; }
+  .lp-card { padding: 22px 21px; }
+  .lp-card-idx { margin-bottom: 12px; }
+  .sr-type h2.lp-card-title { font-size: 1.85rem; }
+  .lp-scroll-cue { margin-bottom: 8px; }
+}
