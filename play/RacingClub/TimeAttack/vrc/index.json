@@ -1,9 +1,32 @@
 {
   "schema": "srvrc-index/2",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "base": "https://starriverarts.github.io/StarRiver-Arts-Site/play/RacingClub/TimeAttack/vrc/",
   "provisional": true,
   "tracks": [
+    {
+      "code": "harunag",
+      "zh": "臻名山",
+      "en": "HarunaG",
+      "system": "cvs",
+      "file": "harunag.json",
+      "routes": [
+        {
+          "code": "DH",
+          "zh": "下行",
+          "status": "live",
+          "provisional": true,
+          "count": 331
+        },
+        {
+          "code": "UH",
+          "zh": "上行",
+          "status": "live",
+          "provisional": true,
+          "count": 8
+        }
+      ]
+    },
     {
       "code": "kamidomarizaka_calme",
       "zh": "Kamidomarizaka",
@@ -24,29 +47,6 @@
           "status": "live",
           "provisional": true,
           "count": 120
-        }
-      ]
-    },
-    {
-      "code": "harunag",
-      "zh": "臻名山",
-      "en": "HarunaG",
-      "system": "cvs",
-      "file": "harunag.json",
-      "routes": [
-        {
-          "code": "DH",
-          "zh": "下行",
-          "status": "live",
-          "provisional": true,
-          "count": 293
-        },
-        {
-          "code": "UH",
-          "zh": "上行",
-          "status": "live",
-          "provisional": true,
-          "count": 8
         }
       ]
     },
@@ -223,7 +223,7 @@
           "zh": "下行",
           "status": "live",
           "provisional": true,
-          "count": 77
+          "count": 75
         },
         {
           "code": "UH",
@@ -378,22 +378,6 @@
       ]
     },
     {
-      "code": "irohazaka_jintei",
-      "zh": "伊呂波坂",
-      "en": "Irohazaka",
-      "system": "sacc",
-      "file": "irohazaka_jintei.json",
-      "routes": [
-        {
-          "code": "DH",
-          "zh": "下行",
-          "status": "live",
-          "provisional": true,
-          "count": 57
-        }
-      ]
-    },
-    {
       "code": "qilan777",
       "zh": "ProjectT:QiLan 777",
       "en": "ProjectT:QiLan 777",
@@ -405,7 +389,7 @@
           "zh": "下行",
           "status": "live",
           "provisional": true,
-          "count": 27
+          "count": 28
         },
         {
           "code": "UH",
@@ -427,6 +411,29 @@
           "status": "live",
           "provisional": true,
           "count": 1
+        },
+        {
+          "code": "VALLEY_CCW",
+          "zh": "Valley Counter Clockwise",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "irohazaka_jintei",
+      "zh": "伊呂波坂",
+      "en": "Irohazaka",
+      "system": "sacc",
+      "file": "irohazaka_jintei.json",
+      "routes": [
+        {
+          "code": "DH",
+          "zh": "下行",
+          "status": "live",
+          "provisional": true,
+          "count": 57
         }
       ]
     },
@@ -442,7 +449,7 @@
           "zh": "下行",
           "status": "live",
           "provisional": true,
-          "count": 49
+          "count": 50
         },
         {
           "code": "UH",
@@ -562,6 +569,22 @@
       ]
     },
     {
+      "code": "tsukuba_snow_mantoplay",
+      "zh": "筑波雪（mantoplay）",
+      "en": "Tsukuba Snow",
+      "system": "cvs",
+      "file": "tsukuba_snow_mantoplay.json",
+      "routes": [
+        {
+          "code": "OB",
+          "zh": "出場",
+          "status": "live",
+          "provisional": true,
+          "count": 26
+        }
+      ]
+    },
+    {
       "code": "nanamagari_jintei",
       "zh": "七曲",
       "en": "Nanamagari",
@@ -585,29 +608,6 @@
       ]
     },
     {
-      "code": "akagi_jintei",
-      "zh": "赤城",
-      "en": "Akagi",
-      "system": "sacc",
-      "file": "akagi_jintei.json",
-      "routes": [
-        {
-          "code": "DH",
-          "zh": "下行",
-          "status": "live",
-          "provisional": true,
-          "count": 19
-        },
-        {
-          "code": "UH",
-          "zh": "上行",
-          "status": "live",
-          "provisional": true,
-          "count": 5
-        }
-      ]
-    },
-    {
       "code": "bathurst_v8_supercars_cvs2",
       "zh": "Bathurst V8 Supercars CVS2",
       "en": "Bathurst V8 Supercars CVS2",
@@ -627,6 +627,29 @@
           "status": "live",
           "provisional": true,
           "count": 1
+        }
+      ]
+    },
+    {
+      "code": "akagi_jintei",
+      "zh": "赤城",
+      "en": "Akagi",
+      "system": "sacc",
+      "file": "akagi_jintei.json",
+      "routes": [
+        {
+          "code": "DH",
+          "zh": "下行",
+          "status": "live",
+          "provisional": true,
+          "count": 19
+        },
+        {
+          "code": "UH",
+          "zh": "上行",
+          "status": "live",
+          "provisional": true,
+          "count": 5
         }
       ]
     },
@@ -670,6 +693,22 @@
       ]
     },
     {
+      "code": "osagi_sankan_lamina_03",
+      "zh": "大鷺山間サーキット",
+      "en": "大鷺山間サーキット",
+      "system": "unknown",
+      "file": "osagi_sankan_lamina_03.json",
+      "routes": [
+        {
+          "code": "IB",
+          "zh": "進場",
+          "status": "live",
+          "provisional": true,
+          "count": 21
+        }
+      ]
+    },
+    {
       "code": "ichinose_speed_ring",
       "zh": "Ichinose Speed Ring",
       "en": "Ichinose Speed Ring",
@@ -693,22 +732,6 @@
       ]
     },
     {
-      "code": "osagi_sankan_lamina_03",
-      "zh": "大鷺山間サーキット",
-      "en": "大鷺山間サーキット",
-      "system": "unknown",
-      "file": "osagi_sankan_lamina_03.json",
-      "routes": [
-        {
-          "code": "IB",
-          "zh": "進場",
-          "status": "live",
-          "provisional": true,
-          "count": 21
-        }
-      ]
-    },
-    {
       "code": "kart_totuka_kaoru",
       "zh": "@Kart",
       "en": "@Kart",
@@ -725,25 +748,18 @@
       ]
     },
     {
-      "code": "shomaru_foxbg",
-      "zh": "正丸",
-      "en": "Shomaru",
+      "code": "tianfu_international_hayes",
+      "zh": "天府國際賽道",
+      "en": "天府國際賽道",
       "system": "cvs",
-      "file": "shomaru_foxbg.json",
+      "file": "tianfu_international_hayes.json",
       "routes": [
         {
-          "code": "DH",
-          "zh": "下行",
+          "code": "FWD",
+          "zh": "FWD",
           "status": "live",
           "provisional": true,
-          "count": 13
-        },
-        {
-          "code": "OB",
-          "zh": "出場",
-          "status": "live",
-          "provisional": true,
-          "count": 3
+          "count": 18
         }
       ]
     },
@@ -771,18 +787,25 @@
       ]
     },
     {
-      "code": "tianfu_international_hayes",
-      "zh": "天府國際賽道",
-      "en": "天府國際賽道",
+      "code": "shomaru_foxbg",
+      "zh": "正丸",
+      "en": "Shomaru",
       "system": "cvs",
-      "file": "tianfu_international_hayes.json",
+      "file": "shomaru_foxbg.json",
       "routes": [
         {
-          "code": "FWD",
-          "zh": "FWD",
+          "code": "DH",
+          "zh": "下行",
           "status": "live",
           "provisional": true,
-          "count": 18
+          "count": 13
+        },
+        {
+          "code": "OB",
+          "zh": "出場",
+          "status": "live",
+          "provisional": true,
+          "count": 3
         }
       ]
     },
@@ -810,25 +833,18 @@
       ]
     },
     {
-      "code": "maolin_duona",
-      "zh": "Project T 茂林多納",
-      "en": "Project T 茂林多納",
-      "system": "cvs",
-      "file": "maolin_duona.json",
+      "code": "sno_circuit_jintei13",
+      "zh": "Sno∗ Circuit",
+      "en": "Sno∗ Circuit",
+      "system": "sacc",
+      "file": "sno_circuit_jintei13.json",
       "routes": [
         {
-          "code": "DH",
-          "zh": "下行",
+          "code": "FWD",
+          "zh": "Forward",
           "status": "live",
           "provisional": true,
-          "count": 9
-        },
-        {
-          "code": "UH",
-          "zh": "上行",
-          "status": "live",
-          "provisional": true,
-          "count": 5
+          "count": 15
         }
       ]
     },
@@ -852,6 +868,29 @@
           "status": "live",
           "provisional": true,
           "count": 10
+        }
+      ]
+    },
+    {
+      "code": "maolin_duona",
+      "zh": "Project T 茂林多納",
+      "en": "Project T 茂林多納",
+      "system": "cvs",
+      "file": "maolin_duona.json",
+      "routes": [
+        {
+          "code": "DH",
+          "zh": "下行",
+          "status": "live",
+          "provisional": true,
+          "count": 9
+        },
+        {
+          "code": "UH",
+          "zh": "上行",
+          "status": "live",
+          "provisional": true,
+          "count": 5
         }
       ]
     },
@@ -888,38 +927,6 @@
       ]
     },
     {
-      "code": "tsukuba_snow_mantoplay",
-      "zh": "筑波雪（mantoplay）",
-      "en": "Tsukuba Snow",
-      "system": "cvs",
-      "file": "tsukuba_snow_mantoplay.json",
-      "routes": [
-        {
-          "code": "OB",
-          "zh": "出場",
-          "status": "live",
-          "provisional": true,
-          "count": 14
-        }
-      ]
-    },
-    {
-      "code": "mtakinadrift_et",
-      "zh": "Mt. Akina Drift CVS2",
-      "en": "Mt. Akina Drift CVS2",
-      "system": "cvs",
-      "file": "mtakinadrift_et.json",
-      "routes": [
-        {
-          "code": "DH",
-          "zh": "下行",
-          "status": "live",
-          "provisional": true,
-          "count": 13
-        }
-      ]
-    },
-    {
       "code": "fujino_gt",
       "zh": "Fujino-GT",
       "en": "Fujino-GT",
@@ -950,25 +957,18 @@
       ]
     },
     {
-      "code": "happogahara_jintei",
-      "zh": "八方原",
-      "en": "Happogahara",
-      "system": "sacc",
-      "file": "happogahara_jintei.json",
+      "code": "mtakinadrift_et",
+      "zh": "Mt. Akina Drift CVS2",
+      "en": "Mt. Akina Drift CVS2",
+      "system": "cvs",
+      "file": "mtakinadrift_et.json",
       "routes": [
         {
-          "code": "OB",
-          "zh": "出場",
+          "code": "DH",
+          "zh": "下行",
           "status": "live",
           "provisional": true,
-          "count": 9
-        },
-        {
-          "code": "IB",
-          "zh": "進場",
-          "status": "live",
-          "provisional": true,
-          "count": 3
+          "count": 13
         }
       ]
     },
@@ -1010,6 +1010,29 @@
       ]
     },
     {
+      "code": "happogahara_jintei",
+      "zh": "八方原",
+      "en": "Happogahara",
+      "system": "sacc",
+      "file": "happogahara_jintei.json",
+      "routes": [
+        {
+          "code": "OB",
+          "zh": "出場",
+          "status": "live",
+          "provisional": true,
+          "count": 9
+        },
+        {
+          "code": "IB",
+          "zh": "進場",
+          "status": "live",
+          "provisional": true,
+          "count": 3
+        }
+      ]
+    },
+    {
       "code": "akina_snow_jintei",
       "zh": "秋名雪",
       "en": "Akina Snow",
@@ -1033,15 +1056,15 @@
       ]
     },
     {
-      "code": "tail_of_the_dragon",
-      "zh": "Tail Of The Dragon",
-      "en": "Tail Of The Dragon",
+      "code": "usuidaa_k_a_u_b_e_r_u",
+      "zh": "碓冰DAA",
+      "en": "UsuiDAA",
       "system": "cvs",
-      "file": "tail_of_the_dragon.json",
+      "file": "usuidaa_k_a_u_b_e_r_u.json",
       "routes": [
         {
-          "code": "FC",
-          "zh": "全程",
+          "code": "CC",
+          "zh": "逆向",
           "status": "live",
           "provisional": true,
           "count": 11
@@ -1061,6 +1084,29 @@
           "status": "live",
           "provisional": true,
           "count": 11
+        }
+      ]
+    },
+    {
+      "code": "momiji_jintei",
+      "zh": "紅葉Momiji",
+      "en": "Momiji",
+      "system": "sacc",
+      "file": "momiji_jintei.json",
+      "routes": [
+        {
+          "code": "DH",
+          "zh": "下行",
+          "status": "live",
+          "provisional": true,
+          "count": 6
+        },
+        {
+          "code": "UH",
+          "zh": "上行",
+          "status": "live",
+          "provisional": true,
+          "count": 5
         }
       ]
     },
@@ -1088,15 +1134,15 @@
       ]
     },
     {
-      "code": "usuidaa_k_a_u_b_e_r_u",
-      "zh": "碓冰DAA",
-      "en": "UsuiDAA",
+      "code": "tail_of_the_dragon",
+      "zh": "Tail Of The Dragon",
+      "en": "Tail Of The Dragon",
       "system": "cvs",
-      "file": "usuidaa_k_a_u_b_e_r_u.json",
+      "file": "tail_of_the_dragon.json",
       "routes": [
         {
-          "code": "CC",
-          "zh": "逆向",
+          "code": "FC",
+          "zh": "全程",
           "status": "live",
           "provisional": true,
           "count": 11
@@ -1104,22 +1150,52 @@
       ]
     },
     {
-      "code": "momiji_jintei",
-      "zh": "紅葉Momiji",
-      "en": "Momiji",
+      "code": "shomaru_jintei",
+      "zh": "正丸",
+      "en": "Shomaru",
       "system": "sacc",
-      "file": "momiji_jintei.json",
+      "file": "shomaru_jintei.json",
       "routes": [
         {
-          "code": "DH",
-          "zh": "下行",
+          "code": "Double",
+          "zh": "雙程",
           "status": "live",
           "provisional": true,
-          "count": 6
+          "count": 1
         },
         {
-          "code": "UH",
-          "zh": "上行",
+          "code": "IB",
+          "zh": "進場",
+          "status": "live",
+          "provisional": true,
+          "count": 2
+        },
+        {
+          "code": "OB",
+          "zh": "出場",
+          "status": "live",
+          "provisional": true,
+          "count": 7
+        }
+      ]
+    },
+    {
+      "code": "myogi_cc_jintei",
+      "zh": "妙義環線",
+      "en": "Myogi(CC)",
+      "system": "sacc",
+      "file": "myogi_cc_jintei.json",
+      "routes": [
+        {
+          "code": "CC",
+          "zh": "逆向",
+          "status": "live",
+          "provisional": true,
+          "count": 5
+        },
+        {
+          "code": "CW",
+          "zh": "順向",
           "status": "live",
           "provisional": true,
           "count": 5
@@ -1198,29 +1274,6 @@
       ]
     },
     {
-      "code": "myogi_cc_jintei",
-      "zh": "妙義環線",
-      "en": "Myogi(CC)",
-      "system": "sacc",
-      "file": "myogi_cc_jintei.json",
-      "routes": [
-        {
-          "code": "CC",
-          "zh": "逆向",
-          "status": "live",
-          "provisional": true,
-          "count": 5
-        },
-        {
-          "code": "CW",
-          "zh": "順向",
-          "status": "live",
-          "provisional": true,
-          "count": 5
-        }
-      ]
-    },
-    {
       "code": "usui_v1_jintei",
       "zh": "碓冰V1",
       "en": "Usui V1",
@@ -1244,91 +1297,6 @@
       ]
     },
     {
-      "code": "shomaru_jintei",
-      "zh": "正丸",
-      "en": "Shomaru",
-      "system": "sacc",
-      "file": "shomaru_jintei.json",
-      "routes": [
-        {
-          "code": "Double",
-          "zh": "雙程",
-          "status": "live",
-          "provisional": true,
-          "count": 1
-        },
-        {
-          "code": "IB",
-          "zh": "進場",
-          "status": "live",
-          "provisional": true,
-          "count": 2
-        },
-        {
-          "code": "OB",
-          "zh": "出場",
-          "status": "live",
-          "provisional": true,
-          "count": 7
-        }
-      ]
-    },
-    {
-      "code": "monaco_aiden1408",
-      "zh": "摩納哥",
-      "en": "Monaco",
-      "system": "cvs",
-      "file": "monaco_aiden1408.json",
-      "routes": [
-        {
-          "code": "TBD",
-          "zh": "待整理",
-          "status": "live",
-          "provisional": true,
-          "count": 9
-        }
-      ]
-    },
-    {
-      "code": "bayanbulak_asphalt_hayes",
-      "zh": "巴音布鲁克赛道-柏油-Bayanbulak-Asphalt",
-      "en": "巴音布鲁克赛道-柏油-Bayanbulak-Asphalt",
-      "system": "cvs",
-      "file": "bayanbulak_asphalt_hayes.json",
-      "routes": [
-        {
-          "code": "UH",
-          "zh": "上行",
-          "status": "live",
-          "provisional": true,
-          "count": 9
-        }
-      ]
-    },
-    {
-      "code": "rally_snowland",
-      "zh": "Rally Snowland",
-      "en": "Rally Snowland",
-      "system": "unknown",
-      "file": "rally_snowland.json",
-      "routes": [
-        {
-          "code": "SC",
-          "zh": "Short Course",
-          "status": "live",
-          "provisional": true,
-          "count": 6
-        },
-        {
-          "code": "LC",
-          "zh": "LC",
-          "status": "live",
-          "provisional": true,
-          "count": 3
-        }
-      ]
-    },
-    {
       "code": "gunsai_foxbg",
       "zh": "Gunsai (FoxBG)",
       "en": "Gunsai (REUPLOAD)",
@@ -1341,29 +1309,6 @@
           "status": "live",
           "provisional": true,
           "count": 9
-        }
-      ]
-    },
-    {
-      "code": "line_foreststage",
-      "zh": "三之白LINE ForestStage",
-      "en": "三之白LINE ForestStage",
-      "system": "unknown",
-      "file": "line_foreststage.json",
-      "routes": [
-        {
-          "code": "SS Type",
-          "zh": "SS Type",
-          "status": "live",
-          "provisional": true,
-          "count": 8
-        },
-        {
-          "code": "Circuit Type",
-          "zh": "Circuit Type",
-          "status": "live",
-          "provisional": true,
-          "count": 1
         }
       ]
     },
@@ -1391,6 +1336,84 @@
       ]
     },
     {
+      "code": "line_foreststage",
+      "zh": "三之白LINE ForestStage",
+      "en": "三之白LINE ForestStage",
+      "system": "unknown",
+      "file": "line_foreststage.json",
+      "routes": [
+        {
+          "code": "SS Type",
+          "zh": "SS Type",
+          "status": "live",
+          "provisional": true,
+          "count": 8
+        },
+        {
+          "code": "Circuit Type",
+          "zh": "Circuit Type",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "rally_snowland",
+      "zh": "Rally Snowland",
+      "en": "Rally Snowland",
+      "system": "unknown",
+      "file": "rally_snowland.json",
+      "routes": [
+        {
+          "code": "SC",
+          "zh": "Short Course",
+          "status": "live",
+          "provisional": true,
+          "count": 6
+        },
+        {
+          "code": "LC",
+          "zh": "LC",
+          "status": "live",
+          "provisional": true,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "code": "bayanbulak_asphalt_hayes",
+      "zh": "巴音布鲁克赛道-柏油-Bayanbulak-Asphalt",
+      "en": "巴音布鲁克赛道-柏油-Bayanbulak-Asphalt",
+      "system": "cvs",
+      "file": "bayanbulak_asphalt_hayes.json",
+      "routes": [
+        {
+          "code": "UH",
+          "zh": "上行",
+          "status": "live",
+          "provisional": true,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "code": "monaco_aiden1408",
+      "zh": "摩納哥",
+      "en": "Monaco",
+      "system": "cvs",
+      "file": "monaco_aiden1408.json",
+      "routes": [
+        {
+          "code": "TBD",
+          "zh": "待整理",
+          "status": "live",
+          "provisional": true,
+          "count": 9
+        }
+      ]
+    },
+    {
       "code": "carpi",
       "zh": "Carpi",
       "en": "Carpi",
@@ -1410,6 +1433,22 @@
           "status": "live",
           "provisional": true,
           "count": 4
+        }
+      ]
+    },
+    {
+      "code": "fujino_gt_v81",
+      "zh": "Fujino-GT Ver 8.1",
+      "en": "Fujino-GT",
+      "system": "cvs",
+      "file": "fujino_gt_v81.json",
+      "routes": [
+        {
+          "code": "FWD",
+          "zh": "Forward",
+          "status": "live",
+          "provisional": true,
+          "count": 8
         }
       ]
     },
@@ -1437,29 +1476,6 @@
       ]
     },
     {
-      "code": "tsuchisaka_snow_jintei",
-      "zh": "Tsuchisaka Snow",
-      "en": "Tsuchisaka Snow",
-      "system": "sacc",
-      "file": "tsuchisaka_snow_jintei.json",
-      "routes": [
-        {
-          "code": "IB",
-          "zh": "進場",
-          "status": "live",
-          "provisional": true,
-          "count": 3
-        },
-        {
-          "code": "OB",
-          "zh": "出場",
-          "status": "live",
-          "provisional": true,
-          "count": 4
-        }
-      ]
-    },
-    {
       "code": "h_nanamagari_jintei",
       "zh": "箱根七曲",
       "en": "H-Nanamagari",
@@ -1483,6 +1499,29 @@
       ]
     },
     {
+      "code": "tsuchisaka_snow_jintei",
+      "zh": "Tsuchisaka Snow",
+      "en": "Tsuchisaka Snow",
+      "system": "sacc",
+      "file": "tsuchisaka_snow_jintei.json",
+      "routes": [
+        {
+          "code": "IB",
+          "zh": "進場",
+          "status": "live",
+          "provisional": true,
+          "count": 3
+        },
+        {
+          "code": "OB",
+          "zh": "出場",
+          "status": "live",
+          "provisional": true,
+          "count": 4
+        }
+      ]
+    },
+    {
       "code": "world660_canada_dadei80s",
       "zh": "world660 in Canada",
       "en": "world660 in Canada",
@@ -1495,61 +1534,6 @@
           "status": "live",
           "provisional": true,
           "count": 7
-        }
-      ]
-    },
-    {
-      "code": "mt_talkan_jintei",
-      "zh": "Mt.Talkan",
-      "en": "Mt.Talkan",
-      "system": "sacc",
-      "file": "mt_talkan_jintei.json",
-      "routes": [
-        {
-          "code": "DH",
-          "zh": "下行",
-          "status": "live",
-          "provisional": true,
-          "count": 2
-        },
-        {
-          "code": "UH",
-          "zh": "上行",
-          "status": "live",
-          "provisional": true,
-          "count": 4
-        }
-      ]
-    },
-    {
-      "code": "fukuoka_jintei",
-      "zh": "福岡快速",
-      "en": "Fukuoka",
-      "system": "sacc",
-      "file": "fukuoka_jintei.json",
-      "routes": [
-        {
-          "code": "TBD",
-          "zh": "待整理",
-          "status": "live",
-          "provisional": true,
-          "count": 6
-        }
-      ]
-    },
-    {
-      "code": "chikuyasan_hi50u",
-      "zh": "築和山",
-      "en": "Chikuyasan",
-      "system": "cvs",
-      "file": "chikuyasan_hi50u.json",
-      "routes": [
-        {
-          "code": "TBD",
-          "zh": "待整理",
-          "status": "live",
-          "provisional": true,
-          "count": 6
         }
       ]
     },
@@ -1577,6 +1561,61 @@
       ]
     },
     {
+      "code": "chikuyasan_hi50u",
+      "zh": "築和山",
+      "en": "Chikuyasan",
+      "system": "cvs",
+      "file": "chikuyasan_hi50u.json",
+      "routes": [
+        {
+          "code": "TBD",
+          "zh": "待整理",
+          "status": "live",
+          "provisional": true,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "code": "mt_talkan_jintei",
+      "zh": "Mt.Talkan",
+      "en": "Mt.Talkan",
+      "system": "sacc",
+      "file": "mt_talkan_jintei.json",
+      "routes": [
+        {
+          "code": "DH",
+          "zh": "下行",
+          "status": "live",
+          "provisional": true,
+          "count": 2
+        },
+        {
+          "code": "UH",
+          "zh": "上行",
+          "status": "live",
+          "provisional": true,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "code": "sekirei_lamina03",
+      "zh": "積麗山ドライビングコース（CVS2）",
+      "en": "積麗山ドライビングコース（CVS2）",
+      "system": "cvs",
+      "file": "sekirei_lamina03.json",
+      "routes": [
+        {
+          "code": "CC",
+          "zh": "逆向",
+          "status": "live",
+          "provisional": true,
+          "count": 6
+        }
+      ]
+    },
+    {
       "code": "nagao_jintei",
       "zh": "長尾",
       "en": "Nagao",
@@ -1600,25 +1639,18 @@
       ]
     },
     {
-      "code": "f1_circuit_fuffyferret",
-      "zh": "F1 Circuit",
-      "en": "F1 Circuit",
-      "system": "cvs",
-      "file": "f1_circuit_fuffyferret.json",
+      "code": "fukuoka_jintei",
+      "zh": "福岡快速",
+      "en": "Fukuoka",
+      "system": "sacc",
+      "file": "fukuoka_jintei.json",
       "routes": [
         {
           "code": "TBD",
           "zh": "待整理",
           "status": "live",
           "provisional": true,
-          "count": 2
-        },
-        {
-          "code": "CW",
-          "zh": "順向",
-          "status": "live",
-          "provisional": true,
-          "count": 3
+          "count": 6
         }
       ]
     },
@@ -1692,29 +1724,6 @@
       ]
     },
     {
-      "code": "mt_hakone_jintei",
-      "zh": "箱根山(蘆之湖skyline)",
-      "en": "Mt.Hakone",
-      "system": "sacc",
-      "file": "mt_hakone_jintei.json",
-      "routes": [
-        {
-          "code": "IB",
-          "zh": "進場",
-          "status": "live",
-          "provisional": true,
-          "count": 4
-        },
-        {
-          "code": "OB",
-          "zh": "出場",
-          "status": "live",
-          "provisional": true,
-          "count": 1
-        }
-      ]
-    },
-    {
       "code": "c1_runner",
       "zh": "東京環狀 C1 Runner",
       "en": "C1 Runner",
@@ -1761,6 +1770,52 @@
       ]
     },
     {
+      "code": "mt_hakone_jintei",
+      "zh": "箱根山(蘆之湖skyline)",
+      "en": "Mt.Hakone",
+      "system": "sacc",
+      "file": "mt_hakone_jintei.json",
+      "routes": [
+        {
+          "code": "IB",
+          "zh": "進場",
+          "status": "live",
+          "provisional": true,
+          "count": 4
+        },
+        {
+          "code": "OB",
+          "zh": "出場",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "f1_circuit_fuffyferret",
+      "zh": "F1 Circuit",
+      "en": "F1 Circuit",
+      "system": "cvs",
+      "file": "f1_circuit_fuffyferret.json",
+      "routes": [
+        {
+          "code": "TBD",
+          "zh": "待整理",
+          "status": "live",
+          "provisional": true,
+          "count": 2
+        },
+        {
+          "code": "CW",
+          "zh": "順向",
+          "status": "live",
+          "provisional": true,
+          "count": 3
+        }
+      ]
+    },
+    {
       "code": "osaka_hanshin",
       "zh": "Osaka Hanshin",
       "en": "Osaka Hanshin",
@@ -1780,22 +1835,6 @@
           "status": "live",
           "provisional": true,
           "count": 3
-        }
-      ]
-    },
-    {
-      "code": "cr6rd_3_kkclint",
-      "zh": "［CR6 Rd․3］ちくわスーパーラップ",
-      "en": "［CR6 Rd․3］ちくわスーパーラップ",
-      "system": "cvs",
-      "file": "cr6rd_3_kkclint.json",
-      "routes": [
-        {
-          "code": "Circuit",
-          "zh": "Circuit",
-          "status": "live",
-          "provisional": true,
-          "count": 4
         }
       ]
     },
@@ -1826,6 +1865,22 @@
           "status": "live",
           "provisional": true,
           "count": 1
+        }
+      ]
+    },
+    {
+      "code": "cr6rd_3_kkclint",
+      "zh": "［CR6 Rd․3］ちくわスーパーラップ",
+      "en": "［CR6 Rd․3］ちくわスーパーラップ",
+      "system": "cvs",
+      "file": "cr6rd_3_kkclint.json",
+      "routes": [
+        {
+          "code": "Circuit",
+          "zh": "Circuit",
+          "status": "live",
+          "provisional": true,
+          "count": 4
         }
       ]
     },
@@ -1867,22 +1922,6 @@
       ]
     },
     {
-      "code": "hiroshima_expressway",
-      "zh": "廣島高速公路",
-      "en": "Hiroshima Expressway",
-      "system": "cvs",
-      "file": "hiroshima_expressway.json",
-      "routes": [
-        {
-          "code": "IB",
-          "zh": "進場",
-          "status": "live",
-          "provisional": true,
-          "count": 3
-        }
-      ]
-    },
-    {
       "code": "silverstone_afeminineguy",
       "zh": "Silverstone",
       "en": "Silverstone",
@@ -1899,15 +1938,15 @@
       ]
     },
     {
-      "code": "suzuka",
-      "zh": "鈴鹿國際賽車場",
-      "en": "SuzukaGP",
+      "code": "santa_monica_mountains",
+      "zh": "Santa Monica Mountains",
+      "en": "Santa Monica Mountains",
       "system": "cvs",
-      "file": "suzuka.json",
+      "file": "santa_monica_mountains.json",
       "routes": [
         {
-          "code": "TBD",
-          "zh": "待整理",
+          "code": "Eastbound",
+          "zh": "Eastbound",
           "status": "live",
           "provisional": true,
           "count": 3
@@ -1931,18 +1970,240 @@
       ]
     },
     {
-      "code": "santa_monica_mountains",
-      "zh": "Santa Monica Mountains",
-      "en": "Santa Monica Mountains",
+      "code": "hiroshima_expressway",
+      "zh": "廣島高速公路",
+      "en": "Hiroshima Expressway",
       "system": "cvs",
-      "file": "santa_monica_mountains.json",
+      "file": "hiroshima_expressway.json",
       "routes": [
         {
-          "code": "Eastbound",
-          "zh": "Eastbound",
+          "code": "IB",
+          "zh": "進場",
           "status": "live",
           "provisional": true,
           "count": 3
+        }
+      ]
+    },
+    {
+      "code": "suzuka",
+      "zh": "鈴鹿國際賽車場",
+      "en": "SuzukaGP",
+      "system": "cvs",
+      "file": "suzuka.json",
+      "routes": [
+        {
+          "code": "TBD",
+          "zh": "待整理",
+          "status": "live",
+          "provisional": true,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "code": "kielder",
+      "zh": "Kielder",
+      "en": "Kielder",
+      "system": "sacc",
+      "file": "kielder.json",
+      "routes": [
+        {
+          "code": "TBD",
+          "zh": "待整理",
+          "status": "live",
+          "provisional": true,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "code": "shin_usui",
+      "zh": "真碓冰",
+      "en": "Shin Usui",
+      "system": "sacc",
+      "file": "shin_usui.json",
+      "routes": [
+        {
+          "code": "DH",
+          "zh": "下行",
+          "status": "live",
+          "provisional": true,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "code": "japan_showa_city_drive",
+      "zh": "Japan Showa City Drive",
+      "en": "Japan Showa City Drive",
+      "system": "cvs",
+      "file": "japan_showa_city_drive.json",
+      "routes": [
+        {
+          "code": "TA",
+          "zh": "Time Attack",
+          "status": "live",
+          "provisional": true,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "code": "rallyisland",
+      "zh": "RallyIsland",
+      "en": "RallyIsland",
+      "system": "unknown",
+      "file": "rallyisland.json",
+      "routes": [
+        {
+          "code": "IslandRally",
+          "zh": "IslandRally",
+          "status": "live",
+          "provisional": true,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "code": "usui_pass_virtual_keto",
+      "zh": "Usui Pass Virtual",
+      "en": "Usui Pass Virtual",
+      "system": "cvs",
+      "file": "usui_pass_virtual_keto.json",
+      "routes": [
+        {
+          "code": "DH",
+          "zh": "下行",
+          "status": "live",
+          "provisional": true,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "code": "fukushima",
+      "zh": "Fukushima",
+      "en": "Fukushima",
+      "system": "cvs",
+      "file": "fukushima.json",
+      "routes": [
+        {
+          "code": "IB",
+          "zh": "進場",
+          "status": "live",
+          "provisional": true,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "code": "seattle_circuit",
+      "zh": "西雅圖賽道",
+      "en": "Seattle Circuit",
+      "system": "sacc",
+      "file": "seattle_circuit.json",
+      "routes": [
+        {
+          "code": "FWD",
+          "zh": "Forward",
+          "status": "live",
+          "provisional": true,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "code": "kobe",
+      "zh": "神戶高速",
+      "en": "Kobe",
+      "system": "sacc",
+      "file": "kobe.json",
+      "routes": [
+        {
+          "code": "",
+          "zh": "Unknown",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        },
+        {
+          "code": "IB",
+          "zh": "進場",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "orc_circuit",
+      "zh": "ORC賽道",
+      "en": "ORC Circuit",
+      "system": "unknown",
+      "file": "orc_circuit.json",
+      "routes": [
+        {
+          "code": "IB",
+          "zh": "進場",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        },
+        {
+          "code": "FWD",
+          "zh": "Forward",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "happogahara_day",
+      "zh": "八方原日",
+      "en": "Happogahara(Day)",
+      "system": "sacc",
+      "file": "happogahara_day.json",
+      "routes": [
+        {
+          "code": "OB",
+          "zh": "出場",
+          "status": "live",
+          "provisional": true,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "code": "vestoril",
+      "zh": "Vestoril",
+      "en": "Vestoril",
+      "system": "cvs",
+      "file": "vestoril.json",
+      "routes": [
+        {
+          "code": "TBD",
+          "zh": "待整理",
+          "status": "live",
+          "provisional": true,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "code": "fukutoshin_expressway",
+      "zh": "Fukutoshin Expressway",
+      "en": "Fukutoshin Expressway",
+      "system": "sacc",
+      "file": "fukutoshin_expressway.json",
+      "routes": [
+        {
+          "code": "SHIBUYA-SHINJIKU",
+          "zh": "SHIBUYA-SHINJIKU",
+          "status": "live",
+          "provisional": true,
+          "count": 2
         }
       ]
     },
@@ -1984,132 +2245,6 @@
       ]
     },
     {
-      "code": "orc_circuit",
-      "zh": "ORC賽道",
-      "en": "ORC Circuit",
-      "system": "unknown",
-      "file": "orc_circuit.json",
-      "routes": [
-        {
-          "code": "IB",
-          "zh": "進場",
-          "status": "live",
-          "provisional": true,
-          "count": 1
-        },
-        {
-          "code": "FWD",
-          "zh": "Forward",
-          "status": "live",
-          "provisional": true,
-          "count": 1
-        }
-      ]
-    },
-    {
-      "code": "hi_land_raceway_2_0",
-      "zh": "Hi-Land Raceway 2.0",
-      "en": "Hi-Land Raceway 2.0",
-      "system": "unknown",
-      "file": "hi_land_raceway_2_0.json",
-      "routes": [
-        {
-          "code": "Circuit",
-          "zh": "Circuit",
-          "status": "live",
-          "provisional": true,
-          "count": 2
-        }
-      ]
-    },
-    {
-      "code": "kobe",
-      "zh": "神戶高速",
-      "en": "Kobe",
-      "system": "sacc",
-      "file": "kobe.json",
-      "routes": [
-        {
-          "code": "",
-          "zh": "Unknown",
-          "status": "live",
-          "provisional": true,
-          "count": 1
-        },
-        {
-          "code": "IB",
-          "zh": "進場",
-          "status": "live",
-          "provisional": true,
-          "count": 1
-        }
-      ]
-    },
-    {
-      "code": "seattle_circuit",
-      "zh": "西雅圖賽道",
-      "en": "Seattle Circuit",
-      "system": "sacc",
-      "file": "seattle_circuit.json",
-      "routes": [
-        {
-          "code": "FWD",
-          "zh": "Forward",
-          "status": "live",
-          "provisional": true,
-          "count": 2
-        }
-      ]
-    },
-    {
-      "code": "usui_pass_virtual_keto",
-      "zh": "Usui Pass Virtual",
-      "en": "Usui Pass Virtual",
-      "system": "cvs",
-      "file": "usui_pass_virtual_keto.json",
-      "routes": [
-        {
-          "code": "DH",
-          "zh": "下行",
-          "status": "live",
-          "provisional": true,
-          "count": 2
-        }
-      ]
-    },
-    {
-      "code": "vestoril",
-      "zh": "Vestoril",
-      "en": "Vestoril",
-      "system": "cvs",
-      "file": "vestoril.json",
-      "routes": [
-        {
-          "code": "TBD",
-          "zh": "待整理",
-          "status": "live",
-          "provisional": true,
-          "count": 2
-        }
-      ]
-    },
-    {
-      "code": "fukutoshin_expressway",
-      "zh": "Fukutoshin Expressway",
-      "en": "Fukutoshin Expressway",
-      "system": "sacc",
-      "file": "fukutoshin_expressway.json",
-      "routes": [
-        {
-          "code": "SHIBUYA-SHINJIKU",
-          "zh": "SHIBUYA-SHINJIKU",
-          "status": "live",
-          "provisional": true,
-          "count": 2
-        }
-      ]
-    },
-    {
       "code": "gunsaicp_jintei",
       "zh": "群山 跨平台版",
       "en": "GunsaiCP",
@@ -2133,194 +2268,27 @@
       ]
     },
     {
-      "code": "japan_showa_city_drive",
-      "zh": "Japan Showa City Drive",
-      "en": "Japan Showa City Drive",
-      "system": "cvs",
-      "file": "japan_showa_city_drive.json",
-      "routes": [
-        {
-          "code": "TA",
-          "zh": "Time Attack",
-          "status": "live",
-          "provisional": true,
-          "count": 2
-        }
-      ]
-    },
-    {
-      "code": "kielder",
-      "zh": "Kielder",
-      "en": "Kielder",
-      "system": "sacc",
-      "file": "kielder.json",
-      "routes": [
-        {
-          "code": "TBD",
-          "zh": "待整理",
-          "status": "live",
-          "provisional": true,
-          "count": 2
-        }
-      ]
-    },
-    {
-      "code": "fukushima",
-      "zh": "Fukushima",
-      "en": "Fukushima",
-      "system": "cvs",
-      "file": "fukushima.json",
-      "routes": [
-        {
-          "code": "IB",
-          "zh": "進場",
-          "status": "live",
-          "provisional": true,
-          "count": 2
-        }
-      ]
-    },
-    {
-      "code": "shin_usui",
-      "zh": "真碓冰",
-      "en": "Shin Usui",
-      "system": "sacc",
-      "file": "shin_usui.json",
-      "routes": [
-        {
-          "code": "DH",
-          "zh": "下行",
-          "status": "live",
-          "provisional": true,
-          "count": 2
-        }
-      ]
-    },
-    {
-      "code": "happogahara_day",
-      "zh": "八方原日",
-      "en": "Happogahara(Day)",
-      "system": "sacc",
-      "file": "happogahara_day.json",
-      "routes": [
-        {
-          "code": "OB",
-          "zh": "出場",
-          "status": "live",
-          "provisional": true,
-          "count": 2
-        }
-      ]
-    },
-    {
-      "code": "rallyisland",
-      "zh": "RallyIsland",
-      "en": "RallyIsland",
+      "code": "hi_land_raceway_2_0",
+      "zh": "Hi-Land Raceway 2.0",
+      "en": "Hi-Land Raceway 2.0",
       "system": "unknown",
-      "file": "rallyisland.json",
-      "routes": [
-        {
-          "code": "IslandRally",
-          "zh": "IslandRally",
-          "status": "live",
-          "provisional": true,
-          "count": 2
-        }
-      ]
-    },
-    {
-      "code": "rallyfinlandss1_chikwanmets_kkclint",
-      "zh": "Rally Finland SS1＂Chikwan metsä＂",
-      "en": "Rally Finland SS1＂Chikwan metsä＂",
-      "system": "cvs",
-      "file": "rallyfinlandss1_chikwanmets_kkclint.json",
-      "routes": [
-        {
-          "code": "SS1",
-          "zh": "SS1",
-          "status": "live",
-          "provisional": true,
-          "count": 1
-        }
-      ]
-    },
-    {
-      "code": "ragingice_cliffsideblizzard_jintei",
-      "zh": "Raging Ice˸ Cliffside Blizzard",
-      "en": "Raging Ice˸ Cliffside Blizzard",
-      "system": "sacc",
-      "file": "ragingice_cliffsideblizzard_jintei.json",
-      "routes": [
-        {
-          "code": "Default",
-          "zh": "Default",
-          "status": "prep",
-          "provisional": false,
-          "count": 0
-        },
-        {
-          "code": "IB",
-          "zh": "進場",
-          "status": "live",
-          "provisional": true,
-          "count": 1
-        }
-      ]
-    },
-    {
-      "code": "underground_irohazaka",
-      "zh": "地下賽事伊呂波",
-      "en": "Underground Irohazaka",
-      "system": "cvs",
-      "file": "underground_irohazaka.json",
-      "routes": [
-        {
-          "code": "DH",
-          "zh": "下行",
-          "status": "live",
-          "provisional": true,
-          "count": 1
-        }
-      ]
-    },
-    {
-      "code": "chikuwasnowtrial_g",
-      "zh": "ChikuwaSnowTrial-極月-",
-      "en": "ChikuwaSnowTrial-極月-",
-      "system": "cvs",
-      "file": "chikuwasnowtrial_g.json",
+      "file": "hi_land_raceway_2_0.json",
       "routes": [
         {
           "code": "Circuit",
           "zh": "Circuit",
           "status": "live",
           "provisional": true,
-          "count": 1
+          "count": 2
         }
       ]
     },
     {
-      "code": "deep_forest_raceway_cvs2",
-      "zh": "Deep Forest Raceway CVS2",
-      "en": "Deep Forest Raceway CVS2",
+      "code": "owari_circuit",
+      "zh": "Owari Circuit",
+      "en": "Owari Circuit",
       "system": "cvs",
-      "file": "deep_forest_raceway_cvs2.json",
-      "routes": [
-        {
-          "code": "FWD",
-          "zh": "Forward",
-          "status": "live",
-          "provisional": true,
-          "count": 1
-        }
-      ]
-    },
-    {
-      "code": "watkins_glen",
-      "zh": "Watkins Glen",
-      "en": "Watkins Glen",
-      "system": "cvs",
-      "file": "watkins_glen.json",
+      "file": "owari_circuit.json",
       "routes": [
         {
           "code": "IB",
@@ -2332,15 +2300,15 @@
       ]
     },
     {
-      "code": "usui_rave_stage",
-      "zh": "Usui˸ Rave Stage",
-      "en": "Usui˸ Rave Stage",
-      "system": "unknown",
-      "file": "usui_rave_stage.json",
+      "code": "shibushinjuline_jintei",
+      "zh": "Shibu-Shinju Line",
+      "en": "Shibu-Shinju Line",
+      "system": "sacc",
+      "file": "shibushinjuline_jintei.json",
       "routes": [
         {
-          "code": "CC",
-          "zh": "逆向",
+          "code": "Cw",
+          "zh": "Cw",
           "status": "live",
           "provisional": true,
           "count": 1
@@ -2348,31 +2316,31 @@
       ]
     },
     {
-      "code": "seaside_route_765_theraiden96",
-      "zh": "Seaside Route 765",
-      "en": "Seaside Route 765",
+      "code": "world660",
+      "zh": "world660",
+      "en": "world660",
+      "system": "unknown",
+      "file": "world660.json",
+      "routes": [
+        {
+          "code": "TBD",
+          "zh": "待整理",
+          "status": "live",
+          "provisional": false,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "urban_highway_no3_nharuka",
+      "zh": "都市高速３号湾岸環状線",
+      "en": "都市高速３号湾岸環状線 - Urban Highway No․ 3 Bayshore Circular Route -",
       "system": "cvs",
-      "file": "seaside_route_765_theraiden96.json",
+      "file": "urban_highway_no3_nharuka.json",
       "routes": [
         {
-          "code": "FWD",
-          "zh": "Forward",
-          "status": "live",
-          "provisional": true,
-          "count": 1
-        }
-      ]
-    },
-    {
-      "code": "tc2000_n2",
-      "zh": "TC2000 N2決戦",
-      "en": "TC2000 N2決戦",
-      "system": "unknown",
-      "file": "tc2000_n2.json",
-      "routes": [
-        {
-          "code": "IB",
-          "zh": "進場",
+          "code": "CCW",
+          "zh": "Counter-Clockwise",
           "status": "live",
           "provisional": true,
           "count": 1
@@ -2396,127 +2364,15 @@
       ]
     },
     {
-      "code": "vr660_kai_kai",
-      "zh": "VR660",
-      "en": "VR660",
+      "code": "underground_irohazaka",
+      "zh": "地下賽事伊呂波",
+      "en": "Underground Irohazaka",
       "system": "cvs",
-      "file": "vr660_kai_kai.json",
+      "file": "underground_irohazaka.json",
       "routes": [
         {
-          "code": "TBD",
-          "zh": "待整理",
-          "status": "live",
-          "provisional": true,
-          "count": 1
-        }
-      ]
-    },
-    {
-      "code": "spelberg_circuit_ff_challenge",
-      "zh": "SPELBERG Circuit FF Challenge",
-      "en": "SPELBERG Circuit FF Challenge",
-      "system": "unknown",
-      "file": "spelberg_circuit_ff_challenge.json",
-      "routes": [
-        {
-          "code": "Spielberg",
-          "zh": "Spielberg",
-          "status": "live",
-          "provisional": true,
-          "count": 1
-        }
-      ]
-    },
-    {
-      "code": "urban_highway_no3_nharuka",
-      "zh": "都市高速３号湾岸環状線",
-      "en": "都市高速３号湾岸環状線 - Urban Highway No․ 3 Bayshore Circular Route -",
-      "system": "cvs",
-      "file": "urban_highway_no3_nharuka.json",
-      "routes": [
-        {
-          "code": "CCW",
-          "zh": "Counter-Clockwise",
-          "status": "live",
-          "provisional": true,
-          "count": 1
-        }
-      ]
-    },
-    {
-      "code": "rally_finland_ss1",
-      "zh": "芬蘭拉力SS1",
-      "en": "Rally Finland SS1",
-      "system": "unknown",
-      "file": "rally_finland_ss1.json",
-      "routes": [
-        {
-          "code": "IB",
-          "zh": "進場",
-          "status": "live",
-          "provisional": true,
-          "count": 1
-        }
-      ]
-    },
-    {
-      "code": "coldeturini_jintei",
-      "zh": "Col de Turini",
-      "en": "Col de Turini",
-      "system": "sacc",
-      "file": "coldeturini_jintei.json",
-      "routes": [
-        {
-          "code": "CW",
-          "zh": "順向",
-          "status": "live",
-          "provisional": true,
-          "count": 1
-        }
-      ]
-    },
-    {
-      "code": "owari_circuit",
-      "zh": "Owari Circuit",
-      "en": "Owari Circuit",
-      "system": "cvs",
-      "file": "owari_circuit.json",
-      "routes": [
-        {
-          "code": "IB",
-          "zh": "進場",
-          "status": "live",
-          "provisional": true,
-          "count": 1
-        }
-      ]
-    },
-    {
-      "code": "doningtonpark_jintei",
-      "zh": "Donington Park",
-      "en": "Donington Park",
-      "system": "sacc",
-      "file": "doningtonpark_jintei.json",
-      "routes": [
-        {
-          "code": "GP",
-          "zh": "GP",
-          "status": "live",
-          "provisional": true,
-          "count": 1
-        }
-      ]
-    },
-    {
-      "code": "shibushinjuline_jintei",
-      "zh": "Shibu-Shinju Line",
-      "en": "Shibu-Shinju Line",
-      "system": "sacc",
-      "file": "shibushinjuline_jintei.json",
-      "routes": [
-        {
-          "code": "Cw",
-          "zh": "Cw",
+          "code": "DH",
+          "zh": "下行",
           "status": "live",
           "provisional": true,
           "count": 1
@@ -2556,15 +2412,95 @@
       ]
     },
     {
-      "code": "ford_racing_3_raceway",
-      "zh": "Ford Racing 3 Raceway",
-      "en": "Ford Racing 3 Raceway",
-      "system": "sacc",
-      "file": "ford_racing_3_raceway.json",
+      "code": "deep_forest_raceway_cvs2",
+      "zh": "Deep Forest Raceway CVS2",
+      "en": "Deep Forest Raceway CVS2",
+      "system": "cvs",
+      "file": "deep_forest_raceway_cvs2.json",
       "routes": [
         {
-          "code": "Racetrack",
-          "zh": "Racetrack",
+          "code": "FWD",
+          "zh": "Forward",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "vr660_kai_kai",
+      "zh": "VR660",
+      "en": "VR660",
+      "system": "cvs",
+      "file": "vr660_kai_kai.json",
+      "routes": [
+        {
+          "code": "TBD",
+          "zh": "待整理",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "rally_finland_ss1",
+      "zh": "芬蘭拉力SS1",
+      "en": "Rally Finland SS1",
+      "system": "unknown",
+      "file": "rally_finland_ss1.json",
+      "routes": [
+        {
+          "code": "IB",
+          "zh": "進場",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "doningtonpark_jintei",
+      "zh": "Donington Park",
+      "en": "Donington Park",
+      "system": "sacc",
+      "file": "doningtonpark_jintei.json",
+      "routes": [
+        {
+          "code": "GP",
+          "zh": "GP",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "coldeturini_jintei",
+      "zh": "Col de Turini",
+      "en": "Col de Turini",
+      "system": "sacc",
+      "file": "coldeturini_jintei.json",
+      "routes": [
+        {
+          "code": "CW",
+          "zh": "順向",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "rallyfinlandss1_chikwanmets_kkclint",
+      "zh": "Rally Finland SS1＂Chikwan metsä＂",
+      "en": "Rally Finland SS1＂Chikwan metsä＂",
+      "system": "cvs",
+      "file": "rallyfinlandss1_chikwanmets_kkclint.json",
+      "routes": [
+        {
+          "code": "SS1",
+          "zh": "SS1",
           "status": "live",
           "provisional": true,
           "count": 1
@@ -2588,15 +2524,31 @@
       ]
     },
     {
-      "code": "circuit_de_la_sarthe_aiden1408",
-      "zh": "Circuit de la Sarthe",
-      "en": "Circuit de la Sarthe",
-      "system": "cvs",
-      "file": "circuit_de_la_sarthe_aiden1408.json",
+      "code": "calumet_pass",
+      "zh": "Calumet Pass",
+      "en": "Calumet Pass",
+      "system": "sacc",
+      "file": "calumet_pass.json",
       "routes": [
         {
-          "code": "CW",
-          "zh": "順向",
+          "code": "IB",
+          "zh": "進場",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "usui_rave_stage",
+      "zh": "Usui˸ Rave Stage",
+      "en": "Usui˸ Rave Stage",
+      "system": "unknown",
+      "file": "usui_rave_stage.json",
+      "routes": [
+        {
+          "code": "CC",
+          "zh": "逆向",
           "status": "live",
           "provisional": true,
           "count": 1
@@ -2620,15 +2572,31 @@
       ]
     },
     {
-      "code": "sumigaura_goro_wolf",
-      "zh": "速ヶ浦レーシングリゾート",
-      "en": "速ヶ浦レーシングリゾート -Sumigaura Racing Resort-",
+      "code": "seaside_route_765_theraiden96",
+      "zh": "Seaside Route 765",
+      "en": "Seaside Route 765",
       "system": "cvs",
-      "file": "sumigaura_goro_wolf.json",
+      "file": "seaside_route_765_theraiden96.json",
       "routes": [
         {
           "code": "FWD",
           "zh": "Forward",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "spelberg_circuit_ff_challenge",
+      "zh": "SPELBERG Circuit FF Challenge",
+      "en": "SPELBERG Circuit FF Challenge",
+      "system": "unknown",
+      "file": "spelberg_circuit_ff_challenge.json",
+      "routes": [
+        {
+          "code": "Spielberg",
+          "zh": "Spielberg",
           "status": "live",
           "provisional": true,
           "count": 1
@@ -2652,6 +2620,109 @@
       ]
     },
     {
+      "code": "circuit_de_la_sarthe_aiden1408",
+      "zh": "Circuit de la Sarthe",
+      "en": "Circuit de la Sarthe",
+      "system": "cvs",
+      "file": "circuit_de_la_sarthe_aiden1408.json",
+      "routes": [
+        {
+          "code": "CW",
+          "zh": "順向",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "chikuwasnowtrial_g",
+      "zh": "ChikuwaSnowTrial-極月-",
+      "en": "ChikuwaSnowTrial-極月-",
+      "system": "cvs",
+      "file": "chikuwasnowtrial_g.json",
+      "routes": [
+        {
+          "code": "Circuit",
+          "zh": "Circuit",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "lagunasecaraceway_jintei13",
+      "zh": "Laguna Seca Raceway (Jintei13)",
+      "en": "Laguna Seca Raceway",
+      "system": "cvs",
+      "file": "lagunasecaraceway_jintei13.json",
+      "routes": [
+        {
+          "code": "FWD",
+          "zh": "Forward",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "watkins_glen",
+      "zh": "Watkins Glen",
+      "en": "Watkins Glen",
+      "system": "cvs",
+      "file": "watkins_glen.json",
+      "routes": [
+        {
+          "code": "IB",
+          "zh": "進場",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "ragingice_cliffsideblizzard_jintei",
+      "zh": "Raging Ice˸ Cliffside Blizzard",
+      "en": "Raging Ice˸ Cliffside Blizzard",
+      "system": "sacc",
+      "file": "ragingice_cliffsideblizzard_jintei.json",
+      "routes": [
+        {
+          "code": "Default",
+          "zh": "Default",
+          "status": "prep",
+          "provisional": false,
+          "count": 0
+        },
+        {
+          "code": "IB",
+          "zh": "進場",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "tc2000_n2",
+      "zh": "TC2000 N2決戦",
+      "en": "TC2000 N2決戦",
+      "system": "unknown",
+      "file": "tc2000_n2.json",
+      "routes": [
+        {
+          "code": "IB",
+          "zh": "進場",
+          "status": "live",
+          "provisional": true,
+          "count": 1
+        }
+      ]
+    },
+    {
       "code": "long_beach",
       "zh": "Long Beach",
       "en": "Long Beach",
@@ -2668,15 +2739,15 @@
       ]
     },
     {
-      "code": "calumet_pass",
-      "zh": "Calumet Pass",
-      "en": "Calumet Pass",
+      "code": "ford_racing_3_raceway",
+      "zh": "Ford Racing 3 Raceway",
+      "en": "Ford Racing 3 Raceway",
       "system": "sacc",
-      "file": "calumet_pass.json",
+      "file": "ford_racing_3_raceway.json",
       "routes": [
         {
-          "code": "IB",
-          "zh": "進場",
+          "code": "Racetrack",
+          "zh": "Racetrack",
           "status": "live",
           "provisional": true,
           "count": 1
@@ -2684,17 +2755,17 @@
       ]
     },
     {
-      "code": "world660",
-      "zh": "world660",
-      "en": "world660",
-      "system": "unknown",
-      "file": "world660.json",
+      "code": "sumigaura_goro_wolf",
+      "zh": "速ヶ浦レーシングリゾート",
+      "en": "速ヶ浦レーシングリゾート -Sumigaura Racing Resort-",
+      "system": "cvs",
+      "file": "sumigaura_goro_wolf.json",
       "routes": [
         {
-          "code": "TBD",
-          "zh": "待整理",
+          "code": "FWD",
+          "zh": "Forward",
           "status": "live",
-          "provisional": false,
+          "provisional": true,
           "count": 1
         }
       ]

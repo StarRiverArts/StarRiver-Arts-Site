@@ -17,7 +17,7 @@
     {
       "label_zh": "已定位賽道",
       "label_en": "Located Tracks",
-      "value": "245",
+      "value": "249",
       "note_zh": "已掛在地圖樹上的賽道世界",
       "note_en": "Track worlds placed in the map tree"
     },
@@ -208,8 +208,8 @@
                   "system_name": "ChikuwaVehicleSystem",
                   "track_env": "",
                   "difficulty": "",
-                  "route_count": 4,
-                  "record_count": 56,
+                  "route_count": 5,
+                  "record_count": 58,
                   "has_trace": true,
                   "has_poster": false,
                   "poster_ext": null,
@@ -509,7 +509,7 @@
                   "track_env": "山道",
                   "difficulty": "",
                   "route_count": 2,
-                  "record_count": 50,
+                  "record_count": 51,
                   "has_trace": false,
                   "has_poster": false,
                   "poster_ext": null
@@ -1964,7 +1964,7 @@
                   "track_env": "山道",
                   "difficulty": "困難",
                   "route_count": 2,
-                  "record_count": 301,
+                  "record_count": 339,
                   "has_trace": true,
                   "has_poster": false,
                   "poster_ext": null,
@@ -2352,6 +2352,20 @@
                   "has_trace": false,
                   "has_poster": false,
                   "poster_ext": null
+                },
+                {
+                  "track_world_code": "fujino_gt_v81",
+                  "track_display_name": "Fujino-GT Ver 8.1",
+                  "world_name": "Fujino-GT",
+                  "world_url": "https://vrchat.com/home/world/wrld_7a5c2ff5-919d-4315-959d-93a887e5afda",
+                  "system_name": "",
+                  "track_env": "賽道",
+                  "difficulty": "",
+                  "route_count": 1,
+                  "record_count": 8,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
                 }
               ]
             },
@@ -2502,7 +2516,7 @@
                   "track_env": "山道",
                   "difficulty": "困難",
                   "route_count": 2,
-                  "record_count": 89,
+                  "record_count": 87,
                   "has_trace": false,
                   "has_poster": false,
                   "poster_ext": null
@@ -3300,6 +3314,20 @@
                   "trace_lat": 36.57991,
                   "trace_lng": -121.753897,
                   "trace_file": "geo/lagunasecaracetrack_fuffyferre.geojson"
+                },
+                {
+                  "track_world_code": "lagunasecaraceway_jintei13",
+                  "track_display_name": "Laguna Seca Raceway (Jintei13)",
+                  "world_name": "Laguna Seca Raceway",
+                  "world_url": "https://vrchat.com/home/world/wrld_dcae4de5-b547-4b1b-be4c-0459e5de3f4e",
+                  "system_name": "",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 1,
+                  "record_count": 1,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
                 }
               ],
               "lat": 36.58441,
@@ -5292,6 +5320,20 @@
                   "poster_ext": null
                 },
                 {
+                  "track_world_code": "sno_circuit_jintei13",
+                  "track_display_name": "Sno∗ Circuit",
+                  "world_name": "Sno∗ Circuit",
+                  "world_url": "",
+                  "system_name": "SACC",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 1,
+                  "record_count": 15,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                },
+                {
                   "track_world_code": "thefastandthefurioustokyodrift_sui_jintei",
                   "track_display_name": "The Fast And The Furious Tokyo Drift˸ Suicide Mountain",
                   "world_name": "The Fast And The Furious Tokyo Drift˸ Suicide Mountain",
@@ -5371,6 +5413,20 @@
                   "difficulty": "",
                   "route_count": 0,
                   "record_count": 0,
+                  "has_trace": false,
+                  "has_poster": false,
+                  "poster_ext": null
+                },
+                {
+                  "track_world_code": "sekirei_lamina03",
+                  "track_display_name": "積麗山ドライビングコース（CVS2）",
+                  "world_name": "積麗山ドライビングコース（CVS2）",
+                  "world_url": "https://vrchat.com/home/world/wrld_900d8e42-efc9-42f1-b59a-8542dc872bcd",
+                  "system_name": "CVS",
+                  "track_env": "",
+                  "difficulty": "",
+                  "route_count": 1,
+                  "record_count": 6,
                   "has_trace": false,
                   "has_poster": false,
                   "poster_ext": null
@@ -5490,7 +5546,7 @@
       "track_env": "",
       "difficulty": "",
       "route_count": 1,
-      "record_count": 14,
+      "record_count": 26,
       "has_trace": false,
       "has_poster": false,
       "poster_ext": null
@@ -5535,6 +5591,7 @@
       "英國UK|Unknown": "hsl(315, 45%, 62%)",
       "虛構Fictional|CVS": "hsl(338, 78%, 62%)",
       "虛構Fictional|ChikuwaVehicleSystem": "hsl(338, 45%, 62%)",
+      "虛構Fictional|SACC": "hsl(338, 45%, 62%)",
       "虛構Fictional|Sacc": "hsl(338, 28%, 64%)",
       "虛構Fictional|Unknown": "hsl(338, 45%, 62%)"
     },
@@ -5827,6 +5884,14 @@
         "system": "ChikuwaVehicleSystem",
         "label_zh": "虛構·ChikuwaVehicleSystem",
         "label_en": "Fictional·ChikuwaVehicleSystem"
+      },
+      {
+        "key": "虛構Fictional|SACC",
+        "color": "hsl(338, 45%, 62%)",
+        "country": "虛構Fictional",
+        "system": "SACC",
+        "label_zh": "虛構·SACC",
+        "label_en": "Fictional·SACC"
       },
       {
         "key": "虛構Fictional|Sacc",
